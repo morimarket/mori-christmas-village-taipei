@@ -1,0 +1,969 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2026 森のクリスマス・森誕小村｜臺北場｜品牌地圖 Brand Map</title>
+<meta name="description" content="森之市 2026 森のクリスマス・森誕小村 臺北場 線上品牌地圖：依分區瀏覽 200+ 參展品牌、查詢攤位編號與位置。12/4–12/6 臺北表演藝術中心・戶外空間。">
+<link rel="canonical" href="https://morimarket.github.io/mori-christmas-village-taipei/">
+<meta property="og:title" content="2026 森のクリスマス・森誕小村｜臺北場 品牌地圖">
+<meta property="og:description" content="12/4–12/6 臺北表演藝術中心・戶外空間｜依分區查詢 200+ 參展品牌攤位">
+<meta property="og:url" content="https://morimarket.github.io/mori-christmas-village-taipei/">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#F6F1E6; --paper2:#ECE4D3; --ink:#1D2620; --ink2:#4C574F; --muted:#868a7f;
+  --orange:#D24E2C; --yellow:#E9C35A; --beige:#CEC5B1; --pine:#1F3436; --night:#1F2E31;
+  --r:14px; --shadow:0 2px 0 var(--ink);
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--paper);color:var(--ink);font-family:"Noto Sans TC",system-ui,sans-serif;-webkit-font-smoothing:antialiased;line-height:1.5}
+.num{font-family:"Space Grotesk","Noto Sans TC",sans-serif;font-weight:700;letter-spacing:.02em}
+button{font:inherit;color:inherit;cursor:pointer}
+a{color:inherit}
+
+.topbar{position:sticky;top:0;z-index:30;display:flex;align-items:center;gap:12px;padding:10px 20px;background:var(--paper);border-bottom:2px solid var(--ink)}
+.brand{display:flex;align-items:center;gap:10px;font-weight:900;letter-spacing:.04em;white-space:nowrap}
+.brand small{font-weight:500;color:var(--ink2)}
+.brand-logo{display:block;height:28px;width:auto}
+.tag{display:inline-block;padding:2px 10px;border-radius:999px;background:var(--orange);color:#fff;font-size:12px;font-weight:700;letter-spacing:.08em}
+.spacer{flex:1}
+.meta{font-size:13px;color:var(--ink2);white-space:nowrap}
+.jump{border:2px solid var(--ink);background:var(--yellow);border-radius:999px;padding:6px 14px;font-weight:700;font-size:14px;box-shadow:var(--shadow)}
+.jump:active{transform:translateY(2px);box-shadow:none}
+
+.hero{display:grid;grid-template-columns:minmax(260px,420px) 1fr;gap:40px;align-items:center;max-width:1180px;margin:0 auto;padding:36px 24px 28px}
+.kvimg{width:100%;height:auto;display:block;border:2px solid var(--ink);border-radius:18px;background:#080404}
+.kv{position:relative;width:100%;aspect-ratio:1/1;border:2px solid var(--ink);border-radius:18px;overflow:hidden;background:var(--night)}
+.kv svg{display:block;width:100%;height:100%}
+.kv .kvt{position:absolute;left:0;right:0;bottom:16px;text-align:center;color:var(--night);font-weight:900;letter-spacing:.12em;font-size:clamp(20px,2.4vw,28px)}
+.kv .kvt small{display:block;font:700 12px "Space Grotesk",sans-serif;letter-spacing:.32em;color:var(--orange);margin-top:4px}
+.intro{margin:-8px 0 20px;max-width:36em;font-size:14px;color:var(--ink2)}
+.intro summary{cursor:pointer;font-weight:700;color:var(--ink);list-style:none;display:inline-flex;align-items:center;gap:6px;border-bottom:2px solid var(--yellow)}
+.intro summary::-webkit-details-marker{display:none}
+.intro[open] summary{margin-bottom:6px}
+.intro p{margin:8px 0}
+.info{display:grid;grid-template-columns:auto 1fr;gap:2px 10px;margin-top:10px;font-size:13.5px}
+.info dt{font-weight:700;color:var(--pine)} .info dd{margin:0}
+.hero h1 .nw{white-space:nowrap}
+.hero h1{font-size:clamp(26px,3.1vw,40px);line-height:1.2;margin:10px 0 6px;font-weight:900;letter-spacing:.03em}
+.hero .en{font-size:15px;letter-spacing:.14em;color:var(--ink2);font-weight:700}
+.lead{color:var(--ink2);margin:14px 0 22px;max-width:36em}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;max-width:560px}
+.fact{border:2px solid var(--ink);border-radius:var(--r);padding:12px 14px;background:#fff}
+.fact b{display:block;font-size:22px}
+.fact span{font-size:12.5px;color:var(--ink2)}
+.how{margin-top:20px;display:flex;flex-wrap:wrap;gap:8px 18px;font-size:14px;color:var(--ink2)}
+.how i{font-style:normal;display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--ink);color:#fff;font-size:12px;font-weight:700;margin-right:6px}
+
+.app{scroll-margin-top:56px;display:grid;grid-template-columns:390px minmax(0,1fr);height:calc(100vh - 56px);min-height:600px;border-top:2px solid var(--ink)}
+.panel{min-width:0;display:flex;flex-direction:column;min-height:0;border-right:2px solid var(--ink);background:var(--paper)}
+.panel-head{padding:16px 16px 12px;border-bottom:2px solid var(--ink)}
+.search{display:flex;align-items:center;gap:8px;border:2px solid var(--ink);border-radius:999px;background:#fff;padding:8px 14px}
+.search input{flex:1;border:0;outline:0;font:inherit;font-size:15px;background:transparent;min-width:0}
+.clear{border:0;background:var(--paper2);border-radius:50%;width:22px;height:22px;line-height:20px;font-size:14px;display:none}
+.crumb{display:flex;align-items:center;gap:10px;margin-top:12px;min-height:34px}
+.back{border:2px solid var(--ink);background:#fff;border-radius:999px;padding:3px 12px 3px 10px;font-size:13.5px;font-weight:700;display:none}
+.back:hover{background:var(--yellow)}
+.crumb .title{font-weight:900;font-size:16px;display:flex;align-items:center;gap:8px}
+.crumb .title .sw{width:22px;height:22px;border-radius:50%;border:2px solid var(--ink);display:grid;place-items:center;font:700 12px "Space Grotesk"}
+.crumb .sub{font-size:12.5px;color:var(--muted)}
+.list{flex:1;overflow-y:auto;padding:8px 12px 24px;overscroll-behavior:contain}
+
+.zcard{display:grid;grid-template-columns:54px 1fr auto;gap:12px;align-items:center;width:100%;text-align:left;border:2px solid var(--ink);background:#fff;border-radius:16px;padding:12px 14px;margin:8px 0;box-shadow:var(--shadow)}
+.zcard:hover{transform:translateY(-1px);box-shadow:0 3px 0 var(--ink)}
+.zcard:active{transform:translateY(2px);box-shadow:none}
+.zcard .letter{width:54px;height:54px;border-radius:50%;border:2.5px solid var(--ink);display:grid;place-items:center;font-size:24px}
+.zcard .letter.txt{font-size:13px;font-family:"Noto Sans TC";font-weight:900;border-radius:14px;line-height:1.2;text-align:center}
+.zcard b{display:block;font-size:16px}
+.zcard span{display:block;font-size:12.5px;color:var(--ink2)}
+.zcard .go{font-size:20px;font-weight:700}
+.note{font-size:12.5px;color:var(--muted);margin:12px 4px 4px;line-height:1.6}
+
+.group-h{position:sticky;top:-8px;z-index:1;background:var(--paper);padding:12px 4px 6px;font-weight:900;font-size:14px;display:flex;align-items:center;gap:8px}
+.group-h .sw{width:12px;height:12px;border-radius:50%;border:2px solid var(--ink)}
+.group-h small{font-weight:500;color:var(--muted)}
+.item{display:flex;align-items:center;gap:12px;width:100%;text-align:left;border-radius:12px;padding:8px 8px;cursor:pointer}
+.item:hover{background:var(--paper2)}
+.item[aria-current="true"]{background:#fff;outline:2px solid var(--ink)}
+.badge{flex:none;min-width:58px;text-align:center;border:2px solid var(--ink);border-radius:999px;padding:2px 8px;font-size:13px;background:var(--zc)}
+.item .t{flex:1;min-width:0}
+.item .t b{display:block;font-size:14.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.item .t span{display:block;font-size:12px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.item.pending .t b{color:var(--muted);font-weight:500}
+.fav{flex:none;border:0;background:transparent;padding:4px;color:var(--beige);font-size:18px;line-height:1}
+.fav[aria-pressed="true"]{color:var(--orange)}
+.empty{padding:40px 16px;text-align:center;color:var(--muted);font-size:14px}
+
+.mapwrap{min-width:0;position:relative;overflow:hidden;background:#fff;touch-action:none;cursor:grab}
+.mapwrap.dragging{cursor:grabbing}
+.stage{position:absolute;left:0;top:0;transform-origin:0 0;will-change:transform;display:none}
+.stage.on{display:block}
+.stage img{display:block;user-select:none;-webkit-user-drag:none;pointer-events:none}
+.stage svg{position:absolute;left:0;top:0;overflow:visible}
+.hot{fill:transparent;cursor:pointer}
+.hot:hover{fill:rgba(210,78,44,.16);stroke:var(--orange);stroke-width:2.5}
+.zhit{fill:transparent;stroke:transparent;stroke-width:10;cursor:pointer;transition:fill .2s}
+.zhit{stroke-width:4}
+.zhit:hover{fill:rgba(255,255,255,.22);stroke:var(--ink);stroke-dasharray:12 8}
+.dim{fill:#F7F3E8;fill-opacity:.72;fill-rule:evenodd;pointer-events:none;transition:opacity .3s}
+.hit{fill:none;stroke:var(--orange);stroke-width:3.5}
+.favmark{fill:var(--orange);stroke:#fff;stroke-width:2}
+.sel1{fill:none;stroke:var(--orange);stroke-width:4}
+.sel2{fill:none;stroke:var(--orange);stroke-width:3;animation:pulse 1.6s ease-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes pulse{0%{opacity:1;transform:scale(1)}100%{opacity:0;transform:scale(2.2)}}
+.g-noev{pointer-events:none}
+.tools{position:absolute;right:14px;top:14px;display:flex;flex-direction:column;gap:8px;z-index:5}
+.tools button{width:42px;height:42px;border:2px solid var(--ink);border-radius:12px;background:#fff;font-size:20px;font-weight:700;box-shadow:var(--shadow);display:grid;place-items:center}
+.tools button:active{transform:translateY(2px);box-shadow:none}
+.mapbar{position:absolute;left:14px;top:14px;z-index:5;display:flex;align-items:center;gap:8px;max-width:calc(100% - 80px)}
+.mapback{display:none;align-items:center;gap:6px;border:2px solid var(--ink);background:var(--yellow);border-radius:999px;padding:5px 14px 5px 10px;font-size:14px;font-weight:900;box-shadow:var(--shadow);white-space:nowrap}
+.mapback.show{display:inline-flex}
+.mapback:active{transform:translateY(2px);box-shadow:none}
+.hint{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;background:#fff;border:2px solid var(--ink);border-radius:999px;padding:4px 14px;font-size:13px;font-weight:700;box-shadow:var(--shadow)}
+.tip{position:absolute;z-index:6;pointer-events:none;background:var(--ink);color:#fff;font-size:12.5px;padding:4px 10px;border-radius:8px;white-space:nowrap;transform:translate(-50%,calc(-100% - 14px));display:none}
+
+.card{position:absolute;left:50%;bottom:18px;transform:translateX(-50%);z-index:8;width:min(440px,calc(100% - 28px));background:#fff;border:2px solid var(--ink);border-radius:18px;box-shadow:0 4px 0 var(--ink);padding:16px 18px;display:none}
+.card.show{display:block;animation:up .22s ease-out}
+@keyframes up{from{opacity:0;transform:translate(-50%,10px)}to{opacity:1;transform:translate(-50%,0)}}
+.card .row{display:flex;align-items:flex-start;gap:12px}
+.card .logo{flex:none;width:56px;height:56px;border-radius:14px;border:2px solid var(--ink);background:var(--paper2);display:grid;place-items:center;overflow:hidden;font-weight:900;font-size:20px}
+.card .logo img{width:100%;height:100%;object-fit:cover}
+.card h3{margin:0;font-size:18px;line-height:1.3}
+.card .sub{font-size:12.5px;color:var(--ink2);margin-top:2px}
+.card .desc{font-size:13.5px;color:var(--ink2);margin:10px 0 0;line-height:1.65}
+.card .more{border:0;background:none;padding:0 0 0 4px;font-size:13px;font-weight:700;color:var(--orange);text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
+.card .items{font-size:13px;margin:8px 0 0}.card .items b{color:var(--pine);margin-right:6px}
+.boothtag .cab{background:var(--yellow);color:var(--ink);border-radius:999px;padding:0 7px;margin-left:2px}
+.card .links{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.card .links a,.card .links button{display:inline-flex;align-items:center;gap:6px;text-decoration:none;border:2px solid var(--ink);border-radius:999px;padding:4px 12px;font-size:13px;font-weight:700;background:#fff}
+.card .links a:hover,.card .links button:hover{background:var(--yellow)}
+.card .x{position:absolute;right:10px;top:8px;border:0;background:transparent;font-size:22px;line-height:1;padding:4px;color:var(--muted)}
+.dates{display:flex;gap:6px;margin-top:10px}
+.dates span{font:700 12px "Space Grotesk",sans-serif;border:2px solid var(--beige);color:var(--beige);border-radius:999px;padding:1px 9px}
+.dates span.on{border-color:var(--ink);color:var(--ink);background:var(--yellow)}
+.share{margin-top:8px;font-size:12.5px;color:var(--ink2)}
+.share button{border:0;background:none;padding:0;color:var(--orange);font-weight:700;text-decoration:underline;font-size:12.5px}
+.days{display:flex;gap:6px;margin-top:10px;align-items:center;font-size:12.5px;color:var(--ink2)}
+.days button{border:2px solid var(--ink);background:#fff;border-radius:999px;padding:2px 11px;font-size:12.5px;font-weight:700}
+.days button[aria-pressed="true"]{background:var(--ink);color:#fff}
+.boothtag{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:700;background:var(--ink);color:#fff;border-radius:999px;padding:2px 10px;margin-bottom:6px}
+.boothtag .sw{width:9px;height:9px;border-radius:50%;background:var(--zc)}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:8px 16px;border-radius:999px;font-size:13.5px;z-index:50;display:none}
+footer{padding:28px 20px 40px;line-height:1.8;text-align:center;color:var(--muted);font-size:12.5px;border-top:2px solid var(--ink)}
+footer b{color:var(--ink)}
+footer a{color:var(--pine);font-weight:700}
+.foot-logo{display:inline-block;height:44px;width:auto;margin-bottom:10px}
+
+@media (max-width:900px){
+  .topbar{padding:8px 14px}.meta,.brand small{display:none}
+  .brand-logo{height:24px}
+  .hero{grid-template-columns:1fr;gap:18px;padding:18px 16px 20px}
+  .kvimg{max-width:340px;margin:0 auto}
+  .fact b{font-size:16px;white-space:nowrap}
+  .hero .en{font-size:12px;letter-spacing:.08em}
+  .fact b{font-size:18px}
+  .app{grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto;height:auto;scroll-margin-top:50px}
+  .mapwrap{grid-row:1;height:auto;aspect-ratio:2287/1375;max-height:62vh;position:sticky;top:52px;z-index:10;border-bottom:2px solid var(--ink);background:#F3EEE3}
+  .mapbar{left:8px;top:8px;gap:6px}
+  .mapback{padding:3px 10px 3px 6px;font-size:12.5px}
+  .tools{right:8px;top:8px;gap:6px}
+  .tools button{width:34px;height:34px;border-radius:10px;font-size:17px}
+  .card{position:fixed;left:50%;bottom:calc(10px + env(safe-area-inset-bottom));z-index:40;max-height:52vh;overflow:auto}
+  .panel{grid-row:2;border-right:0}
+  .list{overflow:visible}
+  .card{bottom:10px;padding:14px 16px}
+  .hint{font-size:11.5px;padding:2px 10px;background:rgba(255,255,255,.92)}
+}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="brand"><img class="brand-logo" src="mori-logo.png" width="830" height="344" alt="森ノ市 Mori Market"> <small>2026 森のクリスマス・森誕小村</small> <span class="tag">TAIPEI</span></div>
+  <div class="spacer"></div>
+  <div class="meta">12.04 – 12.06｜13:00 – 19:00｜臺北表演藝術中心・戶外空間</div>
+  <button class="jump" id="jumpBtn">查看品牌地圖 ↓</button>
+</header>
+
+<section class="hero">
+  <img class="kvimg" src="kv.jpg" alt="2026 森のクリスマス・森誕小村 臺北場 主視覺（插畫 JAROS）" width="1399" height="1400">
+  <div>
+    <div class="en">2026 MORI CHRISTMAS VILLAGE · TAIPEI</div>
+    <h1><span class="nw">2026 森のクリスマス‧</span><span class="nw">森誕小村</span><br><span class="nw">臺北場 品牌地圖</span></h1>
+    <p class="lead">今年冬天，森之市以「森のクリスマス・森誕小村」為題，把關於聖誕的想像帶進城市。超過 200 間來自各地的風格品牌與創作者齊聚臺北表演藝術中心，先選擇分區，再找到每個品牌的攤位位置。</p>
+    <details class="intro"><summary>閱讀活動前言 ＋</summary>
+      <p>歲末將近，森林裡也慢慢亮起了冬日的燈火。12 月的第 1 個週末，讓我們在臺北表演藝術中心，一起迎接聖誕季節的到來。</p>
+      <p>今年冬天，森之市將以「森のクリスマス・森誕小村」為題，把關於聖誕的想像帶進城市。從冬日閃爍的節慶燈飾，到充滿生活感的器物與創作，邀請大家走進一座只在冬天出現的聖誕小村。</p>
+      <p>本次主視覺特別邀請來自日本的插畫家 JAROS 創作，以自由而溫暖的筆觸，描繪森林裡的聖誕樹、奔跑的麋鹿、星星與各種可愛的小角色，讓那些藏在日常裡的童趣與想像，成為這個冬天最溫柔的風景。</p>
+      <p>活動也將集結超過 200 間來自各地的風格品牌和創作者們，從原創設計、插畫選物、生活器物、花藝植作，到咖啡、甜點與風格料理，讓大家在冬日的城市裡，慢慢散步、挑選喜歡的禮物，也為自己留下一段充滿節日氣息的時光。</p>
+      <p>12 月 4 日至 6 日，森誕小村即將開門，期待在冬日城市中，和每位旅人相遇。</p>
+      <dl class="info"><dt>日期</dt><dd>12.04 Fri. — 12.06 Sun.</dd><dt>時間</dt><dd>13:00 — 19:00</dd><dt>地點</dt><dd>臺北表演藝術中心・戶外空間</dd><dt>主辦</dt><dd>森之市 Mori Market</dd></dl>
+    </details>
+    <div class="facts">
+      <div class="fact"><b class="num">12.04–06</b><span>週五至週日 13:00–19:00</span></div>
+      <div class="fact"><b class="num" id="factBooths">300+</b><span>參展品牌</span></div>
+      <div class="fact"><b class="num">A–C</b><span>三大分區</span></div>
+    </div>
+    <div class="how"><span><i>1</i>選擇分區</span><span><i>2</i>點選攤位看品牌與社群</span><span><i>3</i>★ 收藏成逛展清單</span></div>
+  </div>
+</section>
+
+<main class="app" id="app">
+  <aside class="panel">
+    <div class="panel-head">
+      <label class="search">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+        <input id="q" type="text" enterkeyhint="search" placeholder="搜尋品牌、類別、城市或攤位編號（如 A12）" autocomplete="off" aria-label="搜尋品牌或攤位">
+        <button class="clear" id="clearQ" aria-label="清除搜尋">×</button>
+      </label>
+      <div class="days" id="days" role="group" aria-label="參加日期篩選"><span>日期</span>
+        <button data-day="0" aria-pressed="true">全部</button><button data-day="4" aria-pressed="false">12/4 五</button><button data-day="5" aria-pressed="false">12/5 六</button><button data-day="6" aria-pressed="false">12/6 日</button></div>
+      <div class="crumb">
+        <button class="back" id="back">← 全部分區</button>
+        <div class="title" id="ctitle"></div>
+        <div class="sub" id="csub"></div>
+      </div>
+    </div>
+    <div class="list" id="list"></div>
+  </aside>
+
+  <section class="mapwrap" id="mapwrap" aria-label="園區配置圖">
+    <div id="stages"></div>
+    <div class="mapbar"><button class="mapback" id="mapBack" aria-label="回上一頁地圖"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg><span id="mapBackTxt">上一頁</span></button><div class="hint" id="hint">點選分區查看攤位</div></div>
+    <div class="tools">
+      <button id="zin" aria-label="放大">＋</button>
+      <button id="zout" aria-label="縮小">－</button>
+      <button id="zfit" aria-label="回到全區" title="回到全區"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
+    </div>
+    <div class="tip" id="tip"></div>
+    <div class="card" id="card" role="dialog" aria-live="polite"></div>
+  </section>
+</main>
+
+<footer>
+  <img class="foot-logo" src="mori-logo.png" width="830" height="344" alt="森ノ市 Mori Market"><br>
+  <b>2026 森のクリスマス・森誕小村 TAIPEI</b><br>
+  活動地點：<a href="https://maps.app.goo.gl/9AvWGHsguKWsUrXC8" target="_blank" rel="noopener">臺北表演藝術中心戶外場域 ↗</a><br>
+  主辦單位：<a href="https://www.instagram.com/mori_market_taiwan/" target="_blank" rel="noopener">@mori_market_taiwan ↗</a>
+</footer>
+<div class="toast" id="toast"></div>
+
+<script>
+/* =====================================================================
+   參展品牌資料（來源：森誕小村臺北場參展品牌清冊）
+   booth   ：攤位編號，如 "A01"、"C30"；一個品牌占多個攤位可寫 ["A01","A02"]
+   name    ：品牌名稱（必填）   category：類別   type：設計 / 餐飲
+   origin  ：台灣 / 日本…   city：所在城市
+   days    ：參加日期 [4,5,6]（同一攤位不同日期由不同品牌使用時，各自填寫）
+   ig / ig2 / fb / fb2 / web：社群連結   desc：品牌介紹   items：營業項目
+   ===================================================================== */
+const BRANDS = [
+  {"booth": "A01", "name": "kerosaka", "category": "金工、飾品", "type": "設計", "origin": "日本", "days": [5, 6], "ig": "https://www.instagram.com/kurosaka1018", "desc": "將用樹脂黏土製作的迷你食品加工成飾品進行銷售。 不僅注重真實，還注重有點搞笑的流行設計。", "items": "胸針, 耳環, 項鍊, 鑰匙環", "region": "日本・掛川"},
+  {"booth": "A02", "name": "FULLHOPE", "category": "織品、生活選物", "type": "設計", "origin": "日本", "days": [5, 6], "ig": "https://www.instagram.com/full_hope0118/", "items": "使用古董布料製作的布小物", "region": "日本・小牧"},
+  {"booth": "A03", "name": "HARORE", "category": "織品、生活選物", "type": "設計", "origin": "日本", "days": [5, 6], "ig": "https://instagram.com/tarana26/", "desc": "透過繪畫、縫紉與黏土，製作原創蘑菇雜貨。以讓日常生活多一點會心一笑為目標，持續創作中！", "items": "收納包、T恤、包包等", "region": "日本・名古屋"},
+  {"booth": "A04", "name": "clemo", "category": "金工、飾品", "type": "設計", "origin": "日本", "days": [5, 6], "ig": "https://www.instagram.com/clemo_accessories/", "desc": "以軟陶（樹脂黏土）為主要素材的飾品品牌。", "items": "穿式耳環、夾式耳環、耳骨夾、戒指", "region": "日本・東京"},
+  {"booth": "A05", "name": "桜ノ宮 活版倉庫", "category": "紙品、文字", "type": "設計", "origin": "日本", "days": [5, 6], "ig": "https://www.instagram.com/sakuranomiya_letterpress/", "desc": "2011 年自京都、大阪、名古屋、東京已歇業的印刷廠承接活版印刷機與工具而成立。以「任何人都能來訪諮詢的開放式活版印刷所」為理念，不分個人或企業，名片、婚禮喜帖、DM、紙雜貨等，皆與訂購者面對面討論、挑選紙材並共同確認成品，逐一手工訂製。文具等商品以發揮紙張與活版印刷的魅力、不過度設計為原則企劃販售。近期也開設了可在活版古道具環繞下喝咖啡、隨興來訪諮詢印刷的 STORE。", "items": "文具、古道具", "region": "日本・大阪"},
+  {"booth": "A06", "name": "リプルネ-LIPLNE", "category": "織品、生活選物", "type": "設計", "origin": "日本", "days": [5, 6], "ig": "https://www.instagram.com/liplne_/", "desc": "以「淡淡可愛、為大人而做的衣服」為理念，使用亞麻等天然素材製衣。品牌名「LIPLNE」取自 LInen（亞麻）、PLy（交織）、stillNEss（沉靜）三字的組合，願每件衣服都能讓人沉穩地做自己、心情變得明朗。設計師在服飾企業累積設計經驗後，懷著「想做真正喜歡、令人心動的東西」的心情開始原創製衣。在古典氛圍中添一點甜美，重視凜然高雅的質感；為了讓年歲漸長的成熟女性穿得舒適自在，堅持不過度貼合身形的寬鬆版型。", "items": "亞麻大人服飾", "region": "日本・兵庫"},
+  {"booth": "A07", "name": "kinco", "category": "陶作、木藝", "type": "設計", "origin": "日本", "days": [5, 6], "ig": "https://www.instagram.com/kinco5615", "desc": "「我的會心一笑，也能成為某個人的會心一笑。」以日本福井縣為據點的 kinco，製作陶飾品、胸針、陶板、人偶與插畫。珍惜人與動物表情中的玩心，以及陶土獨有的質感與光影之美，一件件手工成形。無論配戴或擺飾，希望在不經意看見時讓心情柔和下來，作為給自己的小樂趣或送給重要之人的禮物，陪伴日常生活。在地也開設陶藝教室與正念工作坊。", "items": "陶藝飾品、陶板、陶偶、香座、插畫", "region": "日本・福井"},
+  {"booth": "A08", "name": "tokita toki", "category": "織品、生活選物", "type": "設計", "origin": "日本", "days": [5], "ig": "https://www.instagram.com/sampo_toki/", "desc": "我在瑞典學習紡織後，於日本重要的羊毛織造產地——愛知縣一宮市成立工作室，創作並販售織物、氈製品與印花布等紡織品。設計色彩鮮豔，卻能自然融入日常生活。", "items": "圍巾、手提袋、仿鑰匙包、紡織品與紙製品", "region": "日本・一宮"},
+  {"booth": "A09", "name": "老木魚", "category": "陶作、木藝", "type": "設計", "origin": "台灣", "days": [5, 6], "ig": "https://www.instagram.com/old_wooden_fish/", "desc": "我們的設計「老木魚」來自台灣屏東的住宅裡，爸爸利用業餘手工製作，先將老木進行雕刻再打磨，為了讓每隻木魚炯炯有神，使用兩種以上的木材做接合。對於細節的講究，就是希望能將美好傳遞到大家手裡，讓美的事物持續為生活加溫。", "items": "手工木製魚擺飾", "region": "台灣・屏東"},
+  {"booth": "A10", "name": "鳥控 Birdcone", "category": "紙品、文字", "type": "設計", "origin": "台灣", "days": [4, 5, 6], "ig": "https://www.instagram.com/bird_cone", "desc": "鳥控 birdcone是一個插畫文具品牌，創作以懶散的日常生活為靈感，使用細膩的筆觸、灰色調層層堆疊出溫暖且柔和的生活樣貌。", "items": "明信片 貼紙 海報", "region": "台灣・高雄"},
+  {"booth": "A11", "name": "珂蘿花設計kielo floral design", "category": "金工、飾品", "type": "設計", "origin": "台灣", "days": [4, 5, 6], "ig": "https://www.instagram.com/kl_fflower/", "desc": "品牌名KIELO是鈴蘭花,來自於北歐芬蘭語，象徵著幸福純潔。身為愛植物的設計師，以貼近生活方式來感受花草療癒 日本樹脂加上手塑立體銅線造型，做成如水晶玻璃質感的花草飾品,將植物美好瞬間轉變成讓人感受幸福的裝飾", "items": "樹脂飾品 樹脂花擺件", "region": "台灣・新北"},
+  {"booth": "A12", "name": "YANG HAN陽涵", "category": "織品、生活選物", "type": "設計", "origin": "台灣", "days": [4, 5, 6], "ig": "https://www.instagram.com/yanghanoffical/", "desc": "專注於展現女性自信與優雅的帽款設計。 以細緻工藝與舒適配戴感為核心並設計以多元角度和功能為設計重點， 結合台灣不同時節以及布料特性創作帽子款式，自行打版開發每款帽款，讓帽子穿戴起來增添許多互動性以及較符合台灣和東方臉孔的帽子。", "items": "自有設計版型帽款、以及週邊產品", "region": "台灣・台中"},
+  {"booth": "A13", "name": "bangkok sakthi 曼谷船橋", "category": "其他", "type": "設計", "origin": "台灣", "days": [4, 5, 6], "ig": "https://www.instagram.com/bangkoksakthi/", "desc": "品牌從老闆旅居曼谷時開始，被市集裡的創作靈魂們迷惑感召，把出生於曼谷的品牌帶回台南繼續扶養長大。在沒有冷氣的工作室裡手持網版印刷每一件作品，熱帶手感原汁原味，一人工廠幽默製造。短ㄒ是遊記的畫板，穿上私藏的風景後出發，旅行者的展覽正在城市日常裡悄悄展開。", "items": "原創設計短ㄒ、小帽、托特包", "region": "台灣・台南"},
+  {"booth": "A14", "name": "witharch阿秋", "category": "其他", "type": "設計", "origin": "台灣", "days": [4, 5, 6], "ig": "https://www.instagram.com/witharch.tw", "desc": "由台灣設計師阿秋創立，witharch 專精精品針織與異材質剪裁，將法式色彩調和為亞洲日常。我們深信「質感藏在細節」，不追求完美模特兒，只為職場女性打造「不費力的精緻感」，讓品味成為妳從容自信的本能。", "items": "服飾與穿搭配件", "region": "台灣・台中"},
+  {"booth": "A15", "name": "光Hikari", "category": "花藝、氣味", "type": "設計", "origin": "台灣", "days": [4, 5, 6], "ig": "https://www.instagram.com/hikari_linlin/", "desc": "人生總有低谷與黑暗，就像彼岸花在絕境中獨自綻放。我們以這份孤獨而美麗的姿態為靈感，為你點亮希望的光芒。來到光 Hikari，你不只是買一束花，更是擁抱一份在低潮中依然能綻放的堅韌。我們將你的故事編織成獨一無二的光，希望能照亮你心底的角落，讓你找到專屬於自己的溫暖與歸屬。", "items": "鮮花、乾燥花、花器", "region": "台灣・彰化"},
+  {"booth": "A16", "name": "m.a.r.i.e.e.y", "category": "金工、飾品", "type": "設計", "origin": "日本", "days": [4, 5, 6], "ig": "https://www.instagram.com/m.a.r.i.e.e.y/", "desc": "以「Live Colorfully」為理念，製作以自由發想而生、主題為「大人的玩心」的手作飾品。主要使用串珠，每件皆以手工製作。獨具個性、別處找不到的設計，讓你更自由地享受打扮的樂趣。", "items": "手作飾品", "region": "日本・北九州"},
+  {"booth": "A17", "name": "井豆", "category": "陶作、木藝", "type": "設計", "origin": "台灣", "days": [4, 5, 6], "ig": "https://www.instagram.com/endlessdew/", "desc": "陶土的表面在高溫燒製後仍保有細微的毛孔，這樣的毛孔形成通道，恰好可以藉由溫度讓陶瓶裡的香氛液體，在揮發過程裡通過達到擴香效果。於是後來便發展出一系列擴香商品，其中包含可以配戴的擴香飾品、環境擴香瓶，及後來以「香」為主題延伸設計出香插、薰香罩等相關商品，讓喜歡的香氣能透過手工的觸感傳遞四周！", "items": "飾品，小器皿", "region": "台灣・新北"},
+  {"booth": "A18", "name": "FORA", "category": "織品、生活選物", "type": "設計", "origin": "日本", "days": [4, 5, 6], "ig": "https://instagram.com/mammyhand83", "desc": "使用來自世界各地的布料與蕾絲，純手工製作每一款貓咪主題口金包。秉持著成熟優雅中帶有玩心的設計理念，為您呈獻獨一無二、專屬於您的特別包款。", "items": "原創貓咪口金包", "region": "日本・千葉"},
+  {"booth": "A19", "name": "ペフメア", "category": "金工、飾品", "type": "設計", "origin": "日本", "days": [4, 5, 6], "ig": "https://www.instagram.com/pehmea38", "items": "飾品", "region": "日本・東京"},
+  {"booth": "A20", "name": "地球アートsisodwa", "category": "金工、飾品", "type": "設計", "origin": "日本", "days": [4, 5, 6], "ig": "https://www.instagram.com/sisodwa/", "desc": "以「總有一天我也將回歸土地」為理念，將菜園裡培育的種子、樹木果實、天然石與黃銅結合成飾品，源自享受自然、熱愛自然的心情。每件皆為手作的慢飾品。", "items": "以種子、黃銅與天然石製作，以自然與天體為主題的飾品", "region": "日本・福岡"},
+  {"booth": "A21", "name": "シー・エトワール", "category": "金工、飾品", "type": "設計", "origin": "日本", "days": [4, 5, 6], "ig": "https://instagram.com/sii_etoile", "desc": "UV 膠與琉球玻璃飾品", "items": "日本製", "region": "日本"},
+  {"booth": "A22", "name": "BLUE", "category": "金工、飾品", "type": "設計", "origin": "日本", "days": [4, 5, 6], "ig": "https://www.instagram.com/mayumi_mayutwo/", "desc": "將日本的傳統之美，化為可以輕鬆配戴的飾品。", "items": "飾品", "region": "日本・茨城"},
+  {"booth": "A23", "name": "Rina's Art Works.", "category": "紙品、文字", "type": "設計", "origin": "日本", "days": [4, 5, 6], "ig": "https://www.instagram.com/riki.27rina/", "desc": "日本原創繪畫及週邊商品", "items": "日本原創繪畫、原創藝術品、印刷品等", "region": "日本・豐川"},
+  {"booth": "A24", "name": "HORU SHOP", "category": "金工、飾品", "type": "設計", "origin": "日本", "days": [4, 5, 6], "ig": "https://www.instagram.com/horushop", "items": "飾品", "region": "日本・京都"},
+  {"booth": "A25", "name": "陶房CONEL", "category": "陶作、木藝", "type": "設計", "origin": "日本", "days": [4, 5, 6], "ig": "https://www.instagram.com/conel_yo/", "desc": "我們是來自日本廣島尾道的陶藝品牌「陶房CONEL」。 希望在日常生活中，創造一個安靜而溫暖的小小空間。 我們帶來以手工捏製的餐具、花器與陶藝飾品。", "items": "手工陶器食器、花器、飾品、、吊飾與小型陶藝擺件", "region": "日本・尾道"},
+  {"booth": "A26", "name": "文福工房（Bunbuku Koubou）", "category": "陶作、木藝", "type": "設計", "origin": "日本", "days": [4, 5, 6], "ig": "https://instagram.com/bunbukuringo", "desc": "我們使用陶瓷、金屬等材料製作裝飾品、餐具與配飾等。", "items": "擺件、器具、飾品", "region": "日本・瀨戶"},
+  {"booth": "A27", "name": "生活器皿-春郎陶chunlang.tao", "category": "陶作、木藝", "type": "設計", "origin": "台灣", "days": [5, 6], "ig": "https://www.instagram.com/chunlang.tao/", "desc": "春郎陶致力於打破傳統陶藝的厚重包袱，以前瞻性的審美重塑生活美學。我們大膽實驗色彩與形狀，讓陶器在保留工藝魂魄的同時，展現出極具當代感的視覺張力。在我們的世界裡，泥土是自由的，設計是無界的。", "items": "花器,盆器,馬克杯,咖啡杯,高腳杯,高腳盤,燭台,點心盤,茶壺,溫茶爐,小茶杯,蓋杯,線香座,手帳", "region": "台灣・桃園"},
+  {"booth": "A28", "name": "飾 子 sz studio", "category": "金工、飾品", "type": "設計", "origin": "台灣", "days": [5, 6], "ig": "https://www.instagram.com/studio_sz/", "desc": "川的律動、花的形狀、小狗小貓的撒嬌，還有那些微小又真實的時刻，與日常一同安靜生活著。飾 子 是由一人經營的獨立工作室，作品微細之中帶點天馬行空、簡約裡又透著一點笨拙的可愛，期待手製物們能恆久陪伴你迎接下一個喜歡的日子", "items": "金工飾物", "region": "台灣・桃園"},
+  {"booth": "A29", "name": "アマノベーカリー", "category": "金工、飾品", "type": "設計", "origin": "日本", "days": [4, 5, 6], "ig": "https://instagram.com/happysweets1208", "desc": "以黏土一個個手工捏製掌心大小、甚至可放在指尖上的迷你麵包與甜點，再做成耳飾、胸針、鑰匙圈等飾品。將永遠不變的「看起來好好吃」與「好可愛」緊緊封存，送到你手上。", "items": "夾式耳環、胸針、鑰匙圈", "region": "日本・相模原"},
+  {"booth": "A30", "name": "gururi", "category": "其他", "type": "設計", "origin": "日本", "days": [4, 5, 6], "ig": "https://www.instagram.com/gururidayo", "desc": "gururi 是一家世界手工雜貨店。目前販售直接從寮國、墨西哥、瓜地馬拉等國採買的手工雜貨，以刺繡、織品等布小物為主，從經典品項到在當地發現的稀有物件，介紹一件件獨一無二的作品。", "items": "世界各地手工雜貨", "region": "日本・東京"},
+  {"booth": "A31", "name": "Bonheur365", "category": "皮革工藝", "type": "設計", "origin": "日本", "days": [4, 5, 6], "ig": "https://www.instagram.com/arachild", "desc": "手縫皮革職人。主要使用能享受歲月變色的日本國產皮革製作皮革小物，希望大家能感受手縫獨有的溫度。", "items": "手縫皮革小物・包款（飯糰、荷包蛋吐司等食物系列；肉球、尾巴造型的貓咪系列；法國鬥牛犬造型等）", "region": "日本・高松"},
+  {"booth": "A32", "name": "kazahana+", "category": "陶作、木藝", "type": "設計", "origin": "日本", "days": [4, 5, 6], "ig": "https://www.instagram.com/kazahanaplus", "desc": "不使用電動轆轤，堅持以「手捻（手捏）」技法展現陶器獨特的溫暖質感。搭配獨創的鈦結晶釉，創作出各式表情生動、令人會心一笑的貓咪系列器皿與擺飾。希望為您的日常生活帶來獨一無二的溫暖陪伴。", "items": "手捻陶藝餐具（日常器皿、杯子）、貓咪造型擺飾與生活雜貨。", "region": "日本・觀音寺"},
+  {"booth": "A33", "name": "南国の洋裁店 SONUJI", "category": "織品、生活選物", "type": "設計", "origin": "日本", "days": [4, 5, 6], "ig": "https://www.instagram.com/sonujioknw", "desc": "以「現代的版型」為理念、使用天然素材打造的品牌。穿著舒適、適合城市日常的設計獨一無二，歡迎現場試穿。", "items": "亞麻與棉質襯衫、洋裝、褲子", "region": "日本・沖繩"},
+  {"booth": "A34", "name": "古道具holo", "category": "其他", "type": "設計", "origin": "日本", "days": [5, 6], "ig": "https://www.instagram.com/holo151", "desc": "日本國內與國外的古道具", "items": "古道具", "region": "日本・岐阜"},
+  {"booth": "A35", "name": "Cómodo Labo", "category": "花藝、氣味", "type": "設計", "origin": "台灣", "days": [5, 6], "ig": "https://www.instagram.com/comodo.labo", "desc": "COMODO 在西班牙文中有「舒適、自在」之意。以此為品牌初衷，以香藥草植物為線索，尋找氣味與身心之間的微妙連結。希望在生活的流動中，用一縷香氣，讓人重新感受到平衡、自在與放鬆的美好。", "items": "揉香袋、草本熱敷袋、風味草本茶包、主題香藥草香袋、花草鹽", "region": "台灣・台南"},
+  {"booth": "A36", "name": "皿皿之中", "category": "陶作、木藝", "type": "設計", "origin": "台灣", "days": [4, 5, 6], "ig": "https://www.instagram.com/minmin__ceramics/", "desc": "來自花蓮的陶作，將家的山海意象揉入器物之中。從生活出發，讓器皿回到日常節奏裡。相信器皿不只是容器，更是承載時間、情感與記憶的所在。", "items": "陶做器皿、食器、燈具、咖啡器皿", "region": "台灣・花蓮"},
+  {"booth": "A37", "name": "阿晨插畫 Travisdodraw", "category": "紙品、文字", "type": "設計", "origin": "台灣", "days": [4, 5, 6], "ig": "https://www.instagram.com/travisdodraw", "desc": "用簡單的色塊與柔和的線條，慢慢描繪出心中看見的風景。在那些輕輕堆疊的畫面裡，藏著一個可以安靜停留的角落，讓日常也有被溫柔觀看的方式。", "items": "限量插畫藝術微噴輸出、似顏繪", "region": "台灣・台北"},
+  {"booth": "A38", "name": "Areyou?+", "category": "金工、飾品", "type": "設計", "origin": "日本", "days": [4, 5, 6], "ig": "https://www.instagram.com/areyou0820/", "items": "玻璃飾品", "region": "日本・京都"},
+  {"booth": "A39", "name": "boroccus", "category": "金工、飾品", "type": "設計", "origin": "日本", "days": [5, 6], "ig": "https://www.instagram.com/boroccus", "desc": "boroccus 使用高品質耐熱硼矽玻璃手工製作，每件作品皆由職人精心打造，展現獨一無二的光影之美。透過陽光與燈光折射出的晶透色彩，為日常生活增添溫暖、療癒與美感。", "items": "以耐熱硼矽玻璃手工製作之飾品為主，包括玻璃吊墜、蘑菇吊墜、香氛吊墜、髮圈及手工編織飾品（Macramé）等", "region": "日本・四日市"},
+  {"booth": "A40", "name": "hottesutte [ホッテスッテ]", "category": "紙品、文字", "type": "設計", "origin": "日本", "days": [4, 5], "ig": "https://www.instagram.com/hottesutte/", "desc": "我們是一對雙人組合，專門製作原創紙藝雜貨與印章，致力於創作充滿溫馨感的作品，希望能藉此協助傳遞人們之間珍貴的情感。", "items": "各式文具，包括紙製品（如凸版印刷品、印刷迷你卡片、信紙組、立體卡片、包裝紙等）以及可多用途使用的圖案印章等。", "region": "日本・名古屋／藤澤"},
+  {"booth": "A41", "name": "皿 ming_ceramics", "category": "陶作、木藝", "type": "設計", "origin": "台灣", "days": [5, 6], "ig": "https://www.instagram.com/ming_ceramics", "desc": "2026 年主題：把旅行的風味裝進「皿」 Flavors of Travel: A Journey Through ming_ceramics 在 ming_ceramics，每一件作品都始於一場旅程。 靈感源自與陌生人交心而成為摯友的瞬間、在異地尋得的歸屬感，以及日常生活中那份靜默的美好。每一件器皿都承載著一段故事。旅行不只是抵達目的地，更是關於連結、氛圍，以及那些賦予時刻意義的小小儀式。 透過手工打造的盤、碗與花瓶，ming_ceramics 將那些轉瞬即逝的體驗，轉化為手中真實的觸感。每一件作品的誕生，都是為了留存生活中那些溫柔的儀式感——無論是慢條斯理的早餐、一場溫暖的聚會，或是黃昏時分的一盞孤茶。 器皿本身不會為食物增添具體的滋味，卻能為餐盤注入一層獨特的氛圍——那是溫暖的心意與靜謐的質感。 每一件作品都將成為生活儀式的一部分，昇華平凡的每一天，致敬生活中的美學。", "items": "杯、盤、碗、花器、飾品等等", "region": "台灣・彰化"},
+  {"booth": "A42", "name": "蘇生 sosei atelier", "category": "織品、生活選物", "type": "設計", "origin": "台灣", "days": [5, 6], "ig": "https://www.instagram.com/soseiatelier", "desc": "以立體打褶系列包款與皮革刺繡飾物為創作主軸，著重手工細節與材質溫度。作品將優雅與日常結合，在柔韻線條中延伸出精緻而安靜的生活美感。", "items": "包包布品、皮革刺繡飾物", "region": "台灣・新北"},
+  {"booth": "A43", "name": "Chi_handcraft 森飾所", "category": "金工、飾品", "type": "設計", "origin": "台灣", "days": [5, 6], "ig": "https://www.instagram.com/chihandcraft77", "desc": "Hi , I'm Chi 優 雅 森 系 製 作 者 熱愛清透無暇澄澈如琉璃般 日本樹脂工藝的溫度 堅持獨立設計與手工製作 與生活 / 質感 / 自然共好 大自然產物是上帝無私的餽贈 感念花草果實礦石給予的力量 清新沐浴釋放身心靈間 創作出女孩心生嚮往的優雅生活。 ｜Being elegant , being yourself ｜since2020", "items": "日本樹脂創作飾品：耳環 / 項鍊 / 手鍊 / 戒指 / 髮飾", "region": "台灣・雲林"},
+  {"booth": "A44", "name": "le lien", "category": "金工、飾品", "type": "設計", "origin": "日本", "days": [4, 5, 6], "ig": "https://www.instagram.com/le_lien_accessory", "desc": "大自然孕育的美麗花草、歷經漫長歲月而生的礦石碎片——輕輕捧起那份靜謐時光的氣息，化為飾品。在纖細的絲線中編入串珠與礦石，疊上花草的記憶成形。願它們成為自然陪伴日常穿搭的飾品。衷心期待與大家見面的那一天。", "items": "以花草為主題的飾品", "region": "日本・宇都宮"},
+  {"booth": "A45", "name": "ツムグイロ", "category": "陶作、木藝", "type": "設計", "origin": "日本", "days": [4, 5, 6], "ig": "https://www.instagram.com/_tsumuguiro_/", "desc": "像是從古老記憶與異國部族的生活中，慢慢長出的形狀。ツムグイロ 重視創作中偶然發生的痕跡，透過陶作延伸出帶有土著氣息與靈性想像的器物與飾品。在這樣的場域裡，讓作品保有一點不可預期的生命感。", "items": "陶瓷餐具及配件", "region": "日本・大阪"},
+  {"booth": "A46", "name": "Therese", "category": "皮革工藝", "type": "設計", "origin": "日本", "days": [4, 5, 6], "ig": "https://www.instagram.com/olg_therese", "desc": "將故事的種子悄悄放進作品之中。Therese 以革為素材，帶 著奈良與竹富島的生活感，創作出充滿想像的物件。在這樣的空間裡，讓每一件作品在被帶走之後，繼續慢慢生長。", "items": "革小物", "region": "日本・奈良／沖繩"},
+  {"booth": "A47", "name": "3みっつ", "category": "其他", "type": "設計", "origin": "日本", "days": [4, 5, 6], "ig": "https://www.instagram.com/3mitts/", "desc": "Mitsu 作品中的所有玻璃珠都是原創且手工製作的。 ・玻璃在約1500度的高溫下熔化成形。", "items": "穿式耳環、夾式耳環、耳骨夾、戒指、項鍊", "region": "日本・京都"},
+  {"booth": "A48", "name": "卜人", "category": "金工、飾品", "type": "設計", "origin": "台灣", "days": [4, 5, 6], "ig": "https://www.instagram.com/bewater_studio_/", "desc": "透過塔羅解牌後的體悟，讓每一段故事及經歷，藉由包羅萬象的水，運用金工創作凝聚為堅固的金屬，成為在探索的路上最忠實的夥伴，引領你經歷山水，最終找回自己", "items": "金工創作", "region": "台灣・基隆"},
+  {"booth": "A49", "name": "山本口金店 Yamamoto Leather", "category": "皮革工藝", "type": "設計", "origin": "台灣", "days": [4, 5, 6], "ig": "https://www.instagram.com/yamamoto_leather/", "desc": "手作皮革物件，復刻昔日美好", "items": "皮革口金包", "region": "台灣・台北"},
+  {"booth": "A50", "name": "露森", "category": "花藝、氣味", "type": "設計", "origin": "台灣", "days": [4, 5, 6], "ig": "https://www.instagram.com/rusen_soap/", "desc": "「露森」是台語「搓掉髒污」的意思。唯有這樣的清潔用品，才能帶來露森的真實觸感。堅持全家人放心使用的初心，我們根據節氣，調整植物油的選用和比例，透過合適的溫度與漫長等待，每顆露森感覺手工皂，都能符合不同季節的肌膚需求。 我們相信，清潔越是簡單，美好生活越能輕鬆展開。", "items": "潔膚品", "region": "台灣・台南"},
+  {"booth": "A51", "name": "fuaimbonbon", "category": "金工、飾品", "type": "設計", "origin": "日本", "days": [4, 5, 6], "ig": "https://www.instagram.com/fuaimbonbon", "items": "原創飾品", "region": "日本・福岡"},
+  {"booth": "A52", "name": "OLTHELAHHA", "category": "織品、生活選物", "type": "設計", "origin": "日本", "days": [4, 5, 6], "ig": "https://www.instagram.com/olthelahha/", "desc": "使用從世界各地精選的布料，推出包款與時尚小物的品牌。發揮素材個性，融合古著的深度與摩登感性，為日常穿搭增添玩心與新表情。", "items": "原創包款、服飾、裝飾小物", "region": "日本・大阪"},
+  {"booth": "A53", "name": "ふく", "category": "紙品、文字", "type": "設計", "origin": "日本", "days": [4, 5, 6], "ig": "https://www.instagram.com/masatoshi_hiraiwa/", "desc": "以「記憶的輪廓」——懷舊與溫柔為理念創作繪畫。", "items": "插畫、印章、布偶", "region": "日本・名古屋"},
+  {"booth": "A54", "name": "suna", "category": "金工、飾品", "type": "設計", "origin": "日本", "days": [4, 5, 6], "ig": "https://www.instagram.com/sunasuna_accessory", "desc": "陪伴配戴者日常的銀與黃銅飾品。在柔和的設計中講究零件與規格，製作好配戴、且能享受多種搭配方式的作品。", "items": "銀與黃銅飾品", "region": "日本・大阪"},
+  {"booth": "A55", "name": "MIURE accessory", "category": "金工、飾品", "type": "設計", "origin": "日本", "days": [4, 5, 6], "ig": "https://www.instagram.com/miure__", "desc": "製作黃銅素材的飾品。品牌名結合意為護身符的「Amulet」與意為「再次」「更加」的「re」，希望做出如隨身護身符般的飾品。大量使用金屬熔化的設計，每件表情都不同，希望你能享受其中的差異。", "items": "黃銅飾品", "region": "日本"},
+  {"booth": "A56", "name": "nemu..", "category": "其他", "type": "設計", "origin": "日本", "days": [4, 5, 6], "ig": "https://www.instagram.com/nemu.accessory", "desc": "「好睏喔……」鑽進被窩時，夢與現實交錯的輕飄飄感覺。製作在大人的沉穩中不時透出奇幻感的飾品。以手工一個個捏塑陶土，每件些微的不同就像人的個性，重視能感受溫暖的質地；以襯托陶土之美的柔和色調，自然融入肌膚。耳飾、髮飾、胸針等，從平凡日子到正式場合，都是貼近日常的飾品。", "items": "耳飾、髮飾、項鍊、胸針等飾品", "region": "日本・東京"},
+  {"booth": "A57", "name": "utsuri", "category": "金工、飾品", "type": "設計", "origin": "日本", "days": [4, 5, 6], "ig": "https://www.instagram.com/utsuri.acc/", "desc": "以「在流轉的季節中穿戴」為主題，想像季節的更迭、舊物所披覆的靜謐、流淌於生命根底的力量等「即使時代改變，仍始終存在的事物」的面貌來創作作品。", "items": "使用自然素材與世界各地工藝素材製作的飾品", "region": "日本・神戶"},
+  {"booth": "A58", "name": "oo", "category": "金工、飾品", "type": "設計", "origin": "日本", "days": [5, 6], "ig": "https://www.instagram.com/oo_desu", "desc": "由兩人共同創作陶作品。彼此隨興捏製大大小小的陶土碎片，像對話般互相交換、混合，在同一個底座上拼貼而成，就像我們聊天般的作品。", "items": "耳飾、戒指、胸針", "region": "日本・大阪"},
+  {"booth": "A59", "name": "MSRY_STATIONERY", "category": "其他", "type": "設計", "origin": "韓國", "days": [4, 5], "ig": "https://www.instagram.com/msry_stationery/", "desc": "MSRY是一個風格文具與生活用品的品牌。2026年我們移居釜山，希望在不同環境下創造新的設計能量，重新出發， 除此之外，我們透過House Tigers Family家虎一家的故事，傳播MSRY的美好生活理念。 每年的冬天，「原創十二生肖」也作為品牌年度創作項目之一，在未來的每一年都將隨著品牌講述主角家虎家族的故事而發展，期許MSRY_STATIONERY 以其獨特的時髦美感和童趣精神，用新的視角，把傳統文化納入，成為亞洲獨特的文具生活品牌。", "items": "明信片 / 海報 / 卡片 / 貼紙 / 紙膠帶 / 筆記本 / 胸章 / 便條紙 /包裝紙 / 手機殼 / 耳機殼 / 票卡夾 / 服飾 / 襪子/ 吊飾 / 夾子 / 抱枕 / 紅包袋 / 春聯 /月曆 /桌曆 / 帽子 / 馬克杯 / 袋包", "region": "韓國・釜山／台灣・台中"},
+  {"booth": "A60", "name": "老3香室", "category": "花藝、氣味", "type": "設計", "origin": "台灣", "days": [4, 5, 6], "ig": "https://www.instagram.com/laoshan_collector", "desc": "以香氣連結時空，從台灣土地汲取靈感，重現珍藏的老香味，並賦予當代詮釋。香味如同個人延伸，猶如衣著展現獨特風格，為日常生活注入自由與儀式感。透過香氣，我們在現代生活中重拾與自然的深厚連結，開啟無限未來想像。", "items": "線香/香氛/器皿", "region": "台灣・高雄"},
+  {"booth": "A61", "name": "Her earrings 她的耳環", "category": "金工、飾品", "type": "設計", "origin": "台灣", "days": [4, 5, 6], "ig": "https://www.instagram.com/her.earrings_1441", "desc": "Her Earrings 擅長以 珍珠 珐琅 水晶 銀 鈦鋼⋯多元複合媒材進行創作飾物，在設計中探索「古典與現代」、「藝術與日常」的平衡點。每件作品皆如一幅可穿戴的詩, 讓我們一起留下那耳上藝術氣息與優柔。", "items": "手作項鍊 手鍊 耳環 耳夾", "region": "台灣・高雄"},
+  {"booth": "A62", "name": "李妮 Lini 紙上工作室", "category": "紙品、文字", "type": "設計", "origin": "台灣", "days": [4, 5, 6], "fb": "https://www.facebook.com/niniihow", "ig": "https://instagram.com/paperrr.art", "desc": "「畫畫的人，寫寫字」李妮Lini 紙上工作室 為藝術家與小紙人組成的繪畫團隊，不定期出沒畫下他人第一印象，寫寫心之俳句紀錄生活每個當下，並傳遞專屬於手繪的溫度。並提供作品訂製、插畫設計等相關服務。", "items": "現場似顏繪畫下對你第一印象，並提供小卡訂製、插畫設計等相關服務", "region": "台灣・新北"},
+  {"booth": "A63", "name": "茫艸", "category": "金工、飾品", "type": "設計", "origin": "台灣", "days": [4, 5, 6], "ig": "https://www.instagram.com/grassdrunk", "desc": "茫艸的創作來自於暫停思考、回到感受。在不預設結果的狀態下順流而作，讓作品自然長出屬於自己的形狀與生命力。", "items": "手工飾品，手飾品、耳環、項鍊。", "region": "台灣・台南"},
+  {"booth": "A64", "name": "Atiny微物營造", "category": "其他", "type": "設計", "origin": "台灣", "days": [4, 5, 6], "ig": "https://www.instagram.com/a_tiny__", "desc": "我們致力於將精緻藝術與創意,融入生活中，俯拾可及的用品,讓美學與純真縈繞在身邊。 可觀賞、可把玩、可動手做的藝術品。", "items": "微物創作", "region": "台灣・高雄"},
+  {"booth": "A65", "name": "波鳥", "category": "金工、飾品", "type": "設計", "origin": "台灣", "days": [4, 5, 6], "ig": "https://www.instagram.com/bobird.studio/", "items": "純銀飾品", "region": "台灣・花蓮"},
+  {"booth": "A66", "name": "小丸和器", "category": "陶作、木藝", "type": "設計", "origin": "台灣", "days": [4, 5, 6], "ig": "https://www.instagram.com/jing_hel", "desc": "專注於釉色與陶藝技法的研究，創作出融合生活與有感受的器物。讓器皿不只是容器，而是日日有它陪伴的風景。", "items": "手作陶器皿，杯、盤、花器、小碟。", "region": "台灣・新北"},
+  {"booth": "A67", "name": "良繕製砌", "category": "陶作、木藝", "type": "設計", "origin": "台灣", "days": [4, 5, 6], "ig": "https://www.instagram.com/wl_kintsugi_pottery", "desc": "「良繕製砌」 意同「良善製器」，心懷善良，手製良繕，完美陶瓷修復與陶瓷製作。 一邊做陶，一邊做修復，將兩者匯聚一處。「生活陶瓷器」以陶瓷為媒材，製作各式生活陶瓷器，期待使用者能從我關注的視角，呈現器物與人之間微妙的完美性，在乎器物襯手度/尺寸/實用性，期待使物件成為使用者下意識中的最好存在。「器物診療室」成為器物的行腳醫生，使用金繼修復技法，四處落腳為各地殘損器物物件問診醫治。", "items": "生活陶瓷器皿、金繼修復物件與服務（器物診療室）", "region": "台灣・高雄"},
+  {"booth": "A68", "name": "satí sensation", "category": "花藝、氣味", "type": "設計", "origin": "台灣", "days": [4, 5, 6], "ig": "https://www.instagram.com/sati.sensation/", "desc": "satí 譯為記憶、繫念、意指穩定的心理狀態。 100% 植物精油的軌跡纏綿成細微的暗香。 以香之名· 引心向上。", "items": "精油織品香水、精油空間織品噴霧、精油蠟燭", "region": "台灣・台中"},
+  {"booth": "A69", "name": "三毛與小白", "category": "金工、飾品", "type": "設計", "origin": "台灣", "days": [4, 5, 6], "ig": "https://instagram.com/evelynn_stone1116", "desc": "✨歡迎光臨✨ 🌟三毛與小白的亮晶晶小屋🌟 我是辰辰，一個用畫筆寫故事的創作者。 在手作與色彩的世界裡，我把生活裡那些細碎又溫柔的光點，化作一件件能陪伴的飾品—— 讓故事，成為你耳畔的一道光。 我的小宇宙裡，住著療癒的三毛、守護的小白， 還有渴望被溫柔照亮的每一個你。 每一幅畫、每一顆手繪墜子， 都藏著祝福與心意，希望它能在你低落、迷路、或開心的時候， 靜靜閃爍、陪你發光✨ 願每一份亮晶晶的作品， 都成為日常裡的小小祝福， 在這裡，讓你找到屬於自己的溫柔與光。🌙💫", "items": "手繪飾品", "region": "台灣・台北"},
+  {"booth": "A70", "name": "Howzzz好事", "category": "陶作、木藝", "type": "設計", "origin": "台灣", "days": [4, 5, 6], "ig": "https://instagram.com/how._.zzz", "desc": "日光緩緩、日常漫漫， 我們在生活的縫隙裡，靜靜等待好事發生。 成立於 2021 年，與一貓一狗為伴， 用雙手記錄陶土的柔軟，也保存手作的溫度。 喜歡以手捏、層層堆疊、讓時間參與其中的方式創作。 貼近生活的節奏，隨著季節流轉、心情變化， 做出能靜靜陪伴日常的陶瓷器皿與小物。", "items": "手捏陶器", "region": "台灣・高雄"},
+  {"booth": "A71", "name": "PIPAN", "category": "花藝、氣味", "type": "設計", "origin": "台灣", "days": [4, 5, 6], "ig": "https://instagram.com/kestudio_pipan", "desc": "Pipan 的發想源於台語的聞香，希望能透過精選的味道，讓所有人體驗愉快與放鬆的感覺。今年想多著重於藝術蠟燭，以各式不同蠟燭呈現，讓商品更豐富。讓 PIPAN 的香氣，為你點綴每個值得紀念的時刻。照亮黑暗的一點亮，為心中帶進一束光。", "items": "空間噴霧、藝術蠟燭、香氛蠟燭", "region": "台灣・台中"},
+  {"booth": "A72", "name": "cy.serendip", "category": "織品、生活選物", "type": "設計", "origin": "台灣", "days": [4, 5, 6], "ig": "https://www.instagram.com/cy.serendip", "desc": "我們是傘繩和毛線編織的小商店，從配色到結構都充滿手作的溫度，毛線的柔軟與傘繩的俐落交織出多樣風格，讓作品兼具實用與設計感！", "items": "編織傘繩+毛線製品、品牌ip周邊", "region": "台灣・桃園"},
+  {"booth": "A73", "name": "yuting jewellery", "category": "金工、飾品", "type": "設計", "origin": "台灣", "days": [4, 5, 6], "ig": "https://www.instagram.com/yutingjewellery", "desc": "Yuting jewellery 2018年成立於台灣，是使用金屬，珐瑯，天然石創作的品牌。 在法國留學的時期，感受到製作飾品帶來的平靜與完成作品的成就感，這份心情一直深深影響著我，希望能把這份心情轉化成作品帶給大家。 喜歡自然的事物和觀察他們的樣貌與細節，並且從中尋找出優雅的線條展示在作品中。重視美感與實用性，並且在兩者之間取得平衡，希望每件作品配戴起來既舒適也能展現出他的美麗。作品風格俐落又不失優雅，對傳統的珐瑯技法也有研究，並且將他運用到珠寶作品中，每件作品都是創作者手工完成，讓金屬飾品充滿生命力。", "items": "金工飾品", "region": "台灣・台北"},
+  {"booth": "A74", "name": "隅隅文房具", "category": "其他", "type": "設計", "origin": "台灣", "days": [4, 5, 6], "ig": "https://www.instagram.com/sumizumi_tw/", "desc": "文具屋｜文具選品｜手作分享｜書寫一隅 期盼我們可以一直以文具、以手寫聯繫彼此 被文具以及生活細語充滿各個角落的小店 用一點點的小物，給自己一點點的療癒♡", "items": "文具紙品選品（日本與韓國品牌之便條紙、明信片、貼紙等等）", "region": "台灣・台南／新竹"},
+  {"booth": "A75", "name": "𝐓𝐡𝐞 𝐘𝐞𝐧 顏謹制", "category": "金工、飾品", "type": "設計", "origin": "台灣", "days": [4, 5, 6], "ig": "https://www.instagram.com/theyen.atelier/", "desc": "金工與手刺繡捕捉日常詩意，凝鍊成細緻的溫柔陪伴", "items": "金工、手刺繡製成各式飾品", "region": "台灣・台中"},
+  {"booth": "A76", "name": "擇日", "category": "陶作、木藝", "type": "設計", "origin": "台灣", "days": [5, 6], "ig": "https://instagram.com/zerih.studio", "desc": "「選擇最好的，放進你的日子裡。」 製作每一件作品時，我總想像人們使用它的當下。在理性而銳利的線條之中，反覆拿捏美感與實用的平衡，讓器物自然融入日常。對我而言，器物走入生活，被以各自的方式使用與理解，作品也在那樣的過程中逐漸完整。", "items": "手作陶瓷品：杯，盤，花器，盆器等等", "region": "台灣・台南"},
+  {"booth": "A77", "name": "宅心 heim", "category": "花藝、氣味", "type": "設計", "origin": "台灣", "days": [4, 5, 6], "ig": "https://www.instagram.com/heim.official", "desc": "宅不僅代表家、棲地，也是習性與內心的映照。我們運用銀器、晶石手工製飾，延伸氣味語言，細細述說石、木與花草的自然氣息，譜寫出內斂溫柔的內在風景，在配戴與氣味之間，靜靜安放生活的心緒。", "items": "香氣、飾作（類別比例各半）", "region": "台灣・台北"},
+  {"booth": "A78", "name": "山號窯事", "category": "陶作、木藝", "type": "設計", "origin": "台灣", "days": [5], "fb": "https://www.facebook.com/KilnNo3", "ig": "https://instagram.com/kiln_no3", "desc": "『我不在山裡，就是在往山裡的路上。』 山號窯事座落於陽明山中，由爺爺的老紅磚房改造而成。貓咪靜靜陪伴、山林與花草圍繞，靈感在日常裡自然發生。作品清新有趣，源自 自然與生活片刻，期望陶器不被收藏在櫥窗，而是成為餐桌、書桌、日常風景的一部分，陪你一起過日子。", "items": "手作陶", "region": "台灣・台北"},
+  {"booth": "A78", "name": "山海 生活藝術。設計", "category": "陶作、木藝", "type": "設計", "origin": "台灣", "days": [6], "ig": "https://www.instagram.com/shanhai_art_ceramics/", "desc": "是捏土人也是插花人，來自台東的陶藝品牌，將在地生活與文化經驗轉化成各種陶器，並擅長以台灣植物創作生活花藝", "items": "生活陶", "region": "台灣・台東"},
+  {"booth": "A79", "name": "無色綻放", "category": "紙品、文字", "type": "設計", "origin": "台灣", "days": [5], "ig": "https://www.instagram.com/siyun_studio", "desc": "以花草、影子與紙為靈感，融合插畫、設計與攝影，探索紙張的各種可能，在日常之中創造出兼具美感與實用的紙雜貨。", "items": "筆記本、便箋、萬用手冊內頁、紙膠帶、貼紙、卡片、包裝紙", "region": "台灣・台南"},
+  {"booth": "A79", "name": "Yi-Po Ceramics", "category": "陶作、木藝", "type": "設計", "origin": "台灣", "days": [6], "ig": "https://www.instagram.com/yipoceramics", "desc": "作品以色彩與造型為核心，運用黑白灰與低飽和色調，呈現沉靜而細膩的視覺語言。造型上融合幾何結構與手作痕跡，線條簡約卻富有變化，在理性秩序中保留感性的流動，使器物展現平衡而獨特的存在感。", "items": "陶瓷器皿", "region": "台灣・台南"},
+  {"booth": "A80", "name": "NALIO", "category": "花藝、氣味", "type": "設計", "origin": "台灣", "days": [4, 5, 6], "ig": "https://www.instagram.com/nalioscent/", "desc": "來自高雄的香氛蠟燭品牌，創立於2020年 6月，以城市意象作為香氣設計，探索關於每個城市的氣味連結。台灣製作的手工蠟燭使用 100%植物蠟，以環境友善的理念進行製作及包裝，提供使用完的燭杯再次填充的服務，讓容器可以再循環使用。 循環、感知、旅行哲學", "items": "香氛蠟燭", "region": "台灣・高雄"},
+  {"booth": "A81", "name": "DAPB可愛手工軟陶小物", "category": "金工、飾品", "type": "設計", "origin": "台灣", "days": [4, 5, 6], "ig": "https://www.instagram.com/dapb_cute_clay/", "desc": "DAPB 可愛軟陶小物是一個從日常出發的手作品牌。 我喜歡把顏色、形狀與情緒揉進作品裡， 希望每件飾品都能陪著戴的人，帶來一點溫度和小小的快樂。 主要作品包含軟陶、琉璃、串珠等材質， 每個配色都是多次調整後，找到最平衡的那個版本。 對我來說，飾品是一份能陪伴心情的力量。 DAPB 想傳達的是真誠、溫柔與手作的細膩感， 也希望每個收到作品的人，都能感受到那份被用心對待的溫度。", "items": "主要販售：手作軟陶戒指、手作軟陶耳環、手作軟陶項鍊、手作琉璃耳環、串珠戒指、串珠手鍊", "region": "台灣・新北"},
+  {"booth": "A82", "name": "老林雜貨travelin", "category": "金工、飾品", "type": "設計", "origin": "台灣", "days": [4, 5, 6], "ig": "https://www.instagram.com/travelinwen", "desc": "「老林雜貨」 旅行是我的養分，我因旅行而開始手創。 Lin是我的名字，Travelin 是旅行與我的結合。從2015開始的選物之旅，到後面開始結合自己的設計與手作，於是Travelinhandmade系列因此而誕生。希望我一直帶著Travelin旅行生活，Travelin 不只是Lin的選物之旅。旅行中遇到的每一個故事，都是創作的養分。不是每一個作品都有故事，但有故事的，都深深烙印在我的腦海裡。", "items": "金工半寶石飾品", "region": "台灣・台東"},
+  {"booth": "A83", "name": "Dear meteor 親愛流星", "category": "紙品、文字", "type": "設計", "origin": "台灣", "days": [4, 5, 6], "ig": "https://www.instagram.com/dear_meteor_04/", "desc": "我的創作，源自日常—— 那些風吹過的午後、擦身而過的小花、書頁中悄悄夾住的葉影。 透過手繪插畫主要使用油性粉彩創作，將生活中微小卻閃亮的片段，一筆一畫地記錄下來。", "items": "紙製品", "region": "台灣・新北"},
+  {"booth": "A84", "name": "SURELY Design", "category": "織品、生活選物", "type": "設計", "origin": "台灣", "days": [4, 5, 6], "ig": "https://www.instagram.com/surely_design/", "desc": "源於姪女的一句：「我的衣服是姑姑做的。」開啟了我的製衣旅程；將愛與想像縫進布料，透過一衣兩穿與親子裝設計，簡化日常穿搭繁瑣，為全家人留出陪伴的餘裕，也讓親子關係在烏托邦裡更純粹。", "items": "親子手工訂製服飾", "region": "台灣・高雄"},
+  {"booth": "A85", "name": "島嶼日常 shimanohi", "category": "皮革工藝", "type": "設計", "origin": "台灣", "days": [4, 5, 6], "ig": "https://www.instagram.com/shimanohi.tw", "desc": "「島嶼日常 shimanohi」以簡約、實用理念為出發點考量去設計出耐用又好看的皮革物件。", "items": "手作皮革", "region": "台灣・雲林"},
+  {"booth": "A86", "name": "象往", "category": "金工、飾品", "type": "設計", "origin": "台灣", "days": [4, 5, 6], "ig": "https://www.instagram.com/elephantsgogo", "desc": "象往，取中文『嚮往』諧音，以守護象群為初衷，將傳承千年的「銀絲工藝」結合現代文化，透過手作金工創造充滿南洋風格、特異且不獨行的各類銀飾作品；同時透過實際行動援助象群，為自然保育盡一份心力；願每個出自象往的作品都能長久陪伴大家，在邁向未來的路上自信展現最理想的自己。", "items": "作品類型包含戒指、耳環、手鍊、手鐲及項鍊，全產品皆採用純銀製作，同時結合礦石、珍珠、貝殼等自然元素", "region": "台灣・新北"},
+  {"booth": "A87", "name": "dodu", "category": "陶作、木藝", "type": "設計", "origin": "台灣", "days": [4, 5, 6], "ig": "https://www.instagram.com/dodu.ceramique", "desc": "利用獨一無二的瓷器 讓生活變得 _ 有點優雅 法國留學回來的主理人 用自己獨特眼光 手工打製每一件_ 美的物件", "items": "瓷器", "region": "台灣・桃園"},
+  {"booth": "A88", "name": "可居 The Livable Studio", "category": "金工、飾品", "type": "設計", "origin": "台灣", "days": [4, 5, 6], "ig": "https://www.instagram.com/thelivablestudio/", "desc": "【 可居工作室理念 】 “ 可居是創造者的安身之處，如同藝術對人的存在之包容。” 可居 The Livable Studio，為一位在台北的個人工作室，時而作為日常起居所，時而作為物件生產所。 主理人Rong為金工與陶藝創作者，相信藉由耕耘的勞動與精神，能夠找回意識秩序。日日運用雙手從事工藝，在金屬與陶兩種媒材中自由轉換，自飾品至各式家飾器物都在她豐富的創作品項中。 在金工『植物與珠寶迷 Botanical & Jewellery Lover』系列作品中，Rong運用真正的植物來做創作，將植物透過古老的實物蠟技法，鑄造轉化成為姿態動人的飾品，容易腐朽的生命就此得以被永久留存，繼續綻放獨一無二的生命力！ 陶器則以生活器皿為主，Rong深信製作出能夠與我們日日相伴的器皿，透過撫觸、觀察手製的表面質地，能夠引發我們對於生命的好奇心與感懷。", "items": "金工飾品/陶器/家飾器物", "region": "台灣・台北"},
+  {"booth": "A89", "name": "Ggoomstudio", "category": "織品、生活選物", "type": "設計", "origin": "台灣", "days": [4, 5, 6], "ig": "https://www.instagram.com/ggoom_studio/", "desc": "每一個細膩手作的瞬間，加入對夢想的溫柔想像。ggoom，來自韓語「꿈」的夢，加一點浪漫、加一點夢幻，像魔法般——。每個女孩心中都是一位少女，願妳變成更漂亮的自己！", "items": "手作袋物、手做髮飾、手機背帶", "region": "台灣・新北"},
+  {"booth": "A90", "name": "S'orienter", "category": "金工、飾品", "type": "設計", "origin": "台灣", "days": [4, 5, 6], "ig": "https://www.instagram.com/sorienter/", "desc": "喜愛穿搭，把各種非主流特色飾品與特色穿搭結合，由於現代流行趨勢普遍喜愛輕巧便攜的簡約飾品，對於此趨勢希望能夠藉由自己的一點點影響力，讓更多的人認識、嘗試配戴各種不同的特色飾品，並藉由自我審美，搭配客人的喜愛特色，創造出從未嘗試過但卻適合更富有個人風格特色的搭配， 無論是喜愛簡約、浮誇或任何風格，都可以在我們家找到專屬於自己的不撞款飾品。", "items": "耳環 戒指 項鍊 手鍊 耳骨夾 胸針", "region": "台灣・台中"},
+  {"booth": "A91", "name": "Fusion Ceramics", "category": "陶作、木藝", "type": "設計", "origin": "台灣", "days": [4, 5, 6], "ig": "https://www.instagram.com/ceramicsfusion/", "desc": "「Fusion creates possibilities.」融合，是創造無限可能的起點。 在 Fusion 工作室裡，每一次土料的混合、釉藥的攪拌、溫度與濕度的浮動，都是一場與自然的嚴謹實驗。讓我們最著迷的，不是器皿的一枝獨秀，而是它們進入空間後，那份無聲卻溫暖的陪伴。 我們刻意保留了土質最純粹的原色與質地，讓精心設計的物件能像空氣般自然而然地融入日常。陶器們不打算爭奇鬥艷，它們默默地在清晨的一杯茶、或深夜的一盞燈光下，淘氣地為空間加分、隱密地提升生活格調。 Fusion是一份理性的工藝堅持，也是一份感性的生活提案。我們期待用最踏實的溫度，與生命一起堆疊出生活的質感。", "items": "陶藝品", "region": "台灣・新北"},
+  {"booth": "A92", "name": "月門", "category": "陶作、木藝", "type": "設計", "origin": "台灣", "days": [4, 5, 6], "ig": "https://instagram.com/moongate_ceramics", "desc": "月門 山裡生活做陶的人 冬日木燼灰 春泥土生苔 以施薄釉與灰釉技巧 尋覓苔痕 木紋 霧氣的細微蹤跡… 每一件山裡誕生的器皿 都蘊藏著 自然的氣息 與之呼吸。", "items": "陶器皿（花器、杯碗盤、茶道具）", "region": "台灣・台北"},
+  {"booth": "A93", "name": "山微微 sunweiwei", "category": "紙品、文字", "type": "設計", "origin": "台灣", "days": [4, 5, 6], "ig": "https://www.instagram.com/sunwwwwei/", "desc": "「山微微」取自山中的微風、孩子的微笑。品牌創立自2021年，有全台各地市集、展會、個展、繪本出版等豐富經歷。 以自然、動物、 孩子為靈感，創作療癒的森林系的奇想插畫。運用水彩手繪，鮮明且柔軟的色調，展開充滿想像力的小小世界。 從市集開始走入大眾，喜歡親自向願意駐足觀看的人們，介紹作品故事，現場似顏繪的服務，目前以服務超過兩千人—用繽紛的彩色畫出大家幸福的模樣。", "items": "繪本、明信片、美術筆、貼紙 、吊飾、似顏繪", "region": "台灣・新北"},
+  {"booth": "A94", "name": "Su Natural", "category": "花藝、氣味", "type": "設計", "origin": "台灣", "days": [4, 5, 6], "ig": "https://www.instagram.com/su__natural", "desc": "從天然手工皂延伸自己熱愛的香氛產品 每一項產品都以極簡配方、純植物成分與永續包裝作，不僅療癒感官，更為身體與地球帶來溫柔的呵護。", "items": "手工皂、蠟燭、擴香", "region": "台灣・台中"},
+  {"booth": "A95", "name": "keyto art lab 牙籤", "category": "紙品、文字", "type": "設計", "origin": "台灣", "days": [4, 5, 6], "ig": "https://www.instagram.com/keyto_art_lab/", "desc": "KEYTO Art Lab 的名字來自「牙籤」這個日常又熟悉的小元素。 它與餐桌、與生活、與品味有關，也象徵一種面對日常的態度—— 簡單、自在，不刻意張揚， 帶著一點幽默感，也保留對生活細節的觀察與想像。", "items": "插畫創作/週邊商品販售/商業合作", "region": "台灣・台中"},
+  {"booth": "A96", "name": "達比阿布Dabby Abu", "category": "紙品、文字", "type": "設計", "origin": "台灣", "days": [4, 5, 6], "ig": "https://www.instagram.com/dabby.abu", "desc": "將人物轉化為可愛貓咪形象的似貓繪，讓參與者都能體驗化身為專屬貓咪角色的樂趣，透過現場手繪所傳遞的溫度與情感，將當下最美好的模樣化為一幅充滿紀念價值的作品，讓這份溫暖隨著畫作一同被帶回家，成為珍藏的回憶。", "items": "似顏繪、明信片、貼紙", "region": "台灣・新北"},
+  {"booth": "A97", "name": "羊小路", "category": "紙品、文字", "type": "設計", "origin": "台灣", "days": [4, 5, 6], "ig": "https://www.instagram.com/dear_road", "desc": "羊小路主打插畫，想要畫出兩種東西： 那些說不出口的事，以及捧在手心上的祝福。 這裡最多的是明信片，也有使用不同媒材的原畫和手作，每一個背後都有故事。 希望妳或你能在這裡找到屬於自己的故事，在繁忙的生活中慢下來，好好寫一封信、好好愛自己。", "items": "手繪/印刷明信片、文創商品（紙膠帶、貼紙、吊飾、磁鐵、便條本）、手作毛根棒娃娃（含娃衣）、黏土公仔、似顏繪", "region": "台灣・新北"},
+  {"booth": "A98", "name": "List<JJJ>", "category": "織品、生活選物", "type": "設計", "origin": "台灣", "days": [4, 5, 6], "ig": "https://www.instagram.com/jjj.list", "desc": "List<JJJ> ：The product lists made by JJJ. 是一間專門做鉤針編織及鉤針教學的店，在日常的挑線及編織中，找尋到自己最喜歡的模式，鉤織出喜歡自己的模樣。", "items": "包包、收納小物、吊飾，12月聖誕季節會推出相關物品。", "region": "台灣・台南"},
+  {"booth": "A99", "name": "大熊貓", "category": "其他", "type": "設計", "origin": "台灣", "days": [4, 5, 6], "ig": "https://www.instagram.com/dapandatw/", "desc": "\" 大熊貓 \"是一個專門從事熊貓相關創作的品牌，透過不同的媒材與技術來呈現熊貓的迷人之處，並持續嘗試各種表現手法連結熊貓創作，跟大眾分享與熊貓相關的一切點點滴滴。", "items": "手作絹印布製品(包包，海報，T-shirt)，文具類(貼紙，卡片，掛飾，磁鐵)", "region": "台灣・台南"},
+  {"booth": "A100", "name": "多重宇宙阿露x月燈所", "category": "紙品、文字", "type": "設計", "origin": "台灣", "days": [4, 5, 6], "ig": "https://www.instagram.com/multiverse_lu", "desc": "月燈所是一個以「燈」為靈感出發的手帳文具品牌，透過印章、貼紙與紙製品，記錄日常生活中微小卻溫柔的片刻。 品牌延伸出「燈燈宇宙」角色系列，將不同性格的燈具轉化為角色，陪伴使用者在書寫與生活中找到情緒的出口與療癒感。 目前主要創作原創印章與手帳周邊，並持續透過市集與網路販售", "items": "原創印章（木頭章／膠板章）、印章套組、手帳貼紙、紙膠帶、明信片、鑰匙圈等文創周邊，並設有扭蛋活動（隨機印章與貼紙）", "region": "台灣・南投"},
+  {"booth": "A101", "name": "I-Shan13", "category": "金工、飾品", "type": "設計", "origin": "台灣", "days": [4, 5, 6], "ig": "https://www.instagram.com/ishan13.tw", "desc": "I-Shan13 承襲傳統金工技法，將細緻插畫線條轉化為一件件優雅的隨身雕塑。我們堅持純手工藝的溫度，在繁複的金屬敲花與金工工藝中，將大自然與生活美學融入設計，打造獨一無二的飾品。", "items": "金工、飾品、花藝", "region": "台灣・台北"},
+  {"booth": "A102", "name": "KUÂN KUÂN", "category": "金工、飾品", "type": "設計", "origin": "台灣", "days": [4, 5, 6], "ig": "https://www.instagram.com/kuan_kuan_studio", "desc": "KUÂN KUÂN 品牌理念 以銀、銅和天然礦石為素材，從植物、森林和大自然中汲取靈感，創作出與自然息息相關的飾品，展現生命力與自然之美。", "items": "自己設計的金工、礦石飾品", "region": "台灣・宜蘭"},
+  {"booth": "A103", "name": "RESPOON", "category": "金工、飾品", "type": "設計", "origin": "台灣", "days": [4, 5, 6], "ig": "https://www.instagram.com/respoon_studio", "desc": "RESPOON 專門用古董餐具手工改製的台灣品牌，老闆們親自挑選並蒐集來自世界各地的湯匙與叉子，重新打造成戒指或項鍊及其他飾品，每件作品都承載著時間的痕跡與故事。我們相信銀器不只是餐桌上的工具，更能延續成為陪伴生活的飾物，讓每一件飾品都擁有獨一無二的靈魂。", "items": "湯匙戒指，項鍊，手環，耳夾，鑰匙圈等飾品", "region": "台灣・新北"},
+  {"booth": "A104", "name": "由木25", "category": "其他", "type": "設計", "origin": "台灣", "days": [4, 5, 6], "ig": "https://www.instagram.com/yumu25.select_", "desc": "旅行途中遇見的人與物，總在不經意間留下痕跡。 來自旅行與日常的相遇。這裡收藏台灣跟日本手作物件與創作者的心意，讓作品帶著時間與溫度進入生活。 我們相信慢下來選擇，是對人與物最誠實的對待方式.", "items": "台灣、日本手作選物", "region": "台灣・新北"},
+  {"booth": "A105", "name": "#bs", "category": "紙品、文字", "type": "設計", "origin": "台灣", "days": [4, 5, 6], "ig": "https://www.instagram.com/b_s_write", "desc": "#bs 是一個手寫文字品牌，透過書寫將溫暖傳遞給每位讀者。因為喜歡寫字，積極與世界各地各地紙材藝術家合作，並在旅行中尋覓特色的手抄紙材，現場為來訪者書寫專屬手稿作品。這些文字不只是字句，更是故事的交換與生活的陪伴，願在你旅途中留下片刻溫柔。", "items": "現場書寫手工紙手稿作品，以及相關手寫文創商品（包含：零錢包、防水貼紙、霧面徽章、風景明信片）", "region": "台灣・高雄"},
+  {"booth": "A106", "name": "金英果", "category": "紙品、文字", "type": "設計", "origin": "台灣", "days": [4, 5, 6], "ig": "https://www.instagram.com/mosstracegreen", "desc": "植物是與狗狗散步的日記，臉龐帶來交流的延伸，全部抓進畫紙裡，記錄苗栗的鄉間生活。", "items": "植物年曆、月曆、明信片；似顏繪", "region": "台灣・苗栗"},
+  {"booth": "A107", "name": "SUNDAY stamp and more", "category": "紙品、文字", "type": "設計", "origin": "日本", "days": [4, 5, 6], "ig": "https://www.instagram.com/thesunday/", "items": "印章、插畫雜貨", "region": "日本・東京"},
+  {"booth": "A108", "name": "TOMIGAYA Letterpress", "category": "紙品、文字", "type": "設計", "origin": "日本", "days": [4, 5, 6], "ig": "https://www.instagram.com/letterpressletters/", "desc": "我們是位於東京澀谷區富谷的活版印刷（Letterpress）創意工作室，使用珍貴的英文字母木活字製作設計商品。善用古董木活字特有的刮痕與飛白所帶來的文字魅力，提出數位無法呈現的獨特產品。", "items": "活版紙文具（卡片、筆記本）及活版字體設計托特包等", "region": "日本・東京"},
+  {"booth": "B01", "name": "かぶんの寫真館", "category": "紙品、文字", "type": "設計", "origin": "台灣", "days": [4, 5, 6], "ig": "https://www.instagram.com/jiawen_draw", "desc": "日系似顏繪以簡潔線條與柔和配色呈現人物神韻，略帶Q化比例與留白，營造輕盈清新的氛圍。不強調寫實，而是將日常與情感轉化為風格化的自己，適合收藏或作為禮物。", "items": "似顏繪、週邊文創商品", "region": "台灣・嘉義"},
+  {"booth": "B02", "name": "Hermoso Cimi", "category": "金工、飾品", "type": "設計", "origin": "台灣", "days": [4, 5, 6], "ig": "https://www.instagram.com/hermoso_tw", "desc": "Hermoso Cimi 是一個擁抱花朵與珍珠之美的手作飾品品牌。透過清透的樹脂，將花與珍珠的細緻姿態凝結在作品中，每一件都承載著溫柔與心意，期盼把獨特而迷人的氣質傳遞給每一位佩戴者。", "items": "手作日本樹脂工藝飾品、手繪花繪飾品、珍珠首飾", "region": "台灣・高雄"},
+  {"booth": "B03", "name": "Jouer x Prockr職人手作", "category": "織品、生活選物", "type": "設計", "origin": "台灣", "days": [4, 5, 6], "fb": "https://www.facebook.com/Jouer8.tw", "fb2": "https://www.facebook.com/Prockrdesign", "desc": "以職人手作的溫度， 體貼每個勇於出走的靈魂 Prockr森系，陪你上山下海 Jouer玩樂，與你漫遊日常 Jouer X Prockr 最好的旅伴", "items": "自有品牌開發設計與製作，手機背帶，相機背帶及周邊配件", "region": "台灣・台中"},
+  {"booth": "B04", "name": "Miss Summer", "category": "金工、飾品", "type": "設計", "origin": "香港", "days": [4, 5, 6], "ig": "https://www.instagram.com/misssummer.atelier", "desc": "製作布花始於2012年。 從白布逐片剪裁，染上四季更迭的色彩，綴以古董蕾絲素材，為日常衣飾加上獨一無二的優雅質感。", "items": "布花飾物、原創服飾", "region": "香港"},
+  {"booth": "B05", "name": "SOLA獨處", "category": "金工、飾品", "type": "設計", "origin": "台灣", "days": [5, 6], "ig": "https://www.instagram.com/solajewelry_/", "desc": "SOLA是西班牙文中女人獨處的意思 盼我們用天然石療癒了你的獨處時刻 陪你在靜好時光中獨處 也在忙碌之中找回自己 我們相信美不必張揚 期許你的獨處是優雅而細緻的 讓那些不經意綻放的美 悄悄散落在日常之中", "items": "項鍊、手鍊、戒指和耳飾（使用繞線、串珠和編繩的技法將S925 純銀、14K Gold Filled 注金結合各式天然石）", "region": "台灣・嘉義"},
+  {"booth": "B06", "name": "日青屾行", "category": "其他", "type": "設計", "origin": "台灣", "days": [4, 5, 6], "ig": "https://www.instagram.com/baba__babu", "desc": "日青屾行 - 天氣好的時候就去山裡走走吧！ 日青合為晴，屾，音念ㄕㄣ，義為兩座相鄰的山。 / 『日青屾行』是由Toriko和CLZ一起經營的藝術工作室品牌，工作室坐落在宜蘭，兩人共同研發，以紙張及各種纖維製作出新的媒材 - 「複合樹脂纖維材料」來從事藝術創作及雕塑作品，平時以展覽為主接案為輔，近期開始著手創作一些居家選品及插畫周邊。 / 「我們期許自己擁有纖維般的柔軟 並能相互交織成岩石般的堅定。」 我們希望能將創作變成生活能貼近的居家選品 有燈具、有花器、有盤子燭台，也有對生活的想像，我們試圖在一刀一抹之間找到自我的平衡", "items": "自己調配的復合紙纖維材料製作的藝術雕塑、花器、壺承、燈具、香插等紙纖維居家藝品", "region": "台灣・宜蘭"},
+  {"booth": "B07", "name": "霂槑工作室", "category": "織品、生活選物", "type": "設計", "origin": "台灣", "days": [5, 6], "ig": "https://www.instagram.com/moodmate_studio", "desc": "以自然材質與手作工藝，創造陪伴生活的器物。透過木雕與編織創作，讓自然的紋理、材質與時間的痕跡被保留下來， 讓作品不只是物件，而是能融入日常、靜靜存在的生活夥伴，在每一次使用中，帶來溫度與安定感。", "items": "織品、木作", "region": "台灣・桃園"},
+  {"booth": "B08", "name": "李瑾倫工作室", "category": "紙品、文字", "type": "設計", "origin": "台灣", "days": [5, 6], "desc": "李瑾倫工作室由插畫家李瑾倫創立，是以繪本、插畫與動物教育為核心的文創品牌。工作室延續李瑾倫溫柔細膩的創作風格，推出書籍、教材、插畫商品與各式文創品，透過故事傳遞理解動物、陪伴生活的理念。", "items": "明信片、繪本、書籍、色鉛筆、紙膠帶、貼紙、杯帶、帆布袋", "ig": "https://www.instagram.com/chinlun_lee/", "region": "台灣・高雄"},
+  {"booth": "B09", "name": "a plant studio", "category": "紙品、文字", "type": "設計", "origin": "台灣", "days": [5, 6], "ig": "https://www.instagram.com/aplantstudio2021/", "desc": "以自身設計開發的植物圖樣為核心，延伸創作「植感生活」系列周邊產品，將自然觀察轉化為日常使用的設計語言。", "items": "身高量表 / 貼紙 / 海報 / 飲料提網 / 明信片 / 筆記本...", "region": "台灣・台南"},
+  {"booth": "B10", "name": "Mountopia 山托邦", "category": "金工、飾品", "type": "設計", "origin": "台灣", "days": [5, 6], "ig": "https://www.instagram.com/mountopia.tw/", "desc": "Mountopia 是一個以自然地景為靈感的礦石設計品牌，實體門市與工作室位於台北大安捷運站附近的三樓空間，品牌誕生於兩位創辦人對登山與礦石收藏的共同熱愛，「Mountopia」品牌命名由 Mountain 與 Utopia 組成，象徵一處連結城市與自然的理想之地，從蒐藏者的視角出發，將礦石飾品視為可被轉譯的自然片段。產品涵蓋礦石飾品、原礦吊飾、線香座與桌燈，讓礦石從被收藏的存在，延伸為融入日常的風格物件。", "items": "礦石吊飾、礦石飾品", "region": "台灣・台北"},
+  {"booth": "B11", "name": "Witch Diary 女巫日記", "category": "金工、飾品", "type": "設計", "origin": "台灣", "days": [4, 5, 6], "ig": "https://www.instagram.com/witchdiary_studio", "desc": "女巫日記每一頁都承載著一段獨特的故事。將每個瞬間感知到的閃光與情緒，化作飾品的模樣，具象化的記錄下來，也許某個片刻會有人找到自己的共鳴。運用各式金工技法（建構、蠟雕、敲花）製作造型風格特殊的飾品。", "items": "金工飾品，純銀為主、些許黃銅。 戒指、項鍊、耳環。", "region": "台灣・新北"},
+  {"booth": "B12", "name": "GIN SELECT 手作天然珍珠飾品", "category": "金工、飾品", "type": "設計", "origin": "台灣", "days": [4, 5, 6], "ig": "https://instagram.com/gin_select", "desc": "手工天然巴洛克珍珠飾品，每一件作品都是我親手挑選珍珠、設計、製作，巴洛克珍珠有著它獨特的形狀，透過手作，賦予每件作品溫度，獨一無二，且附有生命力。", "items": "手作天然珍珠飾品", "region": "台灣・台中"},
+  {"booth": "B13", "name": "Jocelyn Flores", "type": "設計", "origin": "台灣", "days": [4, 5, 6], "ig": "https://www.instagram.com/jocelynflores.tm", "desc": "創作以手工陶瓷器物與香氛為核心，以陶瓷、氣味與日常生活空間連結，將視覺延伸至嗅覺體驗，傳遞安定、溫柔且具有陪伴感的日常美學。 對我而言，陶藝與香氛不只是創作，更是在低潮中尋找屬於個人「為什麼」的旅程；透過設計與試香獲得抒發與靈感，找回力量，也期盼把這份溫度傳遞給更多人。", "items": "陶瓷香氛蠟燭、陶瓷作品及香氛產品等", "category": "花藝、氣味", "region": "台灣・台中"},
+  {"booth": "B14", "name": "隅光YU GUANG", "category": "金工、飾品", "type": "設計", "origin": "台灣", "days": [4, 5, 6], "ig": "https://www.instagram.com/yuguang_official/", "desc": "隅光的創作，從鋼與珍珠出發，延伸到更多材質之間的對話。 金屬的重量、珍珠的光澤， 線材纏繞時留下的溫度， 在交錯之中，形成飾品誕生前的語言。 每一次創作， 都是一場關於重組與交織的實驗。 在剛與柔之間， 找到剛剛好的平衡， 留下剛剛好的存在感。", "items": "飾品", "region": "台灣・新北"},
+  {"booth": "B15", "name": "喃喃自語Nannan.ing", "category": "金工、飾品", "type": "設計", "origin": "台灣", "days": [4, 5, 6], "ig": "https://instagram.com/nannan.ing", "desc": "「喃喃自語 」 ：手作的過程也不斷的與自己對話。 靜下心來讓靈感自然的流動 透過雙手直覺揉製軟陶 產出的紋路總是未知及驚喜。 如同人生的路上一切都是無法預測 沈浸在當下，去享受每個片刻、突如其來的美好 將手作帶給我的愛與平靜 化作祝福賦予飾品新的靈魂 〰︎ 想用最純粹的心療癒人們。", "items": "手作軟陶耳環", "region": "台灣・台南"},
+  {"booth": "B16", "name": "熬夜小姐", "category": "織品、生活選物", "type": "設計", "origin": "台灣", "days": [4, 5, 6], "ig": "https://www.instagram.com/stayeduplate.2018/", "desc": "熬夜 是日常的興奮劑， 減肥 從不在人生清單中， 選擇 每天都穿的愉快些， 希望 我喜歡的變成你明天的快樂", "items": "服飾、手作飾品", "region": "台灣・台中"},
+  {"booth": "B17", "name": "四行倉庫古物工坊", "category": "其他", "type": "設計", "origin": "台灣", "days": [4, 5, 6], "desc": "我們主要整理修復販售各式台灣早期生活器具、古家具、空間佈置物品、收藏老件", "items": "早期古道具", "ig": "https://www.instagram.com/s0953631007/", "region": "台灣・台中"},
+  {"booth": "B18", "name": "時移中古", "category": "其他", "type": "設計", "origin": "台灣", "days": [4, 5, 6], "ig": "https://www.instagram.com/atgb_times", "desc": "時移為中古腕錶選物品牌，由具設計背景的專業鐘錶職人策選與保養，透過梳理各年代腕錶設計美學與時代語彙，拾起歲月遺落的美好，讓承載故事與時光印記的經典，在當代日常再次閃耀。", "items": "中古腕錶選物（女錶為主，涵蓋1960–2000年代）", "region": "台灣・台北"},
+  {"booth": "B19", "name": "Faveme古董選物", "category": "其他", "type": "設計", "origin": "台灣", "days": [4, 5, 6], "ig": "https://www.instagram.com/faveme.tw/", "desc": "我們是時間的旅人，蒐羅世界各地的古董手錶、中古飾品收藏玩具，與古道具擺件。收藏歲月裡的回憶與故事，尋回那些被時光溫柔留下的美好瞬間。", "items": "古董手錶、收藏玩具、中古飾品、古道具小擺件", "region": "台灣・台北"},
+  {"booth": "B20", "name": "丘葵 okra okra", "category": "金工、飾品", "type": "設計", "origin": "台灣", "days": [5, 6], "ig": "https://www.instagram.com/okraokra.studio", "desc": "秋葵橫切面的小星星，是日常中驚喜的小亮點。愛吃秋葵，也喜愛山丘與花草的女子，用刺繡收集生活裡的微光，將柔軟的感受與清新的色調，化作丘葵一件件飾品，願它們成為你身上的小星光，陪你自在地裝扮喜歡的模樣。", "items": "刺繡耳環、胸針，預計會有刺繡包袋", "region": "台灣・新北"},
+  {"booth": "B21", "name": "YC Object Studio", "category": "陶作、木藝", "type": "設計", "origin": "台灣", "days": [5, 6], "ig": "https://www.instagram.com/ycobject.studio/", "desc": "很喜歡柳宗悅的一句話：器物，唯有透過使用才會產生美。由此出發我專注於製作能被日常使用的陶器物們，也許是因為在苗栗長大，茶的記憶被喚醒，開始製作茶器具，常常被茶人使用茶具的瞬間感動，更能體會到製陶的句號不是在窯裡，反而是人與它相遇的起點。", "items": "陶器皿 花器 茶具", "region": "台灣・苗栗"},
+  {"booth": "B22", "name": "一隅泥器", "category": "陶作、木藝", "type": "設計", "origin": "台灣", "days": [4, 5], "ig": "https://www.instagram.com/corner.ceramic", "desc": "作品造型多以圓潤、飽滿的曲線為主， 風格融合古典與現代， 帶著一點夢幻的調性， 融入各種生活風格， 讓器物成為生活中低調沉穩的裝飾。 理想是以陶創造出個人風格， 營造一個屬於自己溫馨的小角落， 讓生活一隅有陶相伴。", "items": "生活陶器", "region": "台灣・新北"},
+  {"booth": "B23", "name": "kinoko room", "category": "金工、飾品", "type": "設計", "origin": "台灣", "days": [5, 6], "ig": "https://instagram.com/kinoko.room", "desc": "在房間裡蘑蘑菇菇，慢慢地手縫、刺繡，刺繡為創作基礎，搭配閃亮亮的各式材質；以白色與透明為主要創作色調。期待製作出融入日常、讓心情小小喜悅的飾品們。", "items": "飾品", "region": "台灣・新北"},
+  {"booth": "B24", "name": "Little Fairies", "category": "織品、生活選物", "type": "設計", "origin": "台灣", "days": [4, 5, 6], "ig": "https://www.instagram.com/studio_little_fairies/", "desc": "Little Fairies琢磨於時間的痕跡。 以分享經過整理與修復的歐洲古董娃娃為主軸，同時也有自己創作的織品燈具、刺繡別針、及紙娃娃框畫等紙類與古董娃娃的周邊希望能夠一同分享這些時間洗禮的美好，並將歷久彌新的東西帶給大家。", "items": "修復的古董娃娃、刺繡別針、織品燈具、紙娃娃框畫、古董娃娃貼紙&吊飾、珍珠&捷克琉璃珠飾品、手繪娃娃海報及卡片", "region": "台灣・新北"},
+  {"booth": "B25", "name": "移動花舖", "category": "織品、生活選物", "type": "設計", "origin": "台灣", "days": [4, 5, 6], "ig": "https://www.instagram.com/orip.nu.nakaw", "desc": "花草微型鉤織：將自然濃縮在掌心，讓這座花園不受時空限制，隨著步伐自由移動，在日常生活中靜靜盛開。", "items": "胸針/耳飾/擺件", "region": "台灣・新北"},
+  {"booth": "B26", "name": "糸赤帽子屋", "category": "織品、生活選物", "type": "設計", "origin": "台灣", "days": [4, 5, 6], "ig": "https://www.instagram.com/mee.tsu", "desc": "糸為材，赤為心。 糸赤成立於2013年十月，開始於一雙手，一支勾針和一條線。 𦀗，是漢字「織」的古字，編織的意思。若拆字來看，就是一條「紅色的線」。 在我們的文化裡，代表「好的緣份」之意，我們以生活編織為概念，期待牽起與顧客之間好的緣份，並在每日的穿戴中，提供溫暖的日常樣貌。", "items": "編織帽子及配件", "region": "台灣・新竹"},
+  {"booth": "B27", "name": "恬日 tan.nichi", "category": "金工、飾品", "type": "設計", "origin": "台灣", "days": [4, 5, 6], "ig": "https://www.instagram.com/tan.nichi/", "desc": "恬日，恬靜日常。以純銀飾品感知日常微光，結合自然觀察與內心情緒，將靜謐與流動，轉化為可穿戴的詩意時刻。", "items": "展售作品為「八個系列：純銀手作飾品」與「黃銅平衡掛件—家飾品」。", "region": "台灣・台北"},
+  {"booth": "B28", "name": "阿發的阿公是木匠", "category": "陶作、木藝", "type": "設計", "origin": "台灣", "days": [4, 5, 6], "ig": "https://www.instagram.com/woodcraftfafa", "desc": "老木頭，帶著時間留下的痕跡。拆屋木料與廢棄木材，透過傳統技法重新被理解，成為書寫工具、飾品與樂器。這不只是一門工藝，也是一堂關於生活與文化的木功課", "items": "以傳統工藝將廢材再生成木戒，雕刻小物，飾品，食器，原木書畫工具，鋼筆，鋼珠筆，自動鉛筆，玻璃沾水筆，卡林巴琴，皮包，零錢包，卡套等生活質感用品 現場可取得的似顏繪拍立得與插畫紙膠帶等。", "region": "台灣・嘉義"},
+  {"booth": "B29", "name": "朵拉 | 木作空間", "category": "陶作、木藝", "type": "設計", "origin": "台灣", "days": [4, 5, 6], "ig": "https://instagram.com/dorara.z", "desc": "以女性柔軟的視角創作木作，並將文字和繪畫的風格融入原木！ 融入心情、文字、想法，整體系列作品就像是整個書桌上創作的延伸。", "items": "手繪木筆系列、手寫語錄木筆、原木木筆、手寫木書籤、祝福鑰匙圈、名片盒、寫字板、木春聯...等。", "region": "台灣・高雄"},
+  {"booth": "B30", "name": "Emerald Studio", "category": "織品、生活選物", "type": "設計", "origin": "台灣", "days": [4, 5, 6], "ig": "https://www.instagram.com/emerald_illustration", "desc": "Emerald Studio 秉持「為日常注入詩意視覺」的理念，我們透過「油性粉彩」溫潤厚實的筆觸，將自然植物與光影揉入生活。本次市集帶來一系列手繪原創服飾與插畫周邊，讓衣著成為可以穿著走的穿戴藝術。希望在森之市的綠意中，用純粹的手感溫度，與你分享日常的詩意與美好。", "items": "服飾、插畫、手捏陶盤", "region": "台灣・新北"},
+  {"booth": "B31", "name": "Kósmos", "category": "織品、生活選物", "type": "設計", "origin": "台灣", "days": [4, 5, 6], "ig": "https://www.instagram.com/kosmos_med", "desc": "Kósmos 源自希臘語 κόσμος，意為「和諧的宇宙」，象徵自然本身的秩序與美。而每一塊天然海綿，都是大地母親獨一無二的作品。Kósmos 由一位久居台灣的希臘裔創辦，將跨越九千公里來自大海的禮物帶進台灣的日常。我們希望透過天然、可重複使用且友善環境的產品，重新連結人與自然的關係，讓溫柔的選擇，也成為對地球與未來的承諾。", "items": "希臘天然海綿", "region": "台灣・台中"},
+  {"booth": "B32", "name": "Korobibi", "category": "織品、生活選物", "type": "設計", "origin": "台灣", "days": [4, 5, 6], "ig": "https://www.instagram.com/korobibi_", "desc": "Korobibi 是一個充滿趣味與溫度的手作品牌，象徵著隨性、流動與輕盈的生活態度。結合溫柔細膩的手工編織，打造獨特且富有靈魂的飾品。蘊含著手作的溫度與細節，陪伴你在日常中滾動前行。", "items": "冬季限定：編織圍巾、編織毛帽、編織聖誕樹 常態商品：編織耳環、編織髮帶、編織戒指、編織礦墊、編織口金包、編織吊飾、編織束口包、編織髮夾、編織頭巾", "region": "台灣・嘉義"},
+  {"booth": "B33", "name": "Mount Craft. 山手製研所", "category": "皮革工藝", "type": "設計", "origin": "台灣", "days": [4, 5, 6], "ig": "https://instagram.com/mount.craft", "desc": "山手熱衷於皮革染印設計，讓植鞣皮件呈現獨樹一格的rough vibe。以皮革為本，致力於將皮革與其他手作如染印、鉤織、刺繍等異材質連結的製造実驗所，打造皮革的100種可能，希望皮件不只是精品，而是走入生活、充滿溫度的陪伴。", "items": "皮革掛飾/器皿/包袋", "region": "台灣・台北"},
+  {"booth": "B34", "name": "Moola穆拉", "category": "金工、飾品", "type": "設計", "origin": "台灣", "days": [4, 5, 6], "ig": "https://www.instagram.com/moola.acc/", "desc": "Moola 是一個以色彩為靈感的手作飾品與選品品牌，擅長用色彩點綴日常的精彩。 品牌風格融合了 歐美的俐落、法式的浪漫慵懶，再加上一點 活潑可愛的個性。 我們曾到 香港參加市集，現場反應超熱烈！許多客人都說 Moola 的飾品風格 獨特又少見，品質也超細緻。", "items": "手作與風格飾品、少量異國選物", "region": "台灣・台中"},
+  {"booth": "B35", "name": "LeiChing 金工", "category": "金工、飾品", "type": "設計", "origin": "澳門", "days": [4, 5, 6], "ig": "https://www.instagram.com/leichinghandmade", "desc": "Lei Ching 四處流浪的手作人 用銀與銅結合礦石與複合媒材 ，講述人生不同階段的故事 ； 用創作作為告白，結合複合媒材為飾品，用故事系列講述不同的生命旅程。", "items": "飾品與擺設", "region": "澳門"},
+  {"booth": "B36", "name": "Made at 6pm", "category": "金工、飾品", "type": "設計", "origin": "新加坡", "days": [4, 5, 6], "ig": "https://www.instagram.com/madeat6pm/", "desc": "Made at 6pm 是一個於 2020 年 6 月在新加坡創立的慢工珠寶品牌。品牌堅持以「慢製作」為理念，重視每一道工序與每一個細節，希望透過手工創作，讓珠寶不僅僅是一件飾品，更成為能夠承載情感與日常記憶的存在。作為品牌背後的設計師與手作創作者，我總是從自己熱愛的生活片段中汲取靈感，將那些帶給我快樂與溫暖的元素融入作品之中：傍晚的光影、盛開的花朵、自然的紋理，以及日常裡不經意流露的溫柔與浪漫。我們相信，真正動人的設計往往藏在平凡生活的細節之中，希望每一件珠寶都能陪伴配戴者，在日常中展現獨特而自信的光芒。", "items": "手作半寶石飾品與軟陶耳飾", "region": "新加坡"},
+  {"booth": "B37", "name": "晴雲harukumo", "category": "其他", "type": "設計", "origin": "台灣", "days": [4, 5, 6], "ig": "https://www.instagram.com/harukumostudio", "desc": "晴雲 harukumo專門販售日本古道具。店主特別鍾情於明治與大正時期，精心挑選的古道具有日常器皿、玻璃器、木作器具，或是具有歷史痕跡的雜貨 。希望這些經過時間淬煉的器物，重新回到當代生活之中。無論是擺設、使用，或只是靜靜欣賞，都適合喔！", "items": "日本古道具", "region": "台灣・台北"},
+  {"booth": "B38", "name": "kumotachi 雲耳們", "category": "金工、飾品", "type": "設計", "origin": "台灣", "days": [5, 6], "ig": "https://instagram.com/kumotachi_clay", "desc": "kumotachi 是以手工軟陶飾品為主的品牌，名稱取自日文「雲たち」。品牌理念希望藉由軟陶輕盈的特性，讓每位配戴者都能如同戴上雲朵般自在無負擔。", "items": "軟陶飾品、鍵帽", "region": "台灣・高雄"},
+  {"booth": "B39", "name": "Misty studio", "category": "金工、飾品", "type": "設計", "origin": "台灣", "days": [4, 5, 6], "ig": "https://www.instagram.com/_misty_studio", "desc": "Ｍisty品牌創立於2021年。 “別人眼中的渺小，是我日常生活中的一點微光。” 經由自身視角，以及對生活周遭自然景物觀察，化為創作靈感，延伸至各系列作品。 將配戴飾物視為光，透過飾物傳達入眼的那段深刻記憶，點亮你我的日常之中。", "items": "手作金工飾品", "region": "台灣・台北"},
+  {"booth": "B40", "name": "CERES Parfums", "category": "花藝、氣味", "type": "設計", "origin": "台灣", "days": [4, 5, 6], "ig": "https://www.instagram.com/ceres_parfum", "desc": "「憑著本心，回歸單純。」 CERES褪去奢華的外裝與瓶身，以「香水為日用品」為概念，將成本都用在原料而非設計，不添加防腐劑、定香劑及色素，請您放下品牌的框架與迷思，用嗅覺來挑選適合您的香味。", "items": "香水販售", "region": "台灣・新北"},
+  {"booth": "B41", "name": "Rora Studios", "category": "金工、飾品", "type": "設計", "origin": "台灣", "days": [4, 5, 6], "ig": "https://www.instagram.com/rorastudios_/", "desc": "Rora Studios 以柔和清新的美學為起點，從花綻、星爍到四季流轉的細微變化中汲取靈感。 以經典輪廓為基礎，描繪純銀與光之間的自然流動。 輕盈柔美，如光般貼近，在日常中靜靜與你相伴。 透過細緻工藝與柔和線條，讓每個人在細微時刻中，溫柔展現屬於自己的光芒。", "items": "純銀手工輕珠寶，提供18K金與白K金鍍層選擇", "region": "台灣・台北"},
+  {"booth": "B42", "name": "夕忻陶坊", "category": "陶作、木藝", "type": "設計", "origin": "台灣", "days": [4, 5, 6], "ig": "https://www.instagram.com/xixin_life", "desc": "我們是以貓為主的陶藝作品，純手工捏製創作，每件器具都是獨一無二的彩繪品，使用的色彩都是安全的釉下彩，希望讓大家在使用這些陶瓷器具時，能在喜愛與安全性中都得到滿足，也為生活增添更多的療癒與色彩。", "items": "手繪手捏手拉胚陶瓷器具、手捏陶偶", "region": "台灣・雲林"},
+  {"booth": "B43", "name": "shachi_lab 魚虎", "category": "陶作、木藝", "type": "設計", "origin": "台灣", "days": [4, 5, 6], "ig": "https://www.instagram.com/shachi__lab/", "desc": "以版畫與手繪堆砌日常，將微小片段透過陶土化為器物。 不只是為了承載記憶， 也在每一次使用中，慢慢裝進新的生活痕跡。", "items": "陶瓷器物 陶瓷飾品", "region": "台灣・高雄"},
+  {"booth": "B44", "name": "Almost there 一哩", "category": "金工、飾品", "type": "設計", "origin": "台灣", "days": [4, 5, 6], "ig": "https://www.instagram.com/almost_there__studio", "desc": "𝟫𝟤𝟧𝖲𝖨𝖫𝖵𝖤𝖱 ⨟ 金工創作 ⨟ 手造飾物 讓飾品成為記錄的方式， 將一段經歷、一趟旅程、零碎的夢境，或是深刻的提醒，刻畫在純銀金屬上，並輕輕的佩戴在身上。 不僅是裝飾，更是身上的一個故事標誌，是微小而別具意義的亮點，請讓它發光。", "items": "手作純銀飾品", "region": "台灣・新北"},
+  {"booth": "B45", "name": "Reso Jewelry", "category": "金工、飾品", "type": "設計", "origin": "台灣", "days": [4, 5, 6], "ig": "https://www.instagram.com/reso.jewelry", "desc": "Reso Jewelry 是由台灣設計師 Pany 創立、發源於倫敦，現於台灣發展的銀飾品牌。 將自身「抗癌歷程」化為創作能量，融合「反叛與浪漫」的設計語言，打造能陪伴人走過生命節點的飾品。 Reso 相信飾品不只是外在裝飾，更是一種內在的表達與情感的回應。 我們探索時間、情感與靈魂的連結，創作能承載故事、記錄愛與蛻變的存在。 Reso 是一封寫給世界的信，也是一個屬於你的共鳴載體——在這裡，你將找到代表自己的那一件飾品。", "items": "925銀飾", "region": "台灣・台北"},
+  {"booth": "B46", "name": "墨墨 Scent Essence", "category": "花藝、氣味", "type": "設計", "origin": "台灣", "days": [4, 5, 6], "ig": "https://instagram.com/moicnc.cs", "desc": "墨墨的氣味不處理情緒，只鑽研於氣味物理狀態。 在基底與香材的比例間， 要求自己近乎沈默的安靜。 這裡沒有刻意討好市場的糖分， 只有關於土地、旅行與日常的採集紀錄。", "items": "香氛", "region": "台灣・台中"},
+  {"booth": "B47", "name": "Hinn-kau", "category": "其他", "type": "設計", "origin": "台灣", "days": [4, 5, 6], "ig": "https://www.instagram.com/hinn_kau", "desc": "hīnn-kau為耳環台語，以台灣自然與生活為靈感，創作飾品與插畫，傳遞土地的溫度與故事。", "items": "手繪飾品(耳環、髮夾、項鍊、戒指)、圖文創作(貼紙、明信片、紙膠帶、束口袋、襪子、T恤、吊飾)", "region": "台灣・新北"},
+  {"booth": "B48", "name": "Rinnn", "category": "金工、飾品", "type": "設計", "origin": "台灣", "days": [4, 5, 6], "ig": "https://www.instagram.com/rinnn_handmade/", "desc": "想要展現水晶花飾品柔和可愛的一面，所以把各式各樣的美好妝點在耳畔及指尖，並施以日常的魔法，希望每個人都可以譜出專屬於自己的花之協奏曲。", "items": "水晶花飾品", "region": "台灣・台北"},
+  {"booth": "B49", "name": "札札織花", "category": "金工、飾品", "type": "設計", "origin": "台灣", "days": [4, 5, 6], "ig": "https://www.instagram.com/zaza_flowers_/", "desc": "「札札織花」販售繡線編織的花朵飾品，「札札」是形容編織時的聲音，代表一針一線細細製作的過程。希望能藉由可愛且具有季節感的小花飾品，讓人感受到花語的意義和穿搭的樂趣。", "items": "繡線飾品", "region": "台灣・台北"},
+  {"booth": "B50", "name": "Mira溫暖手作", "category": "金工、飾品", "type": "設計", "origin": "台灣", "days": [4, 5, 6], "ig": "https://www.instagram.com/mira_warm_", "desc": "我們用複合媒材拼湊出日常的溫度。 樹脂的透明、金屬的線條、乾燥花、顏料、布料、線材、每一層素材，都是一種情緒的延伸。 我喜歡不同顏色的繽紛創作 美不只是外在的裝飾， 而是一種溫柔的力量， 在手作的細節裡，慢慢被看見。", "items": "布類複合媒材創作", "region": "台灣・新北"},
+  {"booth": "B51", "name": "Moko_k.", "category": "金工、飾品", "type": "設計", "origin": "台灣", "days": [4, 5, 6], "ig": "https://instagram.com/moko_k", "desc": "複合媒材飾品，以自己手染的蕾絲、刺繡、編織為主要創作元素，製作個人風格強烈、少見又美麗的飾物", "items": "刺繡貝蕾帽、刺繡別針、蕾絲耳飾、蕾絲髮飾、蕾絲戒指、蠟線編織手鍊", "region": "台灣・台南"},
+  {"booth": "B52", "name": "yorutoki", "category": "金工、飾品", "type": "設計", "origin": "台灣", "days": [4, 5, 6], "ig": "https://www.instagram.com/yorutoki_made", "desc": "在寧靜的夜裡，製作出微小的光點。以刺繡為媒，創作可融入日常的佩戴飾品，將四季的感受轉化為層次豐富的樣貌。 作品主要為玻璃珠與繡線，每一件皆全手工完成。期待這些細膩的創作，能在不張揚之中，靜靜陪伴每一日的穿搭。", "items": "刺繡/珠繡飾品、微鈎飾品", "region": "台灣・台北"},
+  {"booth": "B53", "name": "UranU.摩登天王星", "category": "金工、飾品", "type": "設計", "origin": "台灣", "days": [4, 5, 6], "ig": "https://www.instagram.com/s_uranu_s", "desc": "摩登天王星屬於 當代材質珠寶的創作實踐。 靈感來自晨星、自然曲線、 花的結構與有機形態的海洋珊瑚。 在傳統工藝技法之上， 重新思考材料之間的關係與存在方式。", "items": "陶瓷飾品系列/陶瓷擺件/錫與水晶玻璃珠媒材飾品", "region": "台灣・台南"},
+  {"booth": "B54", "name": "密密制作", "category": "織品、生活選物", "type": "設計", "origin": "台灣", "days": [4, 5, 6], "ig": "https://www.instagram.com/memedostudio", "desc": "密密制作專注縫製帆布袋，考究帆布袋藝術。原創設計，我們喜歡將設計結合布袋元素，縫製出獨特有趣的帆布袋；另外，我們的圖案都不是印刷！獨創～層層布料縫圖案，工藝感滿滿，充滿質感。", "items": "[手工製] 帆布袋、斜背袋、棉布袋", "region": "台灣・台中"},
+  {"booth": "B55", "name": "小毛窩 PawFelting", "category": "織品、生活選物", "type": "設計", "origin": "台灣", "days": [4, 5, 6], "ig": "https://www.instagram.com/pawfelting/", "desc": "小毛窩透過羊毛氈，將毛孩可愛又療癒的陪伴融入日常。獨家原創「Dognut 甜甜圈臘腸鏡」結合臘腸狗造型與鏡子功能，兼具裝飾與實用；「嘴邊肉鬍鬚收集器」則能收藏毛孩幸運鬍鬚，延續家長與毛孩間的珍貴連結。", "items": "羊毛氈手作", "region": "台灣・新北"},
+  {"booth": "B56", "name": "moomoo木木手溫", "category": "皮革工藝", "type": "設計", "origin": "台灣", "days": [4, 5, 6], "ig": "https://www.instagram.com/moomoola12_leather/", "desc": "「木木手溫」以手縫的形式兩針一線慢縫慢製的將溫度揉進作品中，媒材為植鞣革牛皮，常在生活中找靈感，以植鞣革的可塑性特性來表現作品，像蓋房子一樣慢慢建立一件物品的輪廓，大至顯眼外型小至細微接縫；我們沒有成為大品牌的夢想，希望以小而溫暖的雜貨店形式存在於每個人的記憶中。", "items": "手縫皮革製品", "region": "台灣・嘉義"},
+  {"booth": "B57", "name": "murm", "category": "織品、生活選物", "type": "設計", "origin": "台灣", "days": [4, 5, 6], "ig": "https://www.instagram.com/murm.official/", "desc": "自由的曲線像是隨意畫下的塗鴉 隨意率性的形狀，正是最自在的樣子 作品以探索日常生活中的線條 並結合布料織品 邀請觀者走入murm鬆軟自在的可愛日常", "items": "原創設計/包袋/手機背帶/服飾配件", "region": "台灣・台北"},
+  {"booth": "B58", "name": "Bonita Studio", "category": "織品、生活選物", "type": "設計", "origin": "台灣", "days": [4, 5, 6], "ig": "https://www.instagram.com/bonitastudio1994", "desc": "BONITA」是西班牙文美女的意思，這份理念為創辦品牌的初衷，希望每個人展現出自己的自信 ! 「裙襬刺繡襯衫」是自創的商品，細膩的垂墜感穿起來會是立體的，每一件花色都是獨一無二，讓每個女孩成為它“唯一”的主人", "items": "古著襯衫、自製裙擺刺繡襯衫", "region": "台灣・台中"},
+  {"booth": "B59", "name": "沿沿製所", "category": "金工、飾品", "type": "設計", "origin": "台灣", "days": [4, 5], "ig": "https://www.instagram.com/yanyan_studio/", "desc": "沿著記憶，沿著輪廓，沿著心中的思路，發現最美的事物。 沿沿製所將許多生活中微小的事物記錄下，透過金屬工藝，讓每個瞬間的美成為永恆。", "items": "手工銀飾", "region": "台灣・新北"},
+  {"booth": "B60", "name": "本土雜貨", "category": "陶作、木藝", "type": "設計", "origin": "台灣", "days": [4, 5], "ig": "https://www.instagram.com/potterydealer", "desc": "本土雜貨 本土，本是塵土 以花蓮馬佛在地土壤創作，從土壤源頭開始，親自參與洗土、曬土、練土與柴燒製土等流程。並以「雜貨」多元而自由的概念出發，不侷限創作形式，製作生活器皿、土偶與各式陶藝小物，讓土地以平易近人且富有趣味的樣貌融入日常生活。", "items": "土偶、花器、器皿、陶藝小物", "region": "台灣・花蓮"},
+  {"booth": "B61", "name": "m o m e n t", "category": "紙品、文字", "type": "設計", "origin": "台灣", "days": [4, 5], "ig": "https://www.instagram.com/_.m.o.m.e.n.t._/", "desc": "m o m e n t 是一個專門製作 凸版印刷 紙品的品牌。選用不同色調、厚度與紋理的紙材，結合凸版印刷技法，層層堆疊出一張張承載心意的紙品，每一張卡片皆為手工對位、壓印與縫製，以單純的設計，呈現每一款紙材獨有的特性，希望透過紙品，將這一刻感受到的幸福、感謝與愛，好好留下與溫柔地傳遞。品牌理念與作品企劃介紹｜https://reurl.cc/N2xpXq，目前販售的商品實體請參考以下表單｜https://reurl.cc/3bRZgM，謝謝您。", "items": "凸版印刷卡片、書籤、掛飾、相框、貼紙與信封", "region": "台灣・嘉義"},
+  {"booth": "B62", "name": "odorikoko踊の心", "category": "陶作、木藝", "type": "設計", "origin": "台灣", "days": [5, 6], "ig": "https://www.instagram.com/odo.ri", "desc": "在看不見的地方，感受真正的流動。將舞蹈的情緒轉化為創作，讓每一件作品都像一次緩慢的舞動。那些無法用言語表達的感受，透過形體與節奏，被輕輕傳遞。將我們用心感受的靈感透過創作之舞療癒並感動你我的心。", "items": "手作生活陶 香插 / 花插 / 花器 / 飾品 /戒台 /飾品盤/礦座 等療癒系陶孩子們", "region": "台灣・新北"},
+  {"booth": "B63", "name": "夢天涯蒲公英冰磚", "category": "其他", "type": "設計", "origin": "台灣", "days": [5], "fb": "https://www.facebook.com/MengTianYa", "desc": "夢天涯-象徵幸福/希望而萌芽的品牌。 希望的蒲公英~在夢天涯心中有著極大份量，我們期許希望飄向每一個角落，讓整個世界充滿希望的溫度。", "items": "樹酯/花材", "region": "台灣・台中"},
+  {"booth": "B64", "name": "某日某器", "category": "陶作、木藝", "type": "設計", "origin": "台灣", "days": [5], "ig": "https://www.instagram.com/acertain.studio/", "desc": "以清新、雅緻、日常，詮釋美好生活的各種型態。近期以貓為主題發展，手作瓷土為媒材，形塑一件件具功能性的小物或餐具器皿，期待器物能被使用並妝點生活。", "items": "手作陶瓷", "region": "台灣・台南"},
+  {"booth": "B65", "name": "KAI.KUMA熊製所", "category": "其他", "type": "設計", "origin": "台灣", "days": [5], "ig": "https://www.instagram.com/kai.kuma_mini", "desc": "作品以樹脂黏土製作的仿真小物，結合了陶土拉胚器皿進行創作。", "items": "袖珍藝術", "region": "台灣・台南"},
+  {"booth": "B66", "name": "Me角寵物用的小店", "category": "寵物用品", "type": "設計", "origin": "台灣", "days": [5, 6], "ig": "https://www.instagram.com/mega_dogcat_petscarf", "desc": "創作此品牌 就是想要毛毛可可愛愛 不管是穿戴的領巾造型 或者鼠鼠們的小沙發房間內小裝飾 狗勾貓咪們手工縫製的小玩具等等 療癒生活中所有的一切", "items": "寵物手作領巾 衣服 玩具", "region": "台灣・台中"},
+  {"booth": "B67", "name": "Me角手作寵物零食", "category": "寵物用品", "type": "設計", "origin": "台灣", "days": [5, 6], "ig": "https://www.instagram.com/mega_dogcat", "desc": "有別於一般的手作寵物零食 Me角的零食除了兼具健康美味外 更能體現寵物在吃零食的儀式感！", "items": "手作寵物零食", "region": "台灣・台中"},
+  {"booth": "C01", "name": "W.R.C|野隱陶根", "category": "陶作、木藝", "type": "設計", "origin": "台灣", "days": [4, 5, 6], "ig": "https://www.instagram.com/w.r.c_studio", "desc": "讓陶土順著自然的節奏生成。 不過度修飾，保留手的痕跡， 那些粗獷而真實的紋路，是自己對土的情感，是手心的溫度，以最質樸的方式，包裹日常生活的溫柔。", "items": "陶器", "region": "台灣・台南"},
+  {"booth": "C02", "name": "一米作物", "category": "金工、飾品", "type": "設計", "origin": "台灣", "days": [5, 6], "ig": "https://www.instagram.com/immyhandmade", "desc": "「一米作物」起源於 一張一米長的工作桌。品牌以「將生活中的美好凝結為飾品」為核心理念，用金工語言傳遞溫柔的日常。 創作出來的不只是飾品，更是每日心情的寄託。配戴它，就像把自己的情感、夢想與溫柔帶在身上。", "items": "手作銀飾 手勾織墊", "region": "台灣・台中"},
+  {"booth": "C03", "name": "土土產房", "category": "陶作、木藝", "type": "設計", "origin": "台灣", "days": [5, 6], "ig": "https://www.instagram.com/jia_ceramic/", "desc": "土土產房有可愛帶點溫暖的陶與圖畫，透過手捏手繪高溫窯燒等技法創作。將生命中的片刻經由陶土和手心揉成一件件作品，常見主題有狗和其他動物夥伴，希望讓大家的日常多一分土的糖分和驚奇。", "items": "陶藝作品、部分插畫作品", "region": "台灣・桃園"},
+  {"booth": "C04", "name": "澄物作室 still objects", "category": "金工、飾品", "type": "設計", "origin": "台灣", "days": [5, 6], "ig": "https://www.instagram.com/still_objects_official", "desc": "「澄」帶給人澄澈、純粹、透明、清淨的感受，而still objects則是靜物的意思。澄物作室靜靜打磨物件，專注於工藝細節與時間感所傳遞的生活體驗。 我們著迷於飾物與家飾的設計創作，相信手作留下的紋理與不完全對稱的痕跡，或許不是制式的完美，卻正因此承載了人的溫度與手感。 希望每一件作品，都能在日常之中陪伴使用者，留下屬於自己的生活痕跡，成為一種溫柔而安靜的儀式感。", "items": "銀首飾 銅家飾物件", "region": "台灣・台南"},
+  {"booth": "C05", "name": "蒔四甜點L’essence", "category": "洋菓子", "type": "餐飲", "origin": "台灣", "days": [5, 6], "ig": "https://www.instagram.com/the.essence14/", "desc": "甜點的層次和食材品質的選用，爸爸以秉持能讓女兒也能夠一起享用為起始，逐漸找尋對於「甜點」這件事的要求和期待。一間甜點店，與一位女兒成長的故事，我們是「蒔四甜點」。蒔四是甜點，也是一個關於家的生活。", "items": "法式甜點.手工餅乾.常溫蛋糕", "region": "台灣・高雄"},
+  {"booth": "C06", "name": "BB貓甜點：布朗尼＆軟餅乾", "category": "洋菓子", "type": "餐飲", "origin": "台灣", "days": [5, 6], "ig": "https://www.instagram.com/bb.cat_dessert/", "desc": "誰說甜點一定要很甜？ 在BB貓甜點裡，我們相信甜點應該是視覺與味覺的平衡藝術，更是要成為一種能讓人吃過就記得的味道。融合了「吃甜甜的快樂」與「健康減糖的理念」，希望帶給你的是：少一點甜，多一點真實，多一點幸福。", "items": "布朗尼、軟餅乾、布列塔尼酥餅、磅蛋糕", "region": "台灣・台中"},
+  {"booth": "C07", "name": "叁拾而立", "category": "洋菓子", "type": "餐飲", "origin": "台灣", "days": [5, 6], "ig": "https://www.instagram.com/30years.erli/", "desc": "誰說女子三十大齡，我們擁有自由自在的靈魂，擁有各自對愛的樣貌。 如同甜食的千百模樣，融合季節風味，讓甜點成為沒有距離的溫暖日常。 供應常溫軟餅乾、磅蛋糕、瑪德蓮、布朗尼及馬林糖 不添加任何防腐劑，每日現做，易於攜帶可以分享，露營、野餐及散步小食", "items": "軟餅乾、布朗尼、馬林糖", "region": "台灣・台中"},
+  {"booth": "C08", "name": "Dulce Vida 甜點甜", "category": "散步輕食＆飲品", "type": "餐飲", "origin": "台灣", "days": [5, 6], "ig": "https://www.instagram.com/dulcevidadessert/", "desc": "Dulce Vida 甜點甜，專注於將日常點滴化作甜蜜滋味。嚴選食材，用心手作，從烘焙香氣到入口的溫潤口感，每一份甜點都承載著幸福與溫度，讓生活因甜而更美好。", "items": "麵包/甜點/鮮果飲", "region": "台灣・台中"},
+  {"booth": "C09", "name": "覓蒔ダックワーズ売店", "category": "散步輕食＆飲品", "type": "餐飲", "origin": "台灣", "days": [5, 6], "ig": "https://www.instagram.com/seekseektw/", "desc": "「覓一口，甜蜜蒔刻。」覓蒔專注於達克瓦茲甜點，以天然原料與輕盈口感為核心。品牌起源於下班後的深夜廚房，在安靜專注的空間裡慢慢完成每一顆甜點，讓簡單的甜味，也能帶來剛剛好的幸福。", "items": "達克瓦茲、提拉米蘇、鮮奶酪", "region": "台灣・台中"},
+  {"booth": "C10", "name": "太古宙咖啡", "category": "珈琲", "type": "餐飲", "origin": "台灣", "days": [5, 6], "ig": "https://www.instagram.com/archeon_cafe", "desc": "把夢想車款Jimny，改裝成咖啡車，噴裝成最喜歡的大地色。ㄧ人兩狗，提供義式咖啡以及特調飲品。 太古宙咖啡是為了和我的兩隻狗狗，宙宙和太古，一起旅行和生活而誕生的。", "items": "【義式咖啡】 濃縮 $100 / 美式$120 / 拿鐵$130 / 卡布$130 / 小白$130 / 燕麥奶拿鐵$150 / 摩卡$150 【特調飲品】 日出歐蕾$150 / 什麼什麼雷夢$150 / 黑糖稻香$150 / 太古coke美式 $150 / 黑糖加滿$150 / 黑糖奶奶$100 /佛柑奶奶$100", "region": "台灣・台北"},
+  {"booth": "C11", "name": "山科製菓室", "category": "洋菓子", "type": "餐飲", "origin": "台灣", "days": [5, 6], "ig": "https://www.instagram.com/yamashina_seika/", "desc": "山科 Yamashina｜默默發光的日常風景 我們的名字來自京都郊區的一座城市——山科。那裡不像京都繁華高雅，卻有自己的節奏與樣貌。第一次在山科散步時，我便被這座低調卻獨具風格的小城吸引。這也成為我們品牌的核心理念：只要擁有風格，不論在哪裡，都能默默發出光芒。 山科的第一個商品，是一顆顆迷你的美式軟餅乾。奶香濃郁、外酥內軟，迷你的罪惡卻有大大的滿足，是我們最愛的甜點之一。現在我們已推出 11 種口味，其中「阿嬤怎麼會做軟餅乾」來自我客家阿嬤的靈感，\"花生麻糬\"充滿台式融合的創意與記憶，是我們的私心首選，「肉桂人」剛剛好的肉桂香氣搭配台灣蘋果乾，是我們的回購第一名。 除了餅乾，我們也想透過「慢」來訴說生活的節奏。在市集裡，我們規劃了一個咖啡練習杯的小區域，邀請大家親手沖一杯手沖咖啡，給自己幾分鐘，品味那一點點寧靜的、屬於自己的時間。", "items": "迷你美式軟餅乾、金磚費南雪、手作甜點、咖啡練習杯", "region": "台灣・台北"},
+  {"booth": "C12", "name": "露嗑迷", "category": "散步輕食＆飲品", "type": "餐飲", "origin": "台灣", "days": [5, 6], "ig": "https://www.instagram.com/lookatme_57/", "desc": "露嗑迷堅持全手工製作 ﹐專注於細節與風味平衡 ， 慢慢堆疊出屬於露嗑迷的幸福滋味 這裡不只是甜點 ，更是一份想與你分享的美好日常 ，溫柔而真誠", "items": "可麗露 ，提拉米蘇，抹茶/焙茶系列飲品，咖啡，自釀果汁氣泡飲", "region": "台灣・嘉義"},
+  {"booth": "C13", "name": "進士第手作杏仁茶", "category": "散步輕食＆飲品", "type": "餐飲", "origin": "台灣", "days": [5, 6], "fb": "https://www.facebook.com/nicoliu1227", "desc": "屏東萬巒五溝水的百年傳統客家伙房，有許多美味的傳統客家小點，以劉家進士第為名，希望能繼續傳遞著傳統客家美食的溫暖及美好", "items": "杏仁茶、泰式奶茶、紅韻歐蕾、客家芋粿、麻油菇菇油飯", "region": "台灣・高雄"},
+  {"booth": "C14", "name": "Calmhere Caffe", "category": "珈琲", "type": "餐飲", "origin": "台灣", "days": [5, 6], "ig": "https://www.instagram.com/calmhere_caffe", "desc": "在礁溪幽靜巷弄，我們以明凈的光源，構築一處能與靈魂對話的場域。復刻義式經典咖啡的比例，將職人堅持淬煉成杯中的純粹。為了讓您與心儀風味不期而遇，我們洗去複雜的訂價，讓感官不再受性價比牽制，只需隨心勾勒產區風味。在此，咖啡與藝文共振，我們不只遞上一杯溫暖，更邀請您在香氣裡靜心，", "items": "義式咖啡、手沖咖啡、布丁、巴斯克", "region": "台灣・宜蘭"},
+  {"booth": "C15", "name": "晴天娃娃甜點", "category": "散步輕食＆飲品", "type": "餐飲", "origin": "台灣", "days": [4, 5, 6], "ig": "https://www.instagram.com/sunnydoll_dessert/", "desc": "我們是來自新竹25歲創業的一人甜點工作室『晴天娃娃甜點』。品牌主打五款風味濃郁的切片巴斯克乳酪蛋糕，以及近期極具話題性的爆款『杜拜巧克力』系列，能有效為市集吸引喜愛質感甜點的排隊人潮。我們擁有豐富的大型活動出攤經驗，不僅能穩定提供高品質、精緻的甜點以吸引重視質感的客群，更能以親切充滿溫度的服務為市集加分。 希望能將這份如晴天般的療癒感帶入貴市集，為現場創造熱絡的買氣與美好的顧客體驗！", "items": "巴斯克乳酪蛋糕專賣", "region": "台灣・新竹"},
+  {"booth": "C16", "name": "蒔豆", "category": "散步輕食＆飲品", "type": "餐飲", "origin": "台灣", "days": [4, 5, 6], "ig": "https://www.instagram.com/shi_dou868868/", "desc": "以甜點作為日常與人之間的連結，專注於手作燒菓子的風味層次與溫度傳遞。 作品以達克瓦茲、費南雪、瑪德蓮等法式常溫甜點為核心，結合季節靈感與細膩配方調整，保留食材最純粹的香氣與口感", "items": "達克瓦茲/瑪德蓮/費南雪", "region": "台灣・台中"},
+  {"booth": "C17", "name": "A. cake", "category": "散步輕食＆飲品", "type": "餐飲", "origin": "台灣", "days": [4, 5, 6], "ig": "https://www.instagram.com/acake999/", "desc": "A. cake 是一間專注於司康的烘焙品牌， 以「純粹、質樸、美味」為品牌核心，持續探索司康的無限可能，讓這份英式經典點心，成為日常生活中的美好時刻。", "items": "司康專賣", "region": "台灣・台中"},
+  {"booth": "C18", "name": "福仙丸", "category": "散步輕食＆飲品", "type": "餐飲", "origin": "台灣", "days": [4, 5, 6], "ig": "https://www.instagram.com/fairy___kitchen/", "desc": "福仙丸以日式手作飯糰為主， 選用台灣東部越光米，以拌飯方式製作，將餡料與米飯均勻融合，讓每一口都能吃到完整風味。結合自然食材與日式口味， 製作成方便享用拿在手上就能吃的快樂小包裹", "items": "日式飯糰", "region": "台灣・新北"},
+  {"booth": "C19", "name": "日腸小室", "category": "散步輕食＆飲品", "type": "餐飲", "origin": "台灣", "days": [4, 5, 6], "ig": "https://www.instagram.com/oldfoodstall/", "desc": "從1941年起，每天手工製作的糯米腸和蘿蔔糕，台灣最傳統的職人精神、也是厝邊頭尾從小吃到大的好味道。 由第四代延續，在衛生品管、包裝設計、堅持「天然、手工、真材實料」的理念下足功夫，從市長也親自到訪灌製的溫度，到送進總統府的真空禮盒。 日腸小室古早味專門店，期待「在台灣傳統美食走進歷史前，先主動走”近”歷史。」", "items": "純手工真皮糯米腸、台灣豬香腸、純米研磨台式糕", "region": "台灣・高雄"},
+  {"booth": "C20", "name": "頑固油飯", "category": "散步輕食＆飲品", "type": "餐飲", "origin": "台灣", "days": [4, 5, 6], "ig": "https://www.instagram.com/onegu.2019", "desc": "\\國宴油飯的現代遊牧•島嶼海味的採集之路/ 頑固的不只是性格 更多的是帶著職人感的堅持氣息 融合及傳承 本身就是一件很酷的事情 能讓眼神閃閃發光的 就絕對能感動人心 讓老油飯以新世代的紳士車 繼續頑固上路 療癒靈魂", "items": "島嶼海味 國宴油飯", "region": "台灣・高雄"},
+  {"booth": "C21", "name": "米弎豆お菓子処", "category": "洋菓子", "type": "餐飲", "origin": "台灣", "days": [4, 5, 6], "ig": "https://www.instagram.com/misato.machitea/", "desc": "米弎豆MISATO由日本社長 - 澤木美里創辦於2020年，在鹿港老街由一個街邊的燒麻糬小攤起家。美里社長帶著九州獨有的家鄉小食在鹿港小鎮落地生根，希望將九州的傳統小吃在台灣扎根，並以創新的方式呈現與大家分享！希望將純粹日本九州的風，在各處輕輕吹拂。", "items": "草莓大福、草莓最中餅、麝香白葡萄大福", "region": "台灣・彰化"},
+  {"booth": "C22", "name": "弎茶SAN CHA", "category": "散步輕食＆飲品", "type": "餐飲", "origin": "台灣", "days": [4, 5, 6], "ig": "https://www.instagram.com/san__chacafe/", "desc": "About us - 弎茶 「對於空間的溝通」- 弎茶是以「歡喜共感」為核心，打造一個品牌共生的空間 來自日本九州的社長 - 澤木美里 以日本八女茶作為引子，將家鄉的茶帶來台灣，與大家飲茶、分享在台深根的生活體驗。 結合日本、台灣的地方人文，在這塊土地上探討共好生活。", "items": "手刷八女抹茶、八女抹茶拿鐵、organic 八女抹茶茶罐、限定抹茶特調、醬油糰子", "region": "台灣・彰化"},
+  {"booth": "C23", "name": "ハレとケ珈琲", "category": "珈琲", "type": "餐飲", "origin": "日本", "days": [4, 5, 6], "ig": "https://www.instagram.com/haretoke.cs/", "desc": "來自日本德島。HARETOKE COFFEE 提供用心沖煮的深焙咖啡與手工可麗露。不追求華麗——只有溫暖的咖啡、安靜的時光，以及令人回味的風味。", "items": "手沖咖啡、咖啡豆", "region": "日本・德島"},
+  {"booth": "C24", "name": "canaan", "category": "珈琲", "type": "餐飲", "origin": "日本", "days": [4, 5, 6], "ig": "https://www.instagram.com/canaan_________", "desc": "canaan 是來自日本北海道的精品咖啡烘焙品牌，以「讓心靈放鬆的一杯咖啡」為理念。我們珍惜與咖啡生產者之間的連結，透過細緻的烘焙，呈現不同產地咖啡獨有的風味、香氣與甜感。希望透過每一杯咖啡，傳遞產地的故事，以及人與人之間溫暖的連結。", "items": "世界各產區精品咖啡豆、現場手沖咖啡、手工烘焙甜點", "region": "日本・北海道"},
+  {"booth": "C25", "name": "村裡的猫烘豆工作室", "category": "珈琲", "type": "餐飲", "origin": "台灣", "days": [4, 5, 6], "ig": "https://instagram.com/_nekomura", "desc": "結合陶甕烘焙與貓咪插畫，村裡的貓以文創視角呈現咖啡風味。 從市集實際分享香氣開始，逐漸發展出季節咖啡、手繪風周邊與各式限定作品，讓咖啡成為更貼近日常的小風景。", "items": "咖啡飲品、咖啡熟豆、掛耳包、自製IP周邊商品", "region": "台灣・嘉義"},
+  {"booth": "C26", "name": "囍臨咖啡", "category": "珈琲", "type": "餐飲", "origin": "台灣", "days": [4, 5, 6], "ig": "https://www.instagram.com/healinghouse_coffee_roaster", "desc": "我們以溫暖且香氣濃郁的精品咖啡來療癒喜愛咖啡的你/妳，透過自家烘焙的職人態度將最好喝的咖啡與你/妳分享！「就讓療癒的咖啡陪伴您每一刻吧！」", "items": "手沖咖啡、義式咖啡、特調、甜點", "region": "台灣・基隆"},
+  {"booth": "C27", "name": "李陳咖啡", "category": "珈琲", "type": "餐飲", "origin": "台灣", "days": [4, 5, 6], "ig": "https://www.instagram.com/leechencoffee", "desc": "從登山步道的路邊小咖啡攤開始，堅持自家烘焙精品咖啡豆，扛著一台拉霸機到處跑市集，接著跑到三貂嶺開了家讓自己可以放空的店。李陳不是最厲害，但我們在做咖啡這件事情上一直都很實在。", "items": "手沖咖啡，義式咖啡及咖啡調飲", "region": "台灣・新北"},
+  {"booth": "C28", "name": "Alchemist", "category": "珈琲", "type": "餐飲", "origin": "台灣", "days": [4, 5, 6], "ig": "https://www.instagram.com/alchemist.tw", "desc": "Alchemist 來自新加坡的咖啡品牌創立於2016已拓展至新加坡 15 間門市，並在日本與台灣設有 3 間分店。Alchemist 的核心理念——在琳瑯滿目的選擇中，始終堅持提供穩定且高品質的咖啡體驗。我們不追求千篇一律的店面設計，也不滿足於單純的便利性。每一間門市都根據建築本身及周邊環境汲取靈感，打造出各具特色卻同樣令人熟悉的空間體驗。", "items": "咖啡 咖啡豆 週邊", "region": "台灣・台北"},
+  {"booth": "C29", "name": "CoffeeDestiny 啡命咖啡", "category": "珈琲", "type": "餐飲", "origin": "台灣", "days": [4, 5, 6], "ig": "https://www.instagram.com/coffee_destiny_/", "desc": "CoffeeDestiny 啡命咖啡，取自咖啡與命運的結合。我們提供精品咖啡豆、濾掛咖啡與咖啡體驗課程，以咖啡為媒介，串起人與人的邂逅、分享與成長，期待透過一杯好咖啡，陪伴每個人相遇、交流與成長，讓咖啡不只是飲品，更是連結彼此的美好媒介。", "items": "咖啡豆、咖啡飲品、飲品、輕食、濾掛咖啡", "region": "台灣・台北"},
+  {"booth": "C30", "name": "和心堂", "category": "散步輕食＆飲品", "type": "餐飲", "origin": "台灣", "days": [4], "ig": "https://www.instagram.com/wakodou", "desc": "長崎蛋糕＆紅豆餡專門店，使用在地環境友善食材及放牧雞蛋，結合日式職人手作精神，呈現台灣風土的日式點心", "items": "長崎蛋糕,日式布丁,紅豆點心（日式大福和紅豆麵包，和菓子）米戚風蛋糕，米餅乾", "region": "台灣・新北"},
+  {"booth": "C30", "name": "大鬍子小光頭 私廚料理", "category": "散步輕食＆飲品", "type": "餐飲", "origin": "台灣", "days": [5, 6], "ig": "https://instagram.com/beard_baldhead", "desc": "以精緻料理及新鮮食材為主打，並已不過度烹飪的方式，搭配主廚自身背景，創造出結合川、泰、台三種元素，呈獻像給家人一樣的美味餐點。", "items": "主食以牛、豬、雞各式料理為主，搭配米飯、麵及配菜，及冷凍料理包", "region": "台灣・台中"},
+  {"booth": "C31", "name": "尖頭油飯", "category": "散步輕食＆飲品", "type": "餐飲", "origin": "台灣", "days": [4, 5, 6], "ig": "https://www.instagram.com/jiantou_", "desc": "尖頭油飯、和美油飯、和美尖頭油飯，都是我們。 尖頭是爺爺的綽號。從民國59年彰化巷弄裡的老宅和市場小攤開始。 我們主要於承接新生兒出生的彌月油飯，延續至過年團圓桌上的那道年菜，甚至包括家裡拜拜桌上的各種粿類供品。傳統米製品是我們的專業，不含任何添加物是我們的堅持，50年來口味依舊。", "items": "油飯、蘿蔔糕、紅茶、酸梅湯", "region": "台灣・彰化"},
+  {"booth": "C32", "name": "穀粒菓子店 雪ワタリテ麦イズル", "category": "洋菓子", "type": "餐飲", "origin": "日本", "days": [4, 5, 6], "ig": "https://www.instagram.com/yukiwataritemugiizuru", "desc": "這家商店提供簡單、健康的零食，採用精心挑選的原料製成，包括對身體溫和且營養豐富的植物油和穀物。", "items": "烘焙點心、餅乾", "region": "日本・東京"},
+  {"booth": "C33", "name": "秋菓草莓大福", "category": "散步輕食＆飲品", "type": "餐飲", "origin": "台灣", "days": [4, 5, 6], "ig": "https://www.instagram.com/qiu_guo11/", "desc": "秋菓草莓大福，因為姪女愛吃草莓大福而誕生的甜點小攤。 在傳統中加入一點輕盈創新 ，讓秋菓的每一顆大福，都成為能被記住的溫柔時刻。", "items": "大福系列商品、最中系列商品、黑糖蕨餅", "region": "台灣・台中"},
+  {"booth": "C34", "name": "maomaomao embroidery", "category": "金工、飾品", "type": "設計", "origin": "台灣", "days": [5, 6], "ig": "https://www.instagram.com/maomaomao.official/", "desc": "以刺繡為核心工藝，擅長以設計力延伸女性喜愛的商品配件，近年更致力於推廣中古世紀歐洲刺繡工藝smocking技法，將歷史淵遠的刺繡工法創作出美麗的法式復古口金包，在耳飾部分除了線繡亦融入許多珠片繡的多媒材創作，品牌作品亦於日本神戶以及巴黎有寄售合作，致力於將更多美好的刺繡商品傳遞出台灣。", "items": "刺繡耳飾，刺繡包袋", "region": "台灣・台北"},
+  {"booth": "C35", "name": "腸腸做", "category": "寵物用品", "type": "設計", "origin": "台灣", "days": [5, 6], "ig": "https://www.instagram.com/bigcuculai", "desc": "從三隻臘腸狗開始的手作品牌。將對毛孩的喜愛延伸為創作，透過鉤織、刺繡與布料設計，完成一件件活潑又帶點浮誇的小物，讓可愛在生活裡慢慢展開", "items": "鈎織寵物領巾及頭飾、黏土串珠飾品、手工刺繡包包", "region": "台灣・嘉義"},
+  {"booth": "C36", "name": "oosi_aos", "category": "金工、飾品", "type": "設計", "origin": "台灣", "days": [5, 6], "ig": "https://www.instagram.com/oosi_aos/", "desc": "oos 像是不斷循環的軌跡， 而 I 代表著「我」。 透過形體與手工製作的方式， 將感知、情緒與生活中的微小訊號， 慢慢轉化成能被配戴的存在。 aos 為 acquisition of signal 的縮寫， 有「接收訊號」的意思。 那些來自日常的片段、情緒與溫度， 最終被保留在金屬的紋理與形體之中。 希望每一件作品，都能在不同的人身上， 留下屬於自己的感受與輪廓。", "items": "手工銀飾飾品、玻璃飾品", "region": "台灣・新北"},
+  {"booth": "C37", "name": "8釐米", "category": "皮革工藝", "type": "設計", "origin": "台灣", "days": [5, 6], "desc": "★ 2016年從海或擺攤開始 2018成立工作室 位於台南 ★ 雖然我做的很粗曠造 也因爲粗造 正是我的堅持 正是我的信念 在下單前需要仔細確定商品的尺寸 每件作品都是手工訂製", "items": "手作皮件", "ig": "https://www.instagram.com/8mmcinefilm/", "region": "台灣・花蓮"},
+  {"booth": "C38", "name": "Oops your life", "category": "織品、生活選物", "type": "設計", "origin": "台灣", "days": [5, 6], "ig": "https://www.instagram.com/oopsyourlife", "desc": "喜歡跟寵物一起的生活，將插畫印製在隨行杯上，無論工作旅行皆能隨行相伴", "items": "插畫隨行杯", "region": "台灣・新北"},
+  {"booth": "C39", "name": "LibreLab", "category": "金工、飾品", "type": "設計", "origin": "台灣", "days": [5, 6], "ig": "https://www.instagram.com/librelab_tw", "desc": "LibreLab 是一個以實驗為核心的可佩戴創作實驗室， 在結構與限制中保留自由，讓材料產生不可預期的反應。 作品不追求被修正的完美，而是留下奇怪、偏差與當下的狀態。 理性是方法，可愛與玩心則自然地發生其中。 每一件作品，都是仍在進行中的自由實驗樣本。", "items": "純銀飾品、琉璃飾品、琺瑯飾品、複合媒材飾品", "region": "台灣・新竹／台北"},
+  {"booth": "C40", "name": "哐哐實驗所", "category": "金工、飾品", "type": "設計", "origin": "台灣", "days": [5, 6], "ig": "https://www.instagram.com/kuan2.lab/", "desc": "哐哐實驗所是結合大海元素，把海邊的素材製作成各種手工藝品，以貝殼、海玻璃為主，每塊都是獨一無二的，且利用海廢發展永續的理念更具意義，美化和結合手繪可製作成多樣化飾品和文創品，期待每個人都擁有專屬自己的療癒禮物。", "items": "貝殼類設計飾品、文創品", "region": "台灣・台中"},
+  {"booth": "C41", "name": "nolii", "category": "金工、飾品", "type": "設計", "origin": "台灣", "days": [5, 6], "ig": "https://www.instagram.com/nolii.tw", "desc": "nolii，來自創作者的孩子乳名。 靈感，從一雙小手開始。 孩子總在草地上收集果實，彷彿拾起屬於他的寶藏。創作者同樣熱愛森林，將自然的靈感化作飾品中的「種子」，以純粹視角看世界，陪你發現那些細小卻閃亮的奇蹟。", "items": "耳環、髮夾、項鍊、手鍊、戒指", "region": "台灣・苗栗"},
+  {"booth": "C42", "name": "喫甜。", "category": "散步輕食＆飲品", "type": "餐飲", "origin": "台灣", "days": [5], "ig": "https://www.instagram.com/eat_sweet1024", "desc": "愛好烘焙女孩想把這份幸福甜蜜滋味分享給每一位愛好甜的點的人們。 #低糖少油健康配方 與別人與眾不同的兩寸可麗露，奇奇怪怪醜萌軟餅乾走出自己獨特風格的甜點世界。", "items": "·可麗露/馬卡龍/軟餅乾/達克瓦茲/提拉米蘇", "region": "台灣・台中"},
+  {"booth": "C43", "name": "OKAERI", "category": "寵物用品", "type": "設計", "origin": "台灣", "days": [5, 6], "ig": "https://www.instagram.com/okaeri.2023", "desc": "OKAERI 日文「 歡迎回來 」之意 希望日常的幸福模樣 是因為有妳一直相伴 重視布質、色調及觸感細節 希望用心自製的商品 能擄獲主人及寶貝的心 畢竟可愛就是王道 一起成為寵物忠誠的信徒.ᐟ", "items": "寵物領巾/帽子/胸背帶/牽繩", "region": "台灣・台中"},
+  {"booth": "C44", "name": "1983ER", "category": "其他", "type": "設計", "origin": "台灣", "days": [5, 6], "fb": "https://www.facebook.com/1983er", "ig": "https://www.instagram.com/er1983er/", "desc": "1983ER由服裝設計背景的Ein與Ray創立，堅持手工製作與環保理念。以水洗牛皮紙打造簡約耐用的錢包，靈感來自家庭生活，融合質感與實用。我們關注永續與動物友善，讓產品自然融入日常，陪伴每個時刻。", "items": "手製包款(錢包/長夾/提袋) 包包小配件(刺繡別針)", "region": "台灣・新北"},
+  {"booth": "C45", "name": "LUEUR燭光閣", "category": "花藝、氣味", "type": "設計", "origin": "台灣", "days": [5, 6], "ig": "https://www.instagram.com/lueur.co88", "desc": "LUEUR 燭光閣是一家秉承著對生活品質的熱烈崇尚，致力於打造療癒功效精油和蠟燭。我們相信通過將香氣與療癒的力量結合，可以提升生活品質，讓生活充滿自然的美好。 我們選用優質天然原料，經過細致講究的製作過程，將最好的成分和最溫柔的香氣結合在一起。我們期待與您分享這份對生活品質的熱烈崇尚，一同踏上療癒之旅，尋求美好生活的美妙體驗。", "items": "天然手作精油蠟燭，香水，擴香，噴霧", "region": "台灣・台北"},
+  {"booth": "C46", "name": "HSUAN 亘", "category": "金工、飾品", "type": "設計", "origin": "台灣", "days": [5, 6], "ig": "https://instagram.com/hsuan.co", "desc": "HSUAN 亘是原創金工品牌，著迷於有機的質感與線條，以星月、植物等大自然為元素，創作帶有手捏感的飾品；並嘗試將各種紋理轉化成金屬的可能。", "items": "原創純銀黃銅金工飾品/原創天然石琉璃珠等複合媒材飾品", "region": "台灣・台北"},
+  {"booth": "C47", "name": "有山", "category": "織品、生活選物", "type": "設計", "origin": "台灣", "days": [5, 6], "desc": "用雙手闡述我的生活美學， 由簡入深，由點結成面 織出各式生活樣貌…", "items": "編織包、背帶等", "fb": "https://www.facebook.com/naturefriendly3/", "region": "台灣・新竹"},
+  {"booth": "C48", "name": "一漚 IÖÖ", "category": "金工、飾品", "type": "設計", "origin": "台灣", "days": [5, 6], "ig": "https://www.instagram.com/ioo.studio/", "desc": "一漚源自「如海一漚」，就像海中獨立的一顆氣泡，每個人在茫茫人海中都擁有自己獨特靈魂，渺小但不平凡。 我們在身體上圍出一個微小的空間，用實體、透明與留白，讓你在人海湧動中，折射專屬於自己的光。", "items": "銀市及琉璃飾品", "region": "台灣・彰化"},
+  {"booth": "C49", "name": "飾吧 Perhaps Accessory", "category": "金工、飾品", "type": "設計", "origin": "台灣", "days": [5, 6], "ig": "https://www.instagram.com/studioperhaps/", "desc": "手作飾品品牌，以黃銅與環氧樹脂調配出的日常典雅的實戴風格。 常以童心的角度和對動植物的觀察來發想新作品，並融合大自然和文學的元素於其中。", "items": "手作飾品、耳環、手環、項鍊、手環、胸針、髮飾、吊飾、明信片", "region": "台灣・新北"},
+  {"booth": "C50", "name": "SOME_WAY", "category": "金工、飾品", "type": "設計", "origin": "台灣", "days": [5, 6], "ig": "https://www.instagram.com/some_way.studio", "desc": "SOME_WAY靈感來自於世界各地歷史中的藝術文化結飾，與堤岸邊航海船運的功能性繩結。探索這些繩結的故事，將繩結纖維與紋理的溫柔觸感，結合銀金屬堅硬光亮的冷靜質感，創造細膩溫暖充滿魅力的日常配飾。", "items": "獨立設計製作金工925銀飾品：耳環/項鍊/戒指", "region": "台灣・新北"},
+  {"booth": "C51", "name": "塩植", "category": "花藝、氣味", "type": "設計", "origin": "台灣", "days": [5, 6], "ig": "https://www.instagram.com/goodlooking.plants/", "desc": "以水泥手作盆器、漂流木植栽、海廢浮球創作與苔球為特色，全程以手作完成設計、成型與彩繪，以職人精神打造每件作品。期望顧客帶走的不只是商品，而是一份故事與自然的溫度。", "items": "水泥手作盆器、植物苔球、漂流木擺飾", "region": "台灣・高雄"},
+  {"booth": "C52", "name": "aaa 手編掛繩", "category": "其他", "type": "設計", "origin": "台灣", "days": [5, 6], "ig": "https://www.instagram.com/aaa.tw__/", "desc": "把日常，掛在身上。 希望它不只是被使用， 也能陪你走過生活的每一刻， 成為你風格的一部分。", "items": "零售", "region": "台灣・台北"},
+  {"booth": "C53", "name": "HIPPO NOOK", "category": "織品、生活選物", "type": "設計", "origin": "台灣", "days": [5, 6], "ig": "https://www.instagram.com/hipponook/", "desc": "HIPPO NOOK 是一個以天然材質與手作溫度，收藏日常慢節奏的生活選物角落。我們以永續概念挑選選物，支持傳統工藝，帶來貝殼風鈴及餐具、口吹玻璃杯與各種小器物。風吹過的聲音、日光落在貝殼表面閃出的微光，像是不經意留在生活裡的小小安慰。當世界太快，希望你能被這些物件接住，用它們為自己打造一個不需要完美、只要足夠溫暖的角落。", "items": "貝殼風鈴，貝殼選物，口吹玻璃及其他生活選物", "region": "台灣・台中"}
+];
+
+/* 配置圖：pos 為攤位編號在圖上的位置（像素座標，原圖 2287×1375） */
+const MAPS = {"ov":{"w":2287,"h":1375,"zones":{"A":[244,179,920,926],"B":[1844,346,2245,1088],"C":[511,913,1730,1275]},"pos":{"A01":[279,889],"A02":[279,848],"A03":[279,806],"A04":[279,764],"A05":[279,678],"A06":[279,636],"A07":[279,594],"A08":[278,552],"A09":[278,464],"A10":[278,422],"A11":[279,380],"A12":[279,338],"A13":[279,297],"A14":[279,255],"A15":[378,850],"A16":[419,850],"A17":[461,850],"A18":[377,808],"A19":[419,808],"A20":[461,808],"A21":[545,850],"A22":[587,850],"A23":[628,850],"A24":[545,808],"A25":[587,808],"A26":[628,808],"A27":[377,715],"A28":[419,715],"A29":[461,715],"A30":[502,715],"A31":[545,715],"A32":[586,715],"A33":[628,715],"A34":[628,673],"A35":[712,891],"A36":[753,892],"A37":[796,892],"A38":[712,849],"A39":[753,850],"A40":[795,850],"A41":[886,797],"A42":[885,755],"A43":[886,714],"A44":[754,756],"A45":[754,715],"A46":[753,673],"A47":[754,631],"A48":[753,506],"A49":[753,464],"A50":[753,422],"A51":[796,756],"A52":[796,714],"A53":[796,673],"A54":[795,631],"A55":[796,589],"A56":[795,547],"A57":[796,506],"A58":[795,464],"A59":[795,422],"A60":[377,540],"A61":[420,540],"A62":[378,462],"A63":[378,421],"A64":[420,462],"A65":[420,421],"A66":[505,464],"A67":[505,422],"A68":[546,506],"A69":[546,464],"A70":[546,422],"A71":[628,506],"A72":[628,464],"A73":[628,422],"A74":[670,506],"A75":[670,464],"A76":[670,422],"A77":[378,337],"A78":[378,295],"A79":[420,337],"A80":[419,295],"A81":[505,339],"A82":[505,297],"A83":[547,339],"A84":[547,297],"A85":[628,339],"A86":[628,297],"A87":[670,339],"A88":[670,297],"A89":[753,339],"A90":[753,297],"A91":[796,339],"A92":[795,297],"A93":[884,547],"A94":[884,506],"A95":[884,464],"A96":[884,422],"A97":[884,381],"A98":[884,339],"A99":[883,297],"A100":[377,213],"A101":[420,213],"A102":[544,213],"A103":[586,213],"A104":[628,213],"A105":[670,213],"A106":[711,213],"A107":[754,213],"A108":[795,213],"B01":[1958,1054],"B02":[2000,1054],"B03":[2041,1054],"B04":[2083,1054],"B05":[2125,1054],"B06":[1958,1012],"B07":[2000,1012],"B08":[2041,1012],"B09":[2083,1012],"B10":[2124,1012],"B11":[2209,1054],"B12":[2209,1012],"B13":[2209,971],"B14":[2209,929],"B15":[2209,886],"B16":[2209,843],"B17":[2021,924],"B18":[2021,883],"B19":[2021,841],"B20":[2062,841],"B21":[2105,841],"B22":[2105,883],"B23":[2105,924],"B24":[2062,924],"B25":[1878,924],"B26":[1878,882],"B27":[1879,841],"B28":[1878,799],"B29":[1878,757],"B30":[1920,924],"B31":[1920,882],"B32":[1920,841],"B33":[1920,799],"B34":[1920,757],"B35":[2041,758],"B36":[2083,758],"B37":[2125,758],"B38":[2041,716],"B39":[2083,716],"B40":[2124,716],"B41":[1878,674],"B42":[1920,674],"B43":[1960,674],"B44":[1878,632],"B45":[1920,632],"B46":[1960,632],"B47":[1879,548],"B48":[1878,507],"B49":[1878,466],"B50":[1920,548],"B51":[1920,507],"B52":[1920,466],"B53":[2211,760],"B54":[2210,718],"B55":[2211,677],"B56":[2210,635],"B57":[2168,592],"B58":[2125,592],"B59":[2084,592],"B60":[2042,592],"B61":[2042,550],"B62":[2042,509],"B63":[2042,467],"B64":[2042,425],"B65":[1961,380],"B66":[1919,380],"B67":[1878,380],"C01":[545,1014],"C02":[616,979],"C03":[655,995],"C04":[694,1011],"C05":[732,1027],"C06":[770,1043],"C07":[810,1059],"C08":[848,1075],"C09":[886,1091],"C10":[925,1107],"C11":[964,1123],"C12":[1002,1139],"C13":[1041,1155],"C14":[1079,1171],"C15":[888,948],"C16":[929,947],"C17":[971,948],"C18":[1012,948],"C19":[1054,948],"C20":[1096,947],"C21":[1194,1074],"C22":[1236,1074],"C23":[1279,1074],"C24":[1321,1074],"C25":[1362,1074],"C26":[1404,1074],"C27":[1446,1074],"C28":[1488,1074],"C29":[1529,1074],"C30":[1570,1074],"C31":[1612,1074],"C32":[1654,1074],"C33":[1696,1074],"C34":[1279,1115],"C35":[1320,1115],"C36":[1361,1115],"C37":[1403,1115],"C38":[1444,1115],"C39":[1570,1115],"C40":[1612,1115],"C41":[1654,1115],"C42":[1696,1115],"C43":[1278,1240],"C44":[1320,1240],"C45":[1361,1241],"C46":[1403,1240],"C47":[1445,1240],"C48":[1486,1241],"C49":[1528,1241],"C50":[1570,1241],"C51":[1612,1240],"C52":[1654,1240],"C53":[1696,1241]}}};
+MAPS.ov.src = "map.jpg";
+
+const ZONES = [
+  {k:"A", name:"A區", type:"設計選物・日本職人", c:"#8CC63F", fill:"#D6EBB8", map:"ov"},
+  {k:"B", name:"B區", type:"設計選物", c:"#7A7FE6", fill:"#D3D5F6", map:"ov"},
+  {k:"C", name:"C區", type:"咖啡・甜點・料理・設計", c:"#4FB6E8", fill:"#C9E8F7", map:"ov"},
+];
+const FACILITIES = [
+  {id:"desk",  name:"活動服務台 Information", s:"服務台", pts:[[1360,915]]},
+  {id:"wc",    name:"公共廁所", s:"廁所", note:"臺北表演藝術中心 室內 1、2 樓", box:[958,103,1765,870], pts:[[1361,486]]},
+  {id:"stamp", name:"蓋印章",       s:"印章",   pts:[[1494,970]]},
+  {id:"wrap",  name:"禮物包裝",     s:"包裝",   pts:[[1222,968]]},
+  {id:"tree",  name:"聖誕樹",       s:"聖誕樹", pts:[[590,592]]},
+  {id:"gift",  name:"交換禮物",     s:"交換",   pts:[[690,564]]},
+  {id:"gate",  name:"入口裝置",     s:"入口",   pts:[[343,960],[1816,1015]]},
+  {id:"rest",  name:"休息區",       s:"休息",   pts:[[1040,1046],[1508,1134]]},
+  {id:"trash", name:"垃圾集中",     s:"垃圾",   pts:[[1175,1230],[1800,1093]]},
+  {id:"mrt",   name:"捷運劍潭站出入口", s:"捷運", pts:[[1870,1268]]},
+];
+
+/* ---------- helpers ---------- */
+const $ = s => document.querySelector(s);
+const NS = "http://www.w3.org/2000/svg";
+function el(tag, attrs, parent){ const n = document.createElementNS(NS, tag); for (const k in attrs) n.setAttribute(k, attrs[k]); if (parent) parent.appendChild(n); return n; }
+const zoneOf = id => id[0];
+const zoneObj = k => ZONES.find(z => z.k === k);
+const label = id => id;
+const normBooth = s => { const t = String(s).trim().toUpperCase().replace(/\s+/g,""); if (/^小木屋/.test(t)) return "C01"; const m = t.match(/^([ABC])0*(\d{1,3})$/); return m ? m[1] + String(+m[2]).padStart(2,"0") : t; };
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const safeUrl = u => /^https?:\/\//i.test(u||"") ? u : "";
+const store = { get(k,d){ try{ const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; }catch(e){ return d; } }, set(k,v){ try{ localStorage.setItem(k, JSON.stringify(v)); }catch(e){} } };
+function toast(msg){ const t=$("#toast"); t.textContent=msg; t.style.display="block"; clearTimeout(toast._t); toast._t=setTimeout(()=>t.style.display="none",1800); }
+const BOOTH_TAGS = {"C01":"小木屋"};
+const eSub = id => BOOTH_TAGS[id] || zoneObj(zoneOf(id)).type;
+const isMobile = () => matchMedia("(max-width:900px)").matches;
+
+/* ---------- entries ---------- */
+const ALL = Object.keys(MAPS.ov.pos);
+/* 攤位備註：品牌臨時取消等，填 攤位編號: "說明" */
+const BOOTH_NOTES = {};
+const brandByBooth = {}, entries = [];
+const DAYS = [4,5,6];
+BRANDS.forEach((b,i) => {
+  const booths = (Array.isArray(b.booth) ? b.booth : String(b.booth).split(/[,，、]/)).map(normBooth).filter(id => MAPS.ov.pos[id]);
+  if (!booths.length || !b.name) return;
+  if (!b.days || !b.days.length) b.days = DAYS.slice();
+  const e = {key:"b"+i, brand:b, booths, zone:zoneOf(booths[0])};
+  booths.forEach(id => (brandByBooth[id] = brandByBooth[id] || []).push(e)); entries.push(e);
+});
+Object.values(brandByBooth).forEach(a => a.sort((x,y) => x.brand.days[0] - y.brand.days[0]));
+let dayFilter = 0;
+const onDay = e => !dayFilter || !e.brand || e.brand.days.includes(dayFilter);
+const pickBrand = id => { const a = brandByBooth[id]; if (!a) return null; return a.find(onDay) || a[0]; };
+const dayText = d => (d.length === 3 ? "12/4–6 三天" : d.map(x => "12/" + x).join("、"));
+const sameBooth = e => e.brand ? [...new Set(e.booths.flatMap(id => brandByBooth[id] || []))].filter(x => x !== e) : [];
+const order = ["A","B","C"];
+const sortKey = id => order.indexOf(zoneOf(id)) * 1000 + parseInt(id.replace(/\D/g,""),10);
+const eKey = e => sortKey(e.booths[0]) + (e.brand ? e.brand.days[0] / 100 : 0);
+ALL.forEach(id => { if (!brandByBooth[id]) entries.push({key:id, brand:null, booths:[id], zone:zoneOf(id)}); });
+entries.sort((a,b) => eKey(a) - eKey(b));
+$("#factBooths").textContent = entries.filter(e => e.brand).length;
+const countZone = k => ALL.filter(id => zoneOf(id) === k).length;
+
+/* ---------- build stages ---------- */
+const STAGE = {};
+Object.entries(MAPS).forEach(([key, m]) => {
+  const st = document.createElement("div"); st.className = "stage"; st.dataset.map = key;
+  st.innerHTML = `<img src="${m.src}" width="${m.w}" height="${m.h}" alt="臺北表演藝術中心 戶外空間 攤位配置圖">`;
+  const svg = el("svg",{viewBox:`0 0 ${m.w} ${m.h}`,width:m.w,height:m.h}); st.appendChild(svg);
+  const g = {};
+  ["dim","zone","hot","fav","hit","sel"].forEach(n => g[n] = el("g",{class:(n==="hot"||n==="zone")?"":"g-noev"},svg));
+  const R = 21;
+  Object.entries(m.pos).forEach(([id,[x,y]]) => {
+    const c = id.startsWith("CB") ? el("rect",{x:x-(key==="ov"?14:22),y:y-(key==="ov"?16:24),width:key==="ov"?28:44,height:key==="ov"?42:64,rx:12,class:"hot"},g.hot) : el("circle",{cx:x,cy:y,r:R,class:"hot"},g.hot);
+    c.dataset.id = id;
+  });
+  if (key === "ov") ["A","B","C"].forEach(k => {
+    const [x0,y0,x1,y1] = m.zones[k];
+    const r = el("rect",{x:x0,y:y0,width:x1-x0,height:y1-y0,rx:28,class:"zhit"},g.zone); r.dataset.zone = k;
+  });
+  $("#stages").appendChild(st);
+  STAGE[key] = {el:st, svg, g, m, R};
+});
+
+/* ---------- view state per stage ---------- */
+const wrap = $("#mapwrap");
+let cur = "ov";
+const view = {x:0, y:0, s:0.1};
+const fitScale = (w,h) => Math.min(wrap.clientWidth / w, wrap.clientHeight / h);
+function minS(){ const m = STAGE[cur].m; return fitScale(m.w, m.h) * 0.9; }
+function clamp(){
+  const m = STAGE[cur].m;
+  view.s = Math.min(2.6, Math.max(minS(), view.s));
+  const vw = wrap.clientWidth, vh = wrap.clientHeight, W = m.w*view.s, H = m.h*view.s;
+  view.x = W < vw ? (vw - W)/2 : Math.min(60, Math.max(vw - W - 60, view.x));
+  view.y = H < vh ? (vh - H)/2 : Math.min(60, Math.max(vh - H - 60, view.y));
+}
+function apply(){ clamp(); STAGE[cur].el.style.transform = `translate(${view.x}px,${view.y}px) scale(${view.s})`; }
+function zoomAt(px, py, f){
+  const s2 = Math.min(2.6, Math.max(minS(), view.s * f)), k = s2 / view.s;
+  view.x = px - (px - view.x)*k; view.y = py - (py - view.y)*k; view.s = s2; apply();
+}
+let anim;
+function animateTo(tx, ty, ts, instant){
+  cancelAnimationFrame(anim);
+  if (instant){ view.x = tx; view.y = ty; view.s = ts; apply(); return; }
+  const sx = view.x, sy = view.y, ss = view.s, t0 = performance.now(), D = 520;
+  const step = now => { const t = Math.min(1, (now - t0)/D), e = 1 - Math.pow(1-t, 3);
+    view.s = ss + (ts-ss)*e; view.x = sx + (tx-sx)*e; view.y = sy + (ty-sy)*e; apply(); if (t < 1) anim = requestAnimationFrame(step); };
+  anim = requestAnimationFrame(step);
+}
+function cardH(){ if (isMobile()) return 0; return $("#card").classList.contains("show") ? $("#card").offsetHeight + 20 : 0; }
+function fitBox([x0,y0,x1,y1], pad, instant, minScale){
+  const w = x1-x0+pad*2, h = y1-y0+pad*2;
+  const s = Math.min(1.4, Math.max(minScale || 0, fitScale(w, h)));
+  animateTo(wrap.clientWidth/2 - (x0+x1)/2*s, wrap.clientHeight/2 - (y0+y1)/2*s, s, instant);
+}
+function fitAll(instant){ const m = STAGE[cur].m; const s = fitScale(m.w, m.h)*(isMobile() ? 1 : 0.98); animateTo((wrap.clientWidth - m.w*s)/2, (wrap.clientHeight - m.h*s)/2, s, instant); }
+function flyToPts(pts, s){
+  const xs = pts.map(p=>p[0]), ys = pts.map(p=>p[1]);
+  const cx = (Math.min(...xs)+Math.max(...xs))/2, cy = (Math.min(...ys)+Math.max(...ys))/2;
+  animateTo(wrap.clientWidth/2 - cx*s, (wrap.clientHeight - cardH())/2 - cy*s, s);
+}
+function showStage(key){
+  if (cur === key) return;
+  STAGE[cur].el.classList.remove("on"); cur = key; STAGE[cur].el.classList.add("on");
+  drawFavs();
+}
+
+/* ---------- app state ---------- */
+let mode = "overview", curZone = null, query = "", selected = null;
+let favs = new Set(store.get("mori2026xmas-tpe-favs", []));
+const mapOfZone = k => zoneObj(k).map;
+
+function setDim(){
+  Object.values(STAGE).forEach(S => S.g.dim.innerHTML = "");
+  if (mode !== "detail" || !curZone || !ZONES.some(z => z.k === curZone)) return;
+  const S = STAGE[mapOfZone(curZone)], [x0,y0,x1,y1] = S.m.zones[curZone], p = 14, r = 34;
+  const {w,h} = S.m;
+  const hole = `M${x0-p+r},${y0-p} H${x1+p-r} A${r},${r} 0 0 1 ${x1+p},${y0-p+r} V${y1+p-r} A${r},${r} 0 0 1 ${x1+p-r},${y1+p} H${x0-p+r} A${r},${r} 0 0 1 ${x0-p},${y1+p-r} V${y0-p+r} A${r},${r} 0 0 1 ${x0-p+r},${y0-p} Z`;
+  el("path",{d:`M0,0 H${w} V${h} H0 Z ${hole}`,class:"dim"},S.g.dim);
+}
+
+/* ---------- panel ---------- */
+function setCrumb(){
+  const back = $("#back"), t = $("#ctitle"), s = $("#csub");
+  if (query){ back.style.display = "none"; t.textContent = "搜尋結果"; s.textContent = ""; return; }
+  if (mode === "overview"){ back.style.display = "none"; t.textContent = "選擇分區"; s.textContent = `${ALL.length} 個攤位`; return; }
+  back.style.display = "inline-block";
+  if (curZone === "FAC"){ t.textContent = "服務設施"; s.textContent = ""; return; }
+  if (curZone === "FAV"){ t.textContent = "★ 我的逛展清單"; s.textContent = favs.size + " 個收藏"; return; }
+  const z = zoneObj(curZone);
+  t.innerHTML = `<span class="sw" style="background:${z.c}">${z.k==="CB"?"":z.k}</span>${z.name}`; s.textContent = z.type;
+}
+function renderPanel(){
+  setCrumb();
+  const list = $("#list");
+  if (query) return renderRows(entries.filter(matches), true);
+  if (mode === "overview"){
+    const named = k => entries.filter(e => e.zone === k && e.brand).length;
+    list.innerHTML = ZONES.map(z => `<button class="zcard" data-zone="${z.k}">
+        <span class="letter ${z.k==="CB"?"txt":"num"}" style="background:${z.c}">${z.k==="CB"?"小木屋":z.k}</span>
+        <span><b>${z.name}　<small style="font-weight:500;color:var(--ink2)">${z.type}</small></b><span>${countZone(z.k)} 個攤位${named(z.k)?`・已公布 ${named(z.k)} 個品牌`:""}</span></span>
+        <span class="go">→</span></button>`).join("")
+      + `<button class="zcard" data-zone="FAC"><span class="letter txt" style="background:#fff">設施</span><span><b>服務設施</b><span>服務台・公共廁所・蓋印章・禮物包裝・休息區</span></span><span class="go">→</span></button>`
+      + `<button class="zcard" data-zone="FAV"><span class="letter" style="background:#fff;color:var(--orange);font-size:26px">★</span><span><b>我的逛展清單</b><span>${favs.size ? favs.size+" 個收藏" : "點選攤位旁的 ★ 加入"}</span></span><span class="go">→</span></button>`
+      + `<p class="note">部分攤位依日期由不同品牌使用，可用上方日期篩選查看當日品牌。<br>配置圖為示意，實際攤位以現場為準。</p>`;
+    return;
+  }
+  if (curZone === "FAC"){
+    list.innerHTML = FACILITIES.map(f => `<div class="item" role="button" tabindex="0" data-fac="${f.id}">
+      <span class="badge" style="--zc:#fff;font-weight:700">${f.s}</span>
+      <span class="t"><b>${f.name}</b><span>${f.note ? f.note + "・點選查看位置" : f.pts.length>1 ? f.pts.length+" 處・點選查看位置" : "點選查看位置"}</span></span></div>`).join("")
+      + `<p class="note">鄰近捷運劍潭站，出站即抵臺北表演藝術中心戶外空間。</p>`;
+    return;
+  }
+  if (curZone === "FAV") return renderRows(entries.filter(e => favs.has(e.key) && onDay(e)), true, "還沒有收藏的攤位<br>點選清單右側的 ★ 加入逛展清單");
+  renderRows(entries.filter(e => e.zone === curZone && onDay(e)), false);
+}
+function matches(e){
+  if (!onDay(e)) return false;
+  const q = query.toLowerCase(), qu = query.toUpperCase().replace(/\s+/g,"").replace(/^(小木屋|木)/,"CB"), qb = normBooth(query);
+  if (e.booths.some(id => (id === qb && query.replace(/\D/g,"").length >= 2) || id.startsWith(qu) || label(id).toLowerCase().includes(q))) return true;
+  const b = e.brand; if (!b) return !!(BOOTH_NOTES[e.booths[0]] && BOOTH_NOTES[e.booths[0]].includes(query));
+  return [b.name,b.name_en,b.category,b.origin,b.region,b.items,b.desc].some(v => v && String(v).toLowerCase().includes(q));
+}
+function renderRows(res, grouped, emptyMsg){
+  const list = $("#list");
+  if (!res.length){ list.innerHTML = `<div class="empty">${emptyMsg || "找不到符合的品牌或攤位"}</div>`; return; }
+  let html = "", g = null;
+  res.forEach(e => {
+    if (grouped && e.zone !== g){ g = e.zone; const z = zoneObj(g);
+      html += `<div class="group-h"><span class="sw" style="background:${z.c}"></span>${z.name}<small>${z.type}・${res.filter(x=>x.zone===g).length}</small></div>`; }
+    const z = zoneObj(e.zone), b = e.brand, tags = e.booths.map(label).join("・");
+    html += `<div class="item${b?"":" pending"}" role="button" tabindex="0" data-key="${e.key}" aria-current="${selected===e.key}">
+      <span class="badge num" style="--zc:${z.fill}">${esc(e.booths.length>1?label(e.booths[0])+"+":label(e.booths[0]))}</span>
+      <span class="t"><b>${b?esc(b.name):esc(BOOTH_NOTES[e.booths[0]]||"本攤位暫無品牌")}</b><span>${b?esc([b.category,b.days.length<3?"僅 "+dayText(b.days):"",b.region].filter(Boolean).join("・")||tags):(e.booths.length>1?tags+"・":"")+eSub(e.booths[0])}</span></span>
+      <button class="fav" data-fav="${e.key}" aria-pressed="${favs.has(e.key)}" aria-label="加入逛展清單">★</button></div>`;
+  });
+  list.innerHTML = html;
+}
+$("#list").addEventListener("click", e => {
+  const f = e.target.closest("[data-fav]"); if (f){ toggleFav(f.dataset.fav); return; }
+  const zc = e.target.closest("[data-zone]"); if (zc){ enterZone(zc.dataset.zone); return; }
+  const fc = e.target.closest("[data-fac]"); if (fc){ showFacility(fc.dataset.fac); return; }
+  const it = e.target.closest("[data-key]"); if (it) select(it.dataset.key, true);
+});
+$("#list").addEventListener("keydown", e => {
+  if (e.key!=="Enter" && e.key!==" ") return;
+  const d = e.target.dataset || {};
+  if (d.key){ e.preventDefault(); select(d.key,true); } else if (d.fac){ e.preventDefault(); showFacility(d.fac); }
+});
+$("#back").onclick = () => toOverview();
+function toggleFav(key){
+  favs.has(key) ? favs.delete(key) : favs.add(key);
+  store.set("mori2026xmas-tpe-favs", [...favs]); renderPanel(); drawFavs();
+  if (selected === key) renderCard();
+}
+
+/* ---------- modes ---------- */
+/* ---------- 上一頁：記錄瀏覽步驟 ---------- */
+const navStack = []; let restoring = false;
+const snap = () => ({mode, curZone, selected, fac: curFac});
+let curFac = null;
+function pushNav(){
+  if (restoring) return;
+  const s = snap(), t = navStack[navStack.length-1];
+  if (t && t.mode === s.mode && t.curZone === s.curZone && t.selected === s.selected && t.fac === s.fac) return;
+  navStack.push(s); if (navStack.length > 40) navStack.shift();
+}
+function navLabel(st){
+  if (!st || st.mode === "overview") return "全區地圖";
+  if (st.selected){ const e = entries.find(x => x.key === st.selected); return e ? label(e.booths[0]) : "上一頁"; }
+  if (st.curZone === "FAC") return "服務設施";
+  if (st.curZone === "FAV") return "逛展清單";
+  const z = st.curZone && zoneObj(st.curZone); return z ? z.name : "上一頁";
+}
+function updateBack(){
+  const show = mode !== "overview" || !!selected;
+  $("#mapBack").classList.toggle("show", show);
+  $("#mapBackTxt").textContent = "回" + navLabel(navStack[navStack.length-1]);
+}
+function goBack(){
+  if (query){ $("#q").value = ""; query = ""; $("#clearQ").style.display = "none"; clearHits(); }
+  const st = navStack.pop();
+  restoring = true;
+  try{
+    if (!st || st.mode === "overview") toOverview();
+    else if (st.fac){ enterZone(st.curZone || "FAC"); showFacility(st.fac); }
+    else if (st.selected) select(st.selected, true);
+    else if (st.curZone) enterZone(st.curZone);
+    else toOverview();
+  } finally { restoring = false; }
+  updateBack();
+}
+$("#mapBack").onclick = goBack;
+$("#days").addEventListener("click", ev => {
+  const b = ev.target.closest("[data-day]"); if (!b) return;
+  dayFilter = +b.dataset.day;
+  document.querySelectorAll("#days [data-day]").forEach(x => x.setAttribute("aria-pressed", x === b));
+  if (query) runSearch(); else renderPanel();
+  if (selected){ const e = entries.find(x => x.key === selected); if (e && !onDay(e)){ const alt = pickBrand(e.booths[0]); if (alt && alt !== e && onDay(alt)) select(alt.key, false); } }
+});
+
+function enterZone(k, fly = true){
+  pushNav(); curFac = null;
+  mode = "detail"; curZone = k; selected = null; $("#card").classList.remove("show"); clearSel(); clearHits();
+  if (k === "FAC" || k === "FAV"){
+    showStage("ov"); setDim();
+    $("#hint").textContent = k === "FAC" ? "點選左側設施查看位置" : "我的逛展清單";
+    if (fly){
+      const ids = k === "FAV" ? entries.filter(e => favs.has(e.key)).flatMap(e => e.booths) : [];
+      if (ids.length){ const P = ids.map(id => MAPS.ov.pos[id]); fitBox([Math.min(...P.map(p=>p[0])),Math.min(...P.map(p=>p[1])),Math.max(...P.map(p=>p[0])),Math.max(...P.map(p=>p[1]))], 140); }
+      else fitAll();
+    }
+  } else {
+    const was = cur; showStage(mapOfZone(k)); setDim();
+    $("#hint").textContent = "點選攤位查看品牌";
+    if (fly) fitBox(STAGE[cur].m.zones[k], 50, was !== cur, isMobile() && k !== "CB" ? 0.42 : 0);
+  }
+  renderPanel();
+  setHash(k === "FAV" ? "favorites" : k === "FAC" ? "facilities" : "zone-" + k.toLowerCase());
+  updateBack();
+}
+function toOverview(){
+  if (!restoring) navStack.length = 0; curFac = null;
+  mode = "overview"; curZone = null; selected = null;
+  $("#card").classList.remove("show"); clearSel(); clearHits();
+  const was = cur; showStage("ov"); setDim(); $("#hint").textContent = "點選分區查看攤位";
+  renderPanel(); fitAll(was !== "ov"); setHash(""); updateBack();
+}
+function setHash(h){ try{ history.replaceState(null, "", h ? "#"+h : location.pathname + location.search); }catch(_){} }
+
+/* ---------- overlays ---------- */
+function clearSel(){ Object.values(STAGE).forEach(S => S.g.sel.innerHTML = ""); }
+function clearHits(){ Object.values(STAGE).forEach(S => S.g.hit.innerHTML = ""); }
+function ring(S, g, id, cls, extra){
+  const [x,y] = S.m.pos[id]; const R = S.R + (extra||0);
+  const cw = S.R*0.95, ch = S.R*1.4; return id.startsWith("CB") ? el("rect",{x:x-cw-(extra||0),y:y-ch*0.7-(extra||0),width:cw*2+(extra||0)*2,height:ch*2+(extra||0)*2,rx:12,class:cls},g)
+                             : el("circle",{cx:x,cy:y,r:R,class:cls},g);
+}
+function drawFavs(){
+  Object.values(STAGE).forEach(S => {
+    S.g.fav.innerHTML = "";
+    entries.filter(e => favs.has(e.key)).forEach(e => e.booths.forEach(id => { const p = S.m.pos[id]; if (p) el("circle",{cx:p[0]+S.R*0.75,cy:p[1]-S.R*0.75,r:S.R*0.35,class:"favmark"},S.g.fav); }));
+  });
+}
+function showFacility(id){
+  const f = FACILITIES.find(x => x.id === id); if (!f) return;
+  pushNav(); curFac = id; if (curZone !== "FAC"){ mode = "detail"; curZone = "FAC"; }
+  showStage("ov"); clearHits(); clearSel(); $("#card").classList.remove("show");
+  if (f.box){ const [x0,y0,x1,y1] = f.box; el("rect",{x:x0,y:y0,width:x1-x0,height:y1-y0,rx:24,class:"hit"},STAGE.ov.g.hit); }
+  else f.pts.forEach(([x,y]) => el("circle",{cx:x,cy:y,r:70,class:"hit"},STAGE.ov.g.hit));
+  document.querySelectorAll(".item[data-fac]").forEach(n => n.setAttribute("aria-current", n.dataset.fac === id));
+  const xs = f.pts.map(p=>p[0]), ys = f.pts.map(p=>p[1]);
+  fitBox(f.box || [Math.min(...xs),Math.min(...ys),Math.max(...xs),Math.max(...ys)], f.box ? 60 : 230); updateBack();
+  $("#hint").textContent = f.note ? f.name + "：" + f.note : f.name;
+}
+
+/* ---------- search ---------- */
+let qt;
+$("#q").addEventListener("input", e => {
+  query = e.target.value.trim(); $("#clearQ").style.display = query ? "block" : "none";
+  clearTimeout(qt); qt = setTimeout(runSearch, 120);
+});
+function runSearch(){
+  clearHits();
+  if (!query){ if (curZone) enterZone(curZone, false); else toOverview(); return; }
+  const res = entries.filter(matches), ids = [...new Set(res.flatMap(e => e.booths))];
+  renderPanel();
+  const qn = normBooth(query);
+  const exact = /^[ABC]\d{2,3}$/.test(qn) && query.replace(/\D/g,"").length >= 2 ? entries.find(x => x.booths.includes(qn)) : null;
+  if (exact){ select(exact.key, true); return; }
+  showStage("ov"); mode = "detail"; curZone = null; setDim();
+  $("#hint").textContent = `找到 ${ids.length} 個攤位`; updateBack();
+  ids.forEach(id => ring(STAGE.ov, STAGE.ov.g.hit, id, "hit", 2));
+  if (ids.length && ids.length < 150){ const P = ids.map(id => MAPS.ov.pos[id]); fitBox([Math.min(...P.map(p=>p[0])),Math.min(...P.map(p=>p[1])),Math.max(...P.map(p=>p[0])),Math.max(...P.map(p=>p[1]))], 120); }
+}
+$("#clearQ").addEventListener("click", e => { e.preventDefault(); $("#q").value=""; query=""; $("#clearQ").style.display="none"; clearHits();
+  if (curZone) enterZone(curZone, false); else toOverview(); });
+
+/* ---------- selection & card ---------- */
+function select(key, fly){
+  const e = entries.find(x => x.key === key); if (!e) return;
+  if (selected !== key) pushNav(); curFac = null;
+  const was = cur;
+  if (!query && curZone !== "FAV" && curZone !== e.zone){ mode = "detail"; curZone = e.zone; renderPanel(); }
+  if (curZone !== "FAV" || !query) { showStage(mapOfZone(e.zone)); }
+  if (curZone === e.zone) setDim();
+  selected = key; clearSel();
+  const S = STAGE[cur];
+  e.booths.forEach(id => { if (S.m.pos[id]){ ring(S, S.g.sel, id, "sel1", 3); ring(S, S.g.sel, id, "sel2", 3); } });
+  renderCard();
+  document.querySelectorAll(".item[data-key]").forEach(n => n.setAttribute("aria-current", n.dataset.key===key));
+  const pts = e.booths.map(id => S.m.pos[id]).filter(Boolean);
+  if (fly || was !== cur) flyToPts(pts, Math.max(was === cur ? view.s : 0, isMobile() ? 0.8 : 1));
+  setHash(e.booths[0].startsWith("CB") ? "W" + e.booths[0].slice(2) : e.booths[0]);
+  updateBack();
+}
+const DESC_MAX = 50;
+function descHTML(t){
+  const ch = Array.from(String(t));
+  if (ch.length <= DESC_MAX) return `<p class="desc">${esc(t)}</p>`;
+  return `<p class="desc" data-full="0"><span class="d-short">${esc(ch.slice(0, DESC_MAX).join("").trim())}…</span><span class="d-full" hidden>${esc(t)}</span><button class="more" data-act="more">查看更多</button></p>`;
+}
+function renderCard(){
+  const e = entries.find(x => x.key === selected), card = $("#card");
+  if (!e){ card.classList.remove("show"); return; }
+  const b = e.brand, z = zoneObj(e.zone);
+  const cab = e.booths.map(id => BOOTH_TAGS[id]).filter(Boolean)[0];
+  const tag = `<span class="boothtag" style="--zc:${z.c}"><i class="sw"></i>${z.name}・<span class="num">${e.booths.map(label).join(" / ")}</span>${cab ? `<span class="cab">${cab}</span>` : ""}</span>`;
+  const links = b ? [["ig","Instagram"],["ig2","Instagram"],["fb","Facebook"],["fb2","Facebook"],["web","社群連結"]].filter(([k]) => safeUrl(b[k])).map(([k,n]) => `<a href="${esc(safeUrl(b[k]))}" target="_blank" rel="noopener">${n} ↗</a>`).join("") : "";
+  const others = sameBooth(e);
+  const share = others.length ? `<div class="share">此攤位依日期由不同品牌使用：${others.map(o => `<button data-go="${o.key}">${esc(o.brand.name)}（${dayText(o.brand.days)}）</button>`).join("、")}</div>` : "";
+  const dateRow = b ? `<div class="dates">${DAYS.map(d => `<span class="${b.days.includes(d)?"on":""}">12/${d}</span>`).join("")}</div>` : "";
+  const hasLogo = b && (safeUrl(b.logo) || /^data:image\//.test(b.logo||""));
+  const logo = hasLogo ? `<img src="${esc(b.logo)}" alt="">` : (b ? esc(b.name.slice(0,1)) : "?");
+  card.innerHTML = `<button class="x" aria-label="關閉">×</button>${tag}
+    <div class="row"><div class="logo">${logo}</div><div style="min-width:0">
+      <h3>${b ? esc(b.name) : esc(BOOTH_NOTES[e.booths[0]] || "本攤位暫無品牌")}</h3>
+      <div class="sub">${b ? esc([b.name_en,b.category,b.type?b.type+"品牌":"",b.region].filter(Boolean).join("・")) : eSub(e.booths[0]) + (BOOTH_NOTES[e.booths[0]] ? "・本攤位本次暫停" : "")}</div></div></div>
+    ${dateRow}${share}
+    ${b && b.items ? `<p class="items"><b>營業項目</b>${esc(b.items)}</p>` : ""}
+    ${b && b.desc ? descHTML(b.desc) : ""}
+    <div class="links">${links}
+      <button data-act="fav">${favs.has(e.key) ? "★ 已收藏" : "☆ 收藏"}</button>
+      <button data-act="link">複製攤位連結</button></div>`;
+  card.classList.add("show");
+}
+$("#card").addEventListener("click", ev => {
+  if (ev.target.closest(".x")){ $("#card").classList.remove("show"); selected=null; clearSel();
+    document.querySelectorAll(".item[data-key]").forEach(n => n.setAttribute("aria-current", false));
+    const t = navStack[navStack.length-1]; if (t && !t.selected && t.curZone === curZone) navStack.pop();
+    updateBack(); return; }
+  const go = ev.target.closest("[data-go]"); if (go){ select(go.dataset.go, false); return; }
+  const a = ev.target.closest("[data-act]"); if (!a) return;
+  if (a.dataset.act === "more"){ const d = a.closest(".desc"), open = d.dataset.full !== "1"; d.dataset.full = open ? "1" : "0";
+    d.querySelector(".d-short").hidden = open; d.querySelector(".d-full").hidden = !open; a.textContent = open ? "收合" : "查看更多"; return; }
+  if (a.dataset.act === "fav") toggleFav(selected);
+  if (a.dataset.act === "link"){
+    const e = entries.find(x => x.key === selected), id = e.booths[0];
+    const url = location.href.split("#")[0] + "#" + (id.startsWith("CB") ? "W" + id.slice(2) : id);
+    try{ navigator.clipboard.writeText(url).then(() => toast("已複製攤位連結"), () => toast("無法複製，請手動複製網址")); }catch(_){ toast("無法複製，請手動複製網址"); }
+  }
+});
+
+/* ---------- pointer ---------- */
+const pointers = new Map(); let pinch = null, moved = false, downAt = null;
+wrap.addEventListener("pointerdown", e => {
+  if (e.target.closest(".card,.tools,.mapbar")) return;
+  wrap.setPointerCapture(e.pointerId); pointers.set(e.pointerId, {x:e.clientX, y:e.clientY});
+  moved = false; downAt = {x:e.clientX, y:e.clientY}; cancelAnimationFrame(anim);
+  if (pointers.size === 2){ const [a,b] = [...pointers.values()]; pinch = {d:Math.hypot(a.x-b.x,a.y-b.y)}; }
+});
+wrap.addEventListener("pointermove", e => {
+  const r = wrap.getBoundingClientRect();
+  if (!pointers.has(e.pointerId)){ hover(e, r); return; }
+  const p = pointers.get(e.pointerId), dx = e.clientX - p.x, dy = e.clientY - p.y;
+  p.x = e.clientX; p.y = e.clientY;
+  if (downAt && Math.hypot(e.clientX-downAt.x, e.clientY-downAt.y) > 6) moved = true;
+  if (pointers.size === 2 && pinch){
+    const [a,b] = [...pointers.values()], d = Math.hypot(a.x-b.x,a.y-b.y);
+    zoomAt((a.x+b.x)/2 - r.left, (a.y+b.y)/2 - r.top, d / pinch.d); pinch.d = d;
+  } else if (pointers.size === 1 && moved){ view.x += dx; view.y += dy; apply(); wrap.classList.add("dragging"); }
+});
+function up(e){
+  if (!pointers.has(e.pointerId)) return;
+  pointers.delete(e.pointerId); if (pointers.size < 2) pinch = null;
+  wrap.classList.remove("dragging");
+  if (!moved && downAt && pointers.size === 0){
+    const hit = document.elementFromPoint(e.clientX, e.clientY);
+    const id = hit && hit.dataset && hit.dataset.id, zone = hit && hit.dataset && hit.dataset.zone;
+    if (id){ const en = pickBrand(id) || entries.find(x => x.key === id); if (en){ if (query){ $("#clearQ").click(); } select(en.key, true); } }
+    else if (zone && !(mode === "detail" && curZone === zone && !query)) enterZone(zone);
+  }
+  downAt = null;
+}
+wrap.addEventListener("pointerup", up); wrap.addEventListener("pointercancel", up);
+wrap.addEventListener("wheel", e => { e.preventDefault(); const r = wrap.getBoundingClientRect(); zoomAt(e.clientX-r.left, e.clientY-r.top, Math.exp(-e.deltaY * 0.0018)); }, {passive:false});
+wrap.addEventListener("pointerleave", () => $("#tip").style.display = "none");
+function hover(e, r){
+  const tip = $("#tip"), d = e.target.dataset || {};
+  if (d.id){ const a = (brandByBooth[d.id] || []).filter(onDay); tip.innerHTML = `<b class="num">${label(d.id)}</b>　${a.length ? a.map(x => esc(x.brand.name) + (x.brand.days.length < 3 ? `（${dayText(x.brand.days)}）` : "")).join(" / ") : esc(BOOTH_NOTES[d.id] || "暫無品牌")}`; }
+  else if (d.zone && !(mode === "detail" && curZone === d.zone)){ const z = zoneObj(d.zone); tip.innerHTML = `<b>${z.name}</b>　${z.type}・點選查看`; }
+  else { tip.style.display = "none"; return; }
+  tip.style.left = (e.clientX - r.left) + "px"; tip.style.top = (e.clientY - r.top) + "px"; tip.style.display = "block";
+}
+$("#zin").onclick = () => zoomAt(wrap.clientWidth/2, wrap.clientHeight/2, 1.5);
+$("#zout").onclick = () => zoomAt(wrap.clientWidth/2, wrap.clientHeight/2, 1/1.5);
+$("#zfit").onclick = () => { if (mode === "detail" && curZone && ZONES.some(z => z.k === curZone) && !query) fitBox(STAGE[cur].m.zones[curZone], 50, false, isMobile() && curZone !== "CB" ? 0.42 : 0); else toOverview(); };
+$("#jumpBtn").onclick = () => $("#app").scrollIntoView({behavior:"smooth"});
+addEventListener("resize", () => apply());
+
+/* ---------- init ---------- */
+STAGE.ov.el.classList.add("on");
+renderPanel(); drawFavs();
+requestAnimationFrame(() => { fitAll(true); openHash(); });
+function openHash(){
+  const h = decodeURIComponent(location.hash.slice(1)); if (!h) return;
+  if (h === "favorites"){ $("#app").scrollIntoView(); return enterZone("FAV"); }
+  if (h === "facilities"){ $("#app").scrollIntoView(); return enterZone("FAC"); }
+  const zm = h.match(/^zone-(a|b|c)$/i); if (zm){ $("#app").scrollIntoView(); return enterZone(zm[1].toUpperCase()); }
+  const id = normBooth(h.replace(/^W(\d)/i,"CB$1")), en = pickBrand(id) || entries.find(x => x.key === id);
+  if (en){ $("#app").scrollIntoView(); setTimeout(() => select(en.key, true), 60); }
+}
+addEventListener("hashchange", openHash);
+</script>
+</body>
+</html>

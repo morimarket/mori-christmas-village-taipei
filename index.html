@@ -587,15 +587,17 @@ const wrap = $("#mapwrap");
 let cur = "ov";
 const view = {x:0, y:0, s:0.1};
 const fitScale = (w,h) => Math.min(wrap.clientWidth / w, wrap.clientHeight / h);
-function minS(){ const m = STAGE[cur].m; return fitScale(m.w, m.h) * 0.9; }
+function minS(){ const m = STAGE[cur].m; return fitScale(m.w, m.h) * (isMobile() ? 1 : 0.9); }
 function clamp(){
   const m = STAGE[cur].m;
   view.s = Math.min(2.6, Math.max(minS(), view.s));
   const vw = wrap.clientWidth, vh = wrap.clientHeight, W = m.w*view.s, H = m.h*view.s;
-  view.x = W < vw ? (vw - W)/2 : Math.min(60, Math.max(vw - W - 60, view.x));
-  view.y = H < vh ? (vh - H)/2 : Math.min(60, Math.max(vh - H - 60, view.y));
+  const P = isMobile() ? 0 : 60;
+  view.x = W <= vw + 1 ? (vw - W)/2 : Math.min(P, Math.max(vw - W - P, view.x));
+  view.y = H <= vh + 1 ? (vh - H)/2 : Math.min(P, Math.max(vh - H - P, view.y));
 }
-function apply(){ clamp(); STAGE[cur].el.style.transform = `translate(${view.x}px,${view.y}px) scale(${view.s})`; }
+function apply(){ clamp(); STAGE[cur].el.style.transform = `translate(${view.x}px,${view.y}px) scale(${view.s})`;
+  const m = STAGE[cur].m; wrap.style.touchAction = (isMobile() && m.h * view.s <= wrap.clientHeight + 1) ? "pan-y" : "none"; }
 function zoomAt(px, py, f){
   const s2 = Math.min(2.6, Math.max(minS(), view.s * f)), k = s2 / view.s;
   view.x = px - (px - view.x)*k; view.y = py - (py - view.y)*k; view.s = s2; apply();
@@ -925,6 +927,7 @@ wrap.addEventListener("pointermove", e => {
 });
 function up(e){
   if (!pointers.has(e.pointerId)) return;
+  if (e.type === "pointercancel") moved = true;
   pointers.delete(e.pointerId); if (pointers.size < 2) pinch = null;
   wrap.classList.remove("dragging");
   if (!moved && downAt && pointers.size === 0){
